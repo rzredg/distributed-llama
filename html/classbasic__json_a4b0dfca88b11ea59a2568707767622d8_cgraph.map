@@ -1,0 +1,5 @@
+<map id="basic_json::from_bson" name="basic_json::from_bson">
+<area shape="rect" id="Node000001" title="create a JSON value from an input in BSON format" alt="" coords="5,5,158,32"/>
+<area shape="rect" id="Node000002" href="$classbasic__json.html#a0ab31c7fdbab38898070bca01637f886" title="get a (pointer) value (explicit)" alt="" coords="206,5,315,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="158,16,193,19,188,19,158,21"/>
+</map>

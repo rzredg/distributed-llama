@@ -1,0 +1,8 @@
+<map id="basic_json::from_ubjson" name="basic_json::from_ubjson">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,31,168,57"/>
+<area shape="rect" id="Node000002" href="$classbasic__json.html#a4588941095d03624ada4f0023d93944a" title="create a JSON value from an input in UBJSON format" alt="" coords="216,5,378,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="168,32,203,30,197,31,168,37"/>
+<area shape="rect" id="Node000003" href="$classbasic__json.html#a0ab31c7fdbab38898070bca01637f886" title="get a (pointer) value (explicit)" alt="" coords="426,31,535,57"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="168,41,411,41,410,47,168,47"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="378,27,413,34,408,34,378,33"/>
+</map>

@@ -1,0 +1,18 @@
+<map id="basic_json::is_string" name="basic_json::is_string">
+<area shape="rect" id="Node000001" title="return whether value is a string" alt="" coords="601,81,742,108"/>
+<area shape="rect" id="Node000002" href="$classbasic__json.html#a437b81c6e968a4192a22bc0de6c4df80" title="remove elements given an iterator range" alt="" coords="413,5,536,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="624,75,552,46,521,35,521,30,554,42,629,75"/>
+<area shape="rect" id="Node000003" href="$classbasic__json.html#a7d0fef086b1b72372113db6ce7446189" title="remove element given an iterator" alt="" coords="413,56,536,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="583,84,536,80,536,75,589,84"/>
+<area shape="rect" id="Node000007" href="$classbasic__json.html#ad650dd5a7e019b970abce3d8864b5654" title="return whether type is primitive" alt="" coords="396,107,553,133"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="583,106,554,113,553,107,589,105"/>
+<area shape="rect" id="Node000008" href="$classbasic__json.html#aeac8816c033c659ef8b43a5f03d5f553" title="exchanges the values" alt="" coords="414,157,536,184"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="629,114,554,148,521,159,520,154,552,143,624,115"/>
+<area shape="rect" id="Node000004" href="$classbasic__json.html#a8676ac2433fe299b8d420f00a0741395" title="applies a JSON Merge Patch" alt="" coords="179,31,346,57"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="395,61,346,57,346,51,400,60"/>
+<area shape="rect" id="Node000005" href="$classbasic__json.html#a693812b31e106dec9166e93d8f6dd7d7" title="applies a JSON patch in&#45;place without copying the object" alt="" coords="177,81,348,108"/>
+<area shape="poly" id="edge5_Node000003_Node000005" title=" " alt="" coords="395,79,349,87,348,82,400,78"/>
+<area shape="poly" id="edge4_Node000004_Node000004" title=" " alt="" coords="294,16,284,12,262,9,242,11,231,16,228,21,234,31,229,30,223,22,227,12,241,6,262,4,286,7,300,15"/>
+<area shape="rect" id="Node000006" href="$classbasic__json.html#a145a004c0a2fa5be84b260ecc98ab5d9" title="applies a JSON patch to a copy of the current object" alt="" coords="5,81,129,108"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="159,96,130,97,128,92,164,94"/>
+</map>

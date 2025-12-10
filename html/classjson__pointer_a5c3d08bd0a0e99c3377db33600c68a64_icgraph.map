@@ -1,0 +1,10 @@
+<map id="json_pointer::empty" name="json_pointer::empty">
+<area shape="rect" id="Node000001" title="return whether pointer points to the root document" alt="" coords="392,56,527,83"/>
+<area shape="rect" id="Node000002" href="$classjson__pointer.html#aba71e63e4032cfc46dd90aeb09e5cb0f" title="return last reference token" alt="" coords="203,5,330,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="389,52,320,35,320,30,394,51"/>
+<area shape="rect" id="Node000003" href="$classjson__pointer.html#aa03c0c1206e171342d27a4583258858b" title="returns the parent of this JSON pointer" alt="" coords="5,73,141,116"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="376,77,141,93,141,88,377,72"/>
+<area shape="rect" id="Node000004" href="$classjson__pointer.html#a662118b470c87a1b564946c2602c49ce" title="remove last reference token" alt="" coords="189,107,344,133"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="394,87,321,109,320,103,389,87"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="171,108,141,106,141,101,176,108"/>
+</map>

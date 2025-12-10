@@ -1,0 +1,9 @@
+<map id="detail::parse_error::create" name="detail::parse_error::create">
+<area shape="rect" id="Node000001" title="create a parse error exception" alt="" coords="396,27,521,69"/>
+<area shape="rect" id="Node000002" href="$classbasic__json.html#a693812b31e106dec9166e93d8f6dd7d7" title="applies a JSON patch in&#45;place without copying the object" alt="" coords="177,5,348,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="378,36,349,34,349,29,383,36"/>
+<area shape="rect" id="Node000004" href="$classdetail_1_1binary__reader.html#a8e1b5452ae426e1d7b48761859e7f52d" title=" " alt="" coords="193,56,332,99"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="383,59,332,70,332,64,378,60"/>
+<area shape="rect" id="Node000003" href="$classbasic__json.html#a145a004c0a2fa5be84b260ecc98ab5d9" title="applies a JSON patch to a copy of the current object" alt="" coords="5,5,129,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="159,20,130,21,129,16,164,18"/>
+</map>

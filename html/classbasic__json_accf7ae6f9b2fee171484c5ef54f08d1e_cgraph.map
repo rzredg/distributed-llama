@@ -1,0 +1,5 @@
+<map id="basic_json::from_bjdata" name="basic_json::from_bjdata">
+<area shape="rect" id="Node000001" title="create a JSON value from an input in BJData format" alt="" coords="5,5,165,32"/>
+<area shape="rect" id="Node000002" href="$classbasic__json.html#a0ab31c7fdbab38898070bca01637f886" title="get a (pointer) value (explicit)" alt="" coords="213,5,322,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="165,16,199,19,194,19,165,21"/>
+</map>

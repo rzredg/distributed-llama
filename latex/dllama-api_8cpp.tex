@@ -1,0 +1,224 @@
+\doxysection{dllama-\/api.cpp File Reference}
+\hypertarget{dllama-api_8cpp}{}\label{dllama-api_8cpp}\index{dllama-\/api.cpp@{dllama-\/api.cpp}}
+{\ttfamily \#include $<$cstring$>$}\newline
+{\ttfamily \#include $<$cstdlib$>$}\newline
+{\ttfamily \#include $<$cstdint$>$}\newline
+{\ttfamily \#include $<$cstdio$>$}\newline
+{\ttfamily \#include $<$cassert$>$}\newline
+{\ttfamily \#include $<$sstream$>$}\newline
+{\ttfamily \#include $<$iostream$>$}\newline
+{\ttfamily \#include $<$algorithm$>$}\newline
+{\ttfamily \#include $<$vector$>$}\newline
+{\ttfamily \#include $<$string$>$}\newline
+{\ttfamily \#include $<$csignal$>$}\newline
+{\ttfamily \#include $<$thread$>$}\newline
+{\ttfamily \#include $<$chrono$>$}\newline
+{\ttfamily \#include $<$sys/socket.\+h$>$}\newline
+{\ttfamily \#include $<$netinet/in.\+h$>$}\newline
+{\ttfamily \#include $<$unistd.\+h$>$}\newline
+{\ttfamily \#include "{}tokenizer.\+hpp"{}}\newline
+{\ttfamily \#include "{}app.\+hpp"{}}\newline
+{\ttfamily \#include "{}json.\+hpp"{}}\newline
+{\ttfamily \#include "{}api-\/types.\+hpp"{}}\newline
+{\ttfamily \#include "{}nn/nn-\/network.\+hpp"{}}\newline
+Include dependency graph for dllama-\/api.cpp\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{dllama-api_8cpp__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+class \mbox{\hyperlink{class_http_request}{Http\+Request}}
+\item 
+struct \mbox{\hyperlink{struct_route}{Route}}
+\item 
+class \mbox{\hyperlink{class_router}{Router}}
+\item 
+class \mbox{\hyperlink{class_naive_cache_item}{Naive\+Cache\+Item}}
+\item 
+class \mbox{\hyperlink{class_naive_cache}{Naive\+Cache}}
+\item 
+class \mbox{\hyperlink{class_api_server}{Api\+Server}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\#define \mbox{\hyperlink{dllama-api_8cpp_a144a7fbd73eb6c6e72603286ecb0d56b}{EXECUTABLE\+\_\+\+NAME}}~"{}dllama-\/api"{}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Typedefs}
+\begin{DoxyCompactItemize}
+\item 
+typedef unsigned int \mbox{\hyperlink{dllama-api_8cpp_af0627101ab246dab5ab7e55a11969840}{pos\+\_\+t}}
+\item 
+using \mbox{\hyperlink{dllama-api_8cpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}} = nlohmann\+::json
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Enumerations}
+\begin{DoxyCompactItemize}
+\item 
+enum class \mbox{\hyperlink{dllama-api_8cpp_a4353a75834bb35c4acd80b51434eef59}{Http\+Method}} \{ \newline
+\mbox{\hyperlink{dllama-api_8cpp_a4353a75834bb35c4acd80b51434eef59a3bc2b03814c932ed2f4b3adab4488893}{METHOD\+\_\+\+GET}} = 0
+, \mbox{\hyperlink{dllama-api_8cpp_a4353a75834bb35c4acd80b51434eef59ad072aa975e60ccf15f7153b62e8c2f09}{METHOD\+\_\+\+POST}} = 1
+, \mbox{\hyperlink{dllama-api_8cpp_a4353a75834bb35c4acd80b51434eef59afaec6d715c6c5d6c24988cbeb1062cfd}{METHOD\+\_\+\+PUT}} = 2
+, \mbox{\hyperlink{dllama-api_8cpp_a4353a75834bb35c4acd80b51434eef59afda91d161d2d0d75d3ba94462eb1b21e}{METHOD\+\_\+\+DELETE}} = 3
+, \newline
+\mbox{\hyperlink{dllama-api_8cpp_a4353a75834bb35c4acd80b51434eef59a851a6302c87b473e65da839a1a4b2498}{METHOD\+\_\+\+OPTIONS}} = 4
+, \mbox{\hyperlink{dllama-api_8cpp_a4353a75834bb35c4acd80b51434eef59acdd6102373022c7d90d45b9e4c183d81}{METHOD\+\_\+\+UNKNOWN}} = 5
+ \}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{dllama-api_8cpp_a23c1b3fe887f8a50e9e83963e5a49ddb}{write\+Chat\+Completion\+Chunk}} (\mbox{\hyperlink{class_http_request}{Http\+Request}} \&request, const std\+::string \&delta, const bool stop)
+\item 
+void \mbox{\hyperlink{dllama-api_8cpp_a25c18af5077319833797599eccb2bacf}{handle\+Completions\+Request}} (\mbox{\hyperlink{class_http_request}{Http\+Request}} \&request, \mbox{\hyperlink{class_api_server}{Api\+Server}} \texorpdfstring{$\ast$}{*}api)
+\item 
+void \mbox{\hyperlink{dllama-api_8cpp_a913d3c72a4f4189ff8837f0f4fa9b0ff}{handle\+Models\+Request}} (\mbox{\hyperlink{class_http_request}{Http\+Request}} \&request, const char \texorpdfstring{$\ast$}{*}model\+Path)
+\item 
+void \mbox{\hyperlink{dllama-api_8cpp_a2ef30c42cbc289d899a8be5d2d8f77d0}{usage}} ()
+\item 
+int \mbox{\hyperlink{dllama-api_8cpp_a0ddf1224851353fc92bfbff6f499fa97}{main}} (int argc, char \texorpdfstring{$\ast$}{*}argv\mbox{[}$\,$\mbox{]})
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Macro Definition Documentation}
+\Hypertarget{dllama-api_8cpp_a144a7fbd73eb6c6e72603286ecb0d56b}\label{dllama-api_8cpp_a144a7fbd73eb6c6e72603286ecb0d56b} 
+\index{dllama-\/api.cpp@{dllama-\/api.cpp}!EXECUTABLE\_NAME@{EXECUTABLE\_NAME}}
+\index{EXECUTABLE\_NAME@{EXECUTABLE\_NAME}!dllama-\/api.cpp@{dllama-\/api.cpp}}
+\doxysubsubsection{\texorpdfstring{EXECUTABLE\_NAME}{EXECUTABLE\_NAME}}
+{\footnotesize\ttfamily \#define EXECUTABLE\+\_\+\+NAME~"{}dllama-\/api"{}}
+
+
+
+\doxysubsection{Typedef Documentation}
+\Hypertarget{dllama-api_8cpp_ab701e3ac61a85b337ec5c1abaad6742d}\label{dllama-api_8cpp_ab701e3ac61a85b337ec5c1abaad6742d} 
+\index{dllama-\/api.cpp@{dllama-\/api.cpp}!json@{json}}
+\index{json@{json}!dllama-\/api.cpp@{dllama-\/api.cpp}}
+\doxysubsubsection{\texorpdfstring{json}{json}}
+{\footnotesize\ttfamily using \mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}} =  nlohmann\+::json}
+
+\Hypertarget{dllama-api_8cpp_af0627101ab246dab5ab7e55a11969840}\label{dllama-api_8cpp_af0627101ab246dab5ab7e55a11969840} 
+\index{dllama-\/api.cpp@{dllama-\/api.cpp}!pos\_t@{pos\_t}}
+\index{pos\_t@{pos\_t}!dllama-\/api.cpp@{dllama-\/api.cpp}}
+\doxysubsubsection{\texorpdfstring{pos\_t}{pos\_t}}
+{\footnotesize\ttfamily typedef unsigned int \mbox{\hyperlink{dllama-api_8cpp_af0627101ab246dab5ab7e55a11969840}{pos\+\_\+t}}}
+
+
+
+\doxysubsection{Enumeration Type Documentation}
+\Hypertarget{dllama-api_8cpp_a4353a75834bb35c4acd80b51434eef59}\label{dllama-api_8cpp_a4353a75834bb35c4acd80b51434eef59} 
+\index{dllama-\/api.cpp@{dllama-\/api.cpp}!HttpMethod@{HttpMethod}}
+\index{HttpMethod@{HttpMethod}!dllama-\/api.cpp@{dllama-\/api.cpp}}
+\doxysubsubsection{\texorpdfstring{HttpMethod}{HttpMethod}}
+{\footnotesize\ttfamily enum class \mbox{\hyperlink{dllama-api_8cpp_a4353a75834bb35c4acd80b51434eef59}{Http\+Method}}\hspace{0.3cm}{\ttfamily [strong]}}
+
+\begin{DoxyEnumFields}{Enumerator}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{METHOD\_GET@{METHOD\_GET}!dllama-\/api.cpp@{dllama-\/api.cpp}}\index{dllama-\/api.cpp@{dllama-\/api.cpp}!METHOD\_GET@{METHOD\_GET}}}\Hypertarget{dllama-api_8cpp_a4353a75834bb35c4acd80b51434eef59a3bc2b03814c932ed2f4b3adab4488893}\label{dllama-api_8cpp_a4353a75834bb35c4acd80b51434eef59a3bc2b03814c932ed2f4b3adab4488893} 
+METHOD\+\_\+\+GET&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{METHOD\_POST@{METHOD\_POST}!dllama-\/api.cpp@{dllama-\/api.cpp}}\index{dllama-\/api.cpp@{dllama-\/api.cpp}!METHOD\_POST@{METHOD\_POST}}}\Hypertarget{dllama-api_8cpp_a4353a75834bb35c4acd80b51434eef59ad072aa975e60ccf15f7153b62e8c2f09}\label{dllama-api_8cpp_a4353a75834bb35c4acd80b51434eef59ad072aa975e60ccf15f7153b62e8c2f09} 
+METHOD\+\_\+\+POST&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{METHOD\_PUT@{METHOD\_PUT}!dllama-\/api.cpp@{dllama-\/api.cpp}}\index{dllama-\/api.cpp@{dllama-\/api.cpp}!METHOD\_PUT@{METHOD\_PUT}}}\Hypertarget{dllama-api_8cpp_a4353a75834bb35c4acd80b51434eef59afaec6d715c6c5d6c24988cbeb1062cfd}\label{dllama-api_8cpp_a4353a75834bb35c4acd80b51434eef59afaec6d715c6c5d6c24988cbeb1062cfd} 
+METHOD\+\_\+\+PUT&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{METHOD\_DELETE@{METHOD\_DELETE}!dllama-\/api.cpp@{dllama-\/api.cpp}}\index{dllama-\/api.cpp@{dllama-\/api.cpp}!METHOD\_DELETE@{METHOD\_DELETE}}}\Hypertarget{dllama-api_8cpp_a4353a75834bb35c4acd80b51434eef59afda91d161d2d0d75d3ba94462eb1b21e}\label{dllama-api_8cpp_a4353a75834bb35c4acd80b51434eef59afda91d161d2d0d75d3ba94462eb1b21e} 
+METHOD\+\_\+\+DELETE&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{METHOD\_OPTIONS@{METHOD\_OPTIONS}!dllama-\/api.cpp@{dllama-\/api.cpp}}\index{dllama-\/api.cpp@{dllama-\/api.cpp}!METHOD\_OPTIONS@{METHOD\_OPTIONS}}}\Hypertarget{dllama-api_8cpp_a4353a75834bb35c4acd80b51434eef59a851a6302c87b473e65da839a1a4b2498}\label{dllama-api_8cpp_a4353a75834bb35c4acd80b51434eef59a851a6302c87b473e65da839a1a4b2498} 
+METHOD\+\_\+\+OPTIONS&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{METHOD\_UNKNOWN@{METHOD\_UNKNOWN}!dllama-\/api.cpp@{dllama-\/api.cpp}}\index{dllama-\/api.cpp@{dllama-\/api.cpp}!METHOD\_UNKNOWN@{METHOD\_UNKNOWN}}}\Hypertarget{dllama-api_8cpp_a4353a75834bb35c4acd80b51434eef59acdd6102373022c7d90d45b9e4c183d81}\label{dllama-api_8cpp_a4353a75834bb35c4acd80b51434eef59acdd6102373022c7d90d45b9e4c183d81} 
+METHOD\+\_\+\+UNKNOWN&\\
+\hline
+
+\end{DoxyEnumFields}
+
+
+\doxysubsection{Function Documentation}
+\Hypertarget{dllama-api_8cpp_a25c18af5077319833797599eccb2bacf}\label{dllama-api_8cpp_a25c18af5077319833797599eccb2bacf} 
+\index{dllama-\/api.cpp@{dllama-\/api.cpp}!handleCompletionsRequest@{handleCompletionsRequest}}
+\index{handleCompletionsRequest@{handleCompletionsRequest}!dllama-\/api.cpp@{dllama-\/api.cpp}}
+\doxysubsubsection{\texorpdfstring{handleCompletionsRequest()}{handleCompletionsRequest()}}
+{\footnotesize\ttfamily void handle\+Completions\+Request (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_http_request}{Http\+Request}} \&}]{request,  }\item[{\mbox{\hyperlink{class_api_server}{Api\+Server}} \texorpdfstring{$\ast$}{*}}]{api }\end{DoxyParamCaption})}
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{dllama-api_8cpp_a25c18af5077319833797599eccb2bacf_cgraph}
+\end{center}
+\end{figure}
+\Hypertarget{dllama-api_8cpp_a913d3c72a4f4189ff8837f0f4fa9b0ff}\label{dllama-api_8cpp_a913d3c72a4f4189ff8837f0f4fa9b0ff} 
+\index{dllama-\/api.cpp@{dllama-\/api.cpp}!handleModelsRequest@{handleModelsRequest}}
+\index{handleModelsRequest@{handleModelsRequest}!dllama-\/api.cpp@{dllama-\/api.cpp}}
+\doxysubsubsection{\texorpdfstring{handleModelsRequest()}{handleModelsRequest()}}
+{\footnotesize\ttfamily void handle\+Models\+Request (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_http_request}{Http\+Request}} \&}]{request,  }\item[{const char \texorpdfstring{$\ast$}{*}}]{model\+Path }\end{DoxyParamCaption})}
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=348pt]{dllama-api_8cpp_a913d3c72a4f4189ff8837f0f4fa9b0ff_cgraph}
+\end{center}
+\end{figure}
+\Hypertarget{dllama-api_8cpp_a0ddf1224851353fc92bfbff6f499fa97}\label{dllama-api_8cpp_a0ddf1224851353fc92bfbff6f499fa97} 
+\index{dllama-\/api.cpp@{dllama-\/api.cpp}!main@{main}}
+\index{main@{main}!dllama-\/api.cpp@{dllama-\/api.cpp}}
+\doxysubsubsection{\texorpdfstring{main()}{main()}}
+{\footnotesize\ttfamily int main (\begin{DoxyParamCaption}\item[{int}]{argc,  }\item[{char \texorpdfstring{$\ast$}{*}}]{argv\mbox{[}$\,$\mbox{]} }\end{DoxyParamCaption})}
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{dllama-api_8cpp_a0ddf1224851353fc92bfbff6f499fa97_cgraph}
+\end{center}
+\end{figure}
+\Hypertarget{dllama-api_8cpp_a2ef30c42cbc289d899a8be5d2d8f77d0}\label{dllama-api_8cpp_a2ef30c42cbc289d899a8be5d2d8f77d0} 
+\index{dllama-\/api.cpp@{dllama-\/api.cpp}!usage@{usage}}
+\index{usage@{usage}!dllama-\/api.cpp@{dllama-\/api.cpp}}
+\doxysubsubsection{\texorpdfstring{usage()}{usage()}}
+{\footnotesize\ttfamily void usage (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{dllama-api_8cpp_a2ef30c42cbc289d899a8be5d2d8f77d0_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{dllama-api_8cpp_a23c1b3fe887f8a50e9e83963e5a49ddb}\label{dllama-api_8cpp_a23c1b3fe887f8a50e9e83963e5a49ddb} 
+\index{dllama-\/api.cpp@{dllama-\/api.cpp}!writeChatCompletionChunk@{writeChatCompletionChunk}}
+\index{writeChatCompletionChunk@{writeChatCompletionChunk}!dllama-\/api.cpp@{dllama-\/api.cpp}}
+\doxysubsubsection{\texorpdfstring{writeChatCompletionChunk()}{writeChatCompletionChunk()}}
+{\footnotesize\ttfamily void write\+Chat\+Completion\+Chunk (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_http_request}{Http\+Request}} \&}]{request,  }\item[{const std\+::string \&}]{delta,  }\item[{const bool}]{stop }\end{DoxyParamCaption})}
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{dllama-api_8cpp_a23c1b3fe887f8a50e9e83963e5a49ddb_cgraph}
+\end{center}
+\end{figure}
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{dllama-api_8cpp_a23c1b3fe887f8a50e9e83963e5a49ddb_icgraph}
+\end{center}
+\end{figure}

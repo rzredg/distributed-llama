@@ -1,0 +1,109 @@
+\doxysection{llm.\+hpp}
+\hypertarget{llm_8hpp_source}{}\label{llm_8hpp_source}\mbox{\hyperlink{llm_8hpp}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ LLM\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ LLM\_HPP}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}nn/nn-\/core.hpp"{}}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}nn/nn-\/executor.hpp"{}}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ "{}nn/nn-\/network.hpp"{}}}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00008\ \textcolor{keyword}{enum}\ \mbox{\hyperlink{llm_8hpp_adc0950a35c9cffdac434bc2268b5cc5c}{LlmHeaderKey}}\ \{}
+\DoxyCodeLine{00009\ \ \ \ \ \mbox{\hyperlink{llm_8hpp_adc0950a35c9cffdac434bc2268b5cc5ca52f49aba124a600ad9581caabe6a099a}{VERSION}}\ =\ 0,}
+\DoxyCodeLine{00010\ \ \ \ \ \mbox{\hyperlink{llm_8hpp_adc0950a35c9cffdac434bc2268b5cc5ca683fd00abe594ad5294c83172967c866}{ARCH\_TYPE}}\ =\ 1,}
+\DoxyCodeLine{00011\ \ \ \ \ \mbox{\hyperlink{llm_8hpp_adc0950a35c9cffdac434bc2268b5cc5ca6c8e5f290be4be86fd5e7048654b4a50}{DIM}}\ =\ 2,}
+\DoxyCodeLine{00012\ \ \ \ \ \mbox{\hyperlink{llm_8hpp_adc0950a35c9cffdac434bc2268b5cc5cacf18b921562b352a3e57bc6635108949}{HIDDEN\_DIM}}\ =\ 3,}
+\DoxyCodeLine{00013\ \ \ \ \ \mbox{\hyperlink{llm_8hpp_adc0950a35c9cffdac434bc2268b5cc5ca93314a6b117d5c08ca0d309b58fa07f6}{N\_LAYERS}}\ =\ 4,}
+\DoxyCodeLine{00014\ \ \ \ \ \mbox{\hyperlink{llm_8hpp_adc0950a35c9cffdac434bc2268b5cc5ca5697b0badde1d18f5d7830c6ac6ee09e}{N\_HEADS}}\ =\ 5,}
+\DoxyCodeLine{00015\ \ \ \ \ \mbox{\hyperlink{llm_8hpp_adc0950a35c9cffdac434bc2268b5cc5ca3569192f3be0547cc5c5b212ec4d2f27}{N\_KV\_HEADS}}\ =\ 6,}
+\DoxyCodeLine{00016\ \ \ \ \ \mbox{\hyperlink{llm_8hpp_adc0950a35c9cffdac434bc2268b5cc5ca84ad8dd4a7616c99d14b0f84252830e1}{N\_EXPERTS}}\ =\ 7,}
+\DoxyCodeLine{00017\ \ \ \ \ \mbox{\hyperlink{llm_8hpp_adc0950a35c9cffdac434bc2268b5cc5ca9522137b310265ae3718fad0482e0b0f}{N\_ACTIVE\_EXPERTS}}\ =\ 8,}
+\DoxyCodeLine{00018\ \ \ \ \ \mbox{\hyperlink{llm_8hpp_adc0950a35c9cffdac434bc2268b5cc5ca8b577225d6e2242629080b7a912d75db}{VOCAB\_SIZE}}\ =\ 9,}
+\DoxyCodeLine{00019\ \ \ \ \ \mbox{\hyperlink{llm_8hpp_adc0950a35c9cffdac434bc2268b5cc5ca11d2d7b5eea73a21c028501457b6adf5}{SEQ\_LEN}}\ =\ 10,}
+\DoxyCodeLine{00020\ \ \ \ \ \mbox{\hyperlink{llm_8hpp_adc0950a35c9cffdac434bc2268b5cc5ca9d27b3dbc1f83174ea7ced042d8a325e}{HIDDEN\_ACT}}\ =\ 11,}
+\DoxyCodeLine{00021\ \ \ \ \ \mbox{\hyperlink{llm_8hpp_adc0950a35c9cffdac434bc2268b5cc5ca90ba3d826ee31dadcc53c9a54a1f9eaa}{ROPE\_THETA}}\ =\ 12,}
+\DoxyCodeLine{00022\ \ \ \ \ \mbox{\hyperlink{llm_8hpp_adc0950a35c9cffdac434bc2268b5cc5ca41caff53f6b9dc74b5f6200553264e5c}{WEIGHT\_FLOAT\_TYPE}}\ =\ 13,}
+\DoxyCodeLine{00023\ \ \ \ \ \mbox{\hyperlink{llm_8hpp_adc0950a35c9cffdac434bc2268b5cc5ca70de357fda1b7110bb5aa62fb6543434}{ROPE\_SCALING\_FACTOR}}\ =\ 14,}
+\DoxyCodeLine{00024\ \ \ \ \ \mbox{\hyperlink{llm_8hpp_adc0950a35c9cffdac434bc2268b5cc5ca0ec18b6acf9dca7038c58131278a9d4e}{ROPE\_SCALING\_LOW\_FREQ\_FACTOR}}\ =\ 15,}
+\DoxyCodeLine{00025\ \ \ \ \ \mbox{\hyperlink{llm_8hpp_adc0950a35c9cffdac434bc2268b5cc5cad7b49ae16174f5305897d4d8265388c1}{ROPE\_SCALING\_HIGH\_FREQ\_FACTORY}}\ =\ 16,}
+\DoxyCodeLine{00026\ \ \ \ \ \mbox{\hyperlink{llm_8hpp_adc0950a35c9cffdac434bc2268b5cc5ca98c34ed0705cf282129b05857bf7a816}{ROPE\_SCALING\_ORIG\_MAX\_SEQ\_LEN}}\ =\ 17,}
+\DoxyCodeLine{00027\ \ \ \ \ \mbox{\hyperlink{llm_8hpp_adc0950a35c9cffdac434bc2268b5cc5ca0f960da1ce86330d013f5ee60c08fdd1}{ROPE\_TYPE}}\ =\ 18,}
+\DoxyCodeLine{00028\ \ \ \ \ \mbox{\hyperlink{llm_8hpp_adc0950a35c9cffdac434bc2268b5cc5ca366144bac6ccabbc7e865d3c4c0f7e71}{HEAD\_DIM}}\ =\ 19,}
+\DoxyCodeLine{00029\ \ \ \ \ \mbox{\hyperlink{llm_8hpp_adc0950a35c9cffdac434bc2268b5cc5cad7216ebc16754760301c2eb28aa8e113}{NORM\_EPSILON}}\ =\ 20,}
+\DoxyCodeLine{00030\ \ \ \ \ \mbox{\hyperlink{llm_8hpp_adc0950a35c9cffdac434bc2268b5cc5ca581f56a80233aa10afa63d5508147d61}{MOE\_HIDDEN\_DIM}}\ =\ 21,}
+\DoxyCodeLine{00031\ \};}
+\DoxyCodeLine{00032\ }
+\DoxyCodeLine{00033\ \textcolor{keyword}{enum}\ \mbox{\hyperlink{llm_8hpp_a057109074f4b37d827d811e2600dabe0}{LlmHiddenAct}}\ \{}
+\DoxyCodeLine{00034\ \ \ \ \ \mbox{\hyperlink{llm_8hpp_a057109074f4b37d827d811e2600dabe0a67f9193175f80401ce14ebfcd9ad1fee}{HIDDEN\_ACT\_GELU}},}
+\DoxyCodeLine{00035\ \ \ \ \ \mbox{\hyperlink{llm_8hpp_a057109074f4b37d827d811e2600dabe0a1fa6b0d43d64b4d1873d72885f09798b}{HIDDEN\_ACT\_SILU}},}
+\DoxyCodeLine{00036\ \};}
+\DoxyCodeLine{00037\ }
+\DoxyCodeLine{00038\ \textcolor{keyword}{enum}\ \mbox{\hyperlink{llm_8hpp_a1191d933725741ee93434ca0e1fafcca}{LlmArchType}}\ \{}
+\DoxyCodeLine{00039\ \ \ \ \ \mbox{\hyperlink{llm_8hpp_a1191d933725741ee93434ca0e1fafccaa0f5efa992af43569933f8de9195aa0af}{LLAMA}}\ =\ 0xABCD00,}
+\DoxyCodeLine{00040\ \ \ \ \ \mbox{\hyperlink{llm_8hpp_a1191d933725741ee93434ca0e1fafccaaa5686518444742ba9443b2b426b2137b}{QWEN3}}\ =\ 0xABCD01,}
+\DoxyCodeLine{00041\ \ \ \ \ \mbox{\hyperlink{llm_8hpp_a1191d933725741ee93434ca0e1fafccaa210fae4b97d2a455d470bb7e089d8e4e}{QWEN3\_MOE}}\ =\ 0xABCD02,}
+\DoxyCodeLine{00042\ \};}
+\DoxyCodeLine{00043\ }
+\DoxyCodeLine{00044\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{struct\ }\{}
+\DoxyCodeLine{00045\ \ \ \ \ NnSize\ \mbox{\hyperlink{struct_llm_header_ac469ec74a912f310d3700126a1f1852c}{headerSize}};}
+\DoxyCodeLine{00046\ \ \ \ \ NnSize\ \mbox{\hyperlink{struct_llm_header_a045651547be8005b3cb4bc0fe3eed71e}{fileSize}};}
+\DoxyCodeLine{00047\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{struct_llm_header_a144933a1e7f4759e7bb0eb1844ec40d9}{version}};}
+\DoxyCodeLine{00048\ \ \ \ \ \mbox{\hyperlink{llm_8hpp_a1191d933725741ee93434ca0e1fafcca}{LlmArchType}}\ \mbox{\hyperlink{struct_llm_header_a94bd5ad685474c8b6ec4c48012cd66e8}{archType}};}
+\DoxyCodeLine{00049\ \ \ \ \ NnUint\ \mbox{\hyperlink{struct_llm_header_a87fd0b04adce56c6dbf491f48f1cb026}{dim}};}
+\DoxyCodeLine{00050\ \ \ \ \ NnUint\ \mbox{\hyperlink{struct_llm_header_a0c705d9b5762d4736fbe853e2b94e0fb}{nLayers}};}
+\DoxyCodeLine{00051\ \ \ \ \ NnUint\ \mbox{\hyperlink{struct_llm_header_acaba55592154cb3adb73327bbbf6f7fd}{nHeads}};}
+\DoxyCodeLine{00052\ \ \ \ \ NnUint\ \mbox{\hyperlink{struct_llm_header_a1a249023b9fe44d65e206582bff682a0}{headDim}};}
+\DoxyCodeLine{00053\ \ \ \ \ NnUint\ \mbox{\hyperlink{struct_llm_header_aa49461f97c11f555b5cf1b0b13d8d286}{nKvHeads}};}
+\DoxyCodeLine{00054\ \ \ \ \ NnUint\ \mbox{\hyperlink{struct_llm_header_acde259941c537fc313dcddee24d453a7}{nExperts}};}
+\DoxyCodeLine{00055\ \ \ \ \ NnUint\ \mbox{\hyperlink{struct_llm_header_a0c6b3cf4ada1b980855ec1ed10a40cf7}{nActiveExperts}};}
+\DoxyCodeLine{00056\ \ \ \ \ NnUint\ \mbox{\hyperlink{struct_llm_header_a30d06162cb09f727377267f519a9cb42}{origSeqLen}};\ \textcolor{comment}{//\ Original\ model\ context\ length}}
+\DoxyCodeLine{00057\ \ \ \ \ NnUint\ \mbox{\hyperlink{struct_llm_header_a48e35b298ff949aa204152c6aa21cc9f}{seqLen}};\ \textcolor{comment}{//\ Limited\ context\ length\ by\ the\ \`{}-\/-\/max-\/seq-\/len`\ argument}}
+\DoxyCodeLine{00058\ \ \ \ \ NnUint\ \mbox{\hyperlink{struct_llm_header_a2221d304e8615c1acdf6121be24be03d}{hiddenDim}};}
+\DoxyCodeLine{00059\ \ \ \ \ NnUint\ \mbox{\hyperlink{struct_llm_header_aa1279460fc13cd95773c0167a8b3f03f}{moeHiddenDim}};}
+\DoxyCodeLine{00060\ \ \ \ \ \mbox{\hyperlink{llm_8hpp_a057109074f4b37d827d811e2600dabe0}{LlmHiddenAct}}\ \mbox{\hyperlink{struct_llm_header_ac5b8ac1d1f04ebed00d82ccdddd72087}{hiddenAct}};}
+\DoxyCodeLine{00061\ \ \ \ \ NnUint\ \mbox{\hyperlink{struct_llm_header_a6586c6f17b8d91391f074d3d011861d6}{qDim}};}
+\DoxyCodeLine{00062\ \ \ \ \ NnUint\ \mbox{\hyperlink{struct_llm_header_aa85efb818e13bebc07918b4107a35cb4}{kvDim}};}
+\DoxyCodeLine{00063\ \ \ \ \ NnUint\ \mbox{\hyperlink{struct_llm_header_ae2d4df165273cf407d7255653660ad27}{vocabSize}};}
+\DoxyCodeLine{00064\ \ \ \ \ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{struct_llm_header_a2d4a532eab6ff3f22bc937330e2c5de5}{ropeTheta}};}
+\DoxyCodeLine{00065\ \ \ \ \ NnRopeType\ \mbox{\hyperlink{struct_llm_header_a4535c45440c1d04da85acad6ad4697c2}{ropeType}};}
+\DoxyCodeLine{00066\ \ \ \ \ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{struct_llm_header_ad2bacc862911bd458a347a5b059e8b34}{ropeScalingFactor}};}
+\DoxyCodeLine{00067\ \ \ \ \ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{struct_llm_header_a0ee5be3fb829def4d11b1cae506d3e11}{ropeScalingLowFreqFactor}};}
+\DoxyCodeLine{00068\ \ \ \ \ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{struct_llm_header_a8116175810724f1b6ca244e3558f0278}{ropeScalingHighFreqFactory}};}
+\DoxyCodeLine{00069\ \ \ \ \ NnUint\ \mbox{\hyperlink{struct_llm_header_aead368578afff988ca0bd0921aad837f}{ropeScalingOrigMaxSeqLen}};}
+\DoxyCodeLine{00070\ \ \ \ \ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{struct_llm_header_a164c52f769aee7ebbe9e9aaedd633876}{normEpsilon}};}
+\DoxyCodeLine{00071\ }
+\DoxyCodeLine{00072\ \ \ \ \ NnFloatType\ \mbox{\hyperlink{struct_llm_header_a5a33c880548ea73f8bc0ecafff992ee6}{weightType}};}
+\DoxyCodeLine{00073\ \ \ \ \ NnFloatType\ \mbox{\hyperlink{struct_llm_header_abcab07f20548b891feede3dce70742f2}{syncType}};}
+\DoxyCodeLine{00074\ \}\ \mbox{\hyperlink{struct_llm_header}{LlmHeader}};}
+\DoxyCodeLine{00075\ }
+\DoxyCodeLine{00076\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{struct\ }\{}
+\DoxyCodeLine{00077\ \ \ \ \ \mbox{\hyperlink{struct_llm_header}{LlmHeader}}\ *\mbox{\hyperlink{struct_llm_net_ad736f54d0fa40e398bf1a8149d9f5a32}{header}};}
+\DoxyCodeLine{00078\ \ \ \ \ NnNetConfig\ \mbox{\hyperlink{struct_llm_net_abbace3e1f84a59a8066f8a8d52351269}{netConfig}};}
+\DoxyCodeLine{00079\ \ \ \ \ NnNodeConfig\ *\mbox{\hyperlink{struct_llm_net_a284eff2b3492ea053ec28f37f2f0fe87}{nodeConfigs}};}
+\DoxyCodeLine{00080\ \ \ \ \ NnRowMatmulSlice\ \mbox{\hyperlink{struct_llm_net_ada1178e1fba04026c516e476bc4e1889}{qSlice}};}
+\DoxyCodeLine{00081\ \ \ \ \ NnRowMatmulSlice\ \mbox{\hyperlink{struct_llm_net_ae89312ef11bdb9bdff4e5bc6767d8c28}{kSlice}};}
+\DoxyCodeLine{00082\ \ \ \ \ NnRowMatmulSlice\ \mbox{\hyperlink{struct_llm_net_a40574352b260f2ec670725068761fc05}{vSlice}};}
+\DoxyCodeLine{00083\ \ \ \ \ NnColMatmulSlice\ \mbox{\hyperlink{struct_llm_net_a848d08016d640e739dcdd5d2bec442cd}{woSlice}};}
+\DoxyCodeLine{00084\ \ \ \ \ NnRowMatmulSlice\ \mbox{\hyperlink{struct_llm_net_a0094c3b5b72650273ac6648bc5e9db72}{w1Slice}};}
+\DoxyCodeLine{00085\ \ \ \ \ NnColMatmulSlice\ \mbox{\hyperlink{struct_llm_net_aa90b75ae768ca25642f8a2bb27ba0176}{w2Slice}};}
+\DoxyCodeLine{00086\ \ \ \ \ NnRowMatmulSlice\ \mbox{\hyperlink{struct_llm_net_ae233078ce6c9ff6b2f4343a562de1096}{w3Slice}};}
+\DoxyCodeLine{00087\ \ \ \ \ NnRowMatmulSlice\ \mbox{\hyperlink{struct_llm_net_acd9aa03ddf7a7dc18380ee729161f7f7}{wclsSlice}};}
+\DoxyCodeLine{00088\ \ \ \ \ NnUint\ \mbox{\hyperlink{struct_llm_net_a2e4c14070386e2aa29cbc483d3e972f5}{positionPipeIndex}};}
+\DoxyCodeLine{00089\ \ \ \ \ NnUint\ \mbox{\hyperlink{struct_llm_net_aa79ad5716747b7cc547e5406f73ff1ed}{tokenPipeIndex}};}
+\DoxyCodeLine{00090\ \ \ \ \ NnUint\ \mbox{\hyperlink{struct_llm_net_a5a299ed99b9481fa1d01451ff2d91898}{xPipeIndex}};}
+\DoxyCodeLine{00091\ \ \ \ \ NnUint\ \mbox{\hyperlink{struct_llm_net_aeae6b13a7affa7bb05fefb9bb6217a95}{logitsPipeIndex}};}
+\DoxyCodeLine{00092\ \ \ \ \ NnSize3D\ \mbox{\hyperlink{struct_llm_net_aea420163ac0a169b09ebac579f7f0117}{tokenEmbeddingSize}};}
+\DoxyCodeLine{00093\ \ \ \ \ NnSize3D\ \mbox{\hyperlink{struct_llm_net_a5c6cbf1139e3f8a77ebaeb8296511579}{rmsNormSize}};}
+\DoxyCodeLine{00094\ \ \ \ \ NnSize3D\ \mbox{\hyperlink{struct_llm_net_a456f47ccf513814bba4d256cbba4bc31}{qkRmsNormSize}};}
+\DoxyCodeLine{00095\ \ \ \ \ NnSize3D\ \mbox{\hyperlink{struct_llm_net_aa3a73bea57f3c83fb94ab111dd355805}{moeGateSize}};}
+\DoxyCodeLine{00096\ \}\ \mbox{\hyperlink{struct_llm_net}{LlmNet}};}
+\DoxyCodeLine{00097\ }
+\DoxyCodeLine{00098\ \mbox{\hyperlink{struct_llm_header}{LlmHeader}}\ \mbox{\hyperlink{llm_8hpp_acb037172c914f76d6de433e374e835d2}{loadLlmHeader}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ path,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ maxSeqLen,\ NnFloatType\ syncType);}
+\DoxyCodeLine{00099\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{llm_8hpp_abc054ff0854f0faa4373bbae8c05d483}{printLlmHeader}}(\mbox{\hyperlink{struct_llm_header}{LlmHeader}}\ *header);}
+\DoxyCodeLine{00100\ \mbox{\hyperlink{struct_llm_net}{LlmNet}}\ \mbox{\hyperlink{llm_8hpp_aa43b49858d297f7ca8b791db3cde3efa}{buildLlmNet}}(\mbox{\hyperlink{struct_llm_header}{LlmHeader}}\ *h,\ NnUint\ nNodes,\ NnUint\ nBatches);}
+\DoxyCodeLine{00101\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{llm_8hpp_a229cbb2bde76138cc5e4c23d3463cf5c}{releaseLlmNet}}(\mbox{\hyperlink{struct_llm_net}{LlmNet}}\ *net);}
+\DoxyCodeLine{00102\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{llm_8hpp_ad6ef25afc0da640970753efa99fe4af1}{loadLlmNetWeight}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ path,\ \mbox{\hyperlink{struct_llm_net}{LlmNet}}\ *net,\ NnRootWeightLoader\ *loader);}
+\DoxyCodeLine{00103\ }
+\DoxyCodeLine{00104\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

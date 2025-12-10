@@ -1,0 +1,184 @@
+\doxysection{api-\/types.hpp}
+\hypertarget{api-types_8hpp_source}{}\label{api-types_8hpp_source}\mbox{\hyperlink{api-types_8hpp}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ API\_TYPES\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ API\_TYPES\_HPP}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{json_8hpp}{json.hpp}}"{}}}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00008\ \textcolor{keyword}{using\ }\mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}}\ =\ nlohmann::json;}
+\DoxyCodeLine{00009\ }
+\DoxyCodeLine{00010\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{struct_chat_message_delta}{ChatMessageDelta}}\ \{}
+\DoxyCodeLine{00011\ \ \ \ \ std::string\ \mbox{\hyperlink{struct_chat_message_delta_a40070636031bf2feae0e189cdd3e0bfd}{role}};}
+\DoxyCodeLine{00012\ \ \ \ \ std::string\ \mbox{\hyperlink{struct_chat_message_delta_ac23b4ce9ca4a6d4b3848225386ca6819}{content}};}
+\DoxyCodeLine{00013\ }
+\DoxyCodeLine{00014\ \ \ \ \ \mbox{\hyperlink{struct_chat_message_delta_aa567691500a9cb10c6b2de498e0edbec}{ChatMessageDelta}}()\ :\ \mbox{\hyperlink{struct_chat_message_delta_a40070636031bf2feae0e189cdd3e0bfd}{role}}(\textcolor{stringliteral}{"{}"{}}),\ \mbox{\hyperlink{struct_chat_message_delta_ac23b4ce9ca4a6d4b3848225386ca6819}{content}}(\textcolor{stringliteral}{"{}"{}})\ \{\}}
+\DoxyCodeLine{00015\ \ \ \ \ \mbox{\hyperlink{struct_chat_message_delta_ac05aa2a7cb41e9255768096a377ac9ac}{ChatMessageDelta}}(\textcolor{keyword}{const}\ std::string\&\ role\_,\ \textcolor{keyword}{const}\ std::string\&\ content\_)\ :\ \mbox{\hyperlink{struct_chat_message_delta_a40070636031bf2feae0e189cdd3e0bfd}{role}}(role\_),\ \mbox{\hyperlink{struct_chat_message_delta_ac23b4ce9ca4a6d4b3848225386ca6819}{content}}(content\_)\ \{\}}
+\DoxyCodeLine{00016\ \};}
+\DoxyCodeLine{00017\ }
+\DoxyCodeLine{00018\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{struct_chat_message}{ChatMessage}}\ \{}
+\DoxyCodeLine{00019\ \ \ \ \ std::string\ \mbox{\hyperlink{struct_chat_message_a2fe438e92a64356d436e62465bdab515}{role}};}
+\DoxyCodeLine{00020\ \ \ \ \ std::string\ \mbox{\hyperlink{struct_chat_message_a73d91c015a029aba1928441650fbc210}{content}};}
+\DoxyCodeLine{00021\ }
+\DoxyCodeLine{00022\ \ \ \ \ \mbox{\hyperlink{struct_chat_message_a2ed5fc0f5be09e27ca956aca65d405c8}{ChatMessage}}()\ :\ \mbox{\hyperlink{struct_chat_message_a2fe438e92a64356d436e62465bdab515}{role}}(\textcolor{stringliteral}{"{}"{}}),\ \mbox{\hyperlink{struct_chat_message_a73d91c015a029aba1928441650fbc210}{content}}(\textcolor{stringliteral}{"{}"{}})\ \{\}}
+\DoxyCodeLine{00023\ \ \ \ \ \mbox{\hyperlink{struct_chat_message_a4806a19d602780c8a94e260780e733b4}{ChatMessage}}(\textcolor{keyword}{const}\ std::string\&\ role\_,\ \textcolor{keyword}{const}\ std::string\&\ content\_)\ :\ \mbox{\hyperlink{struct_chat_message_a2fe438e92a64356d436e62465bdab515}{role}}(role\_),\ \mbox{\hyperlink{struct_chat_message_a73d91c015a029aba1928441650fbc210}{content}}(content\_)\ \{\}}
+\DoxyCodeLine{00024\ \};}
+\DoxyCodeLine{00025\ }
+\DoxyCodeLine{00026\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{struct_chunk_choice}{ChunkChoice}}\ \{}
+\DoxyCodeLine{00027\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{struct_chunk_choice_aa8065aaaf62e8d07f3f367b66ec69b53}{index}};}
+\DoxyCodeLine{00028\ \ \ \ \ \mbox{\hyperlink{struct_chat_message_delta}{ChatMessageDelta}}\ \mbox{\hyperlink{struct_chunk_choice_a6512fb47e12b28444d8bd723606f9290}{delta}};}
+\DoxyCodeLine{00029\ \ \ \ \ std::string\ \mbox{\hyperlink{struct_chunk_choice_acf5746eddf46a7ec449e3183713fbae7}{finish\_reason}};}
+\DoxyCodeLine{00030\ }
+\DoxyCodeLine{00031\ \ \ \ \ \mbox{\hyperlink{struct_chunk_choice_a93ff8c9874b884f91e120a5f3a989943}{ChunkChoice}}()\ :\ \mbox{\hyperlink{struct_chunk_choice_aa8065aaaf62e8d07f3f367b66ec69b53}{index}}(0)\ \{\}}
+\DoxyCodeLine{00032\ \};}
+\DoxyCodeLine{00033\ }
+\DoxyCodeLine{00034\ }
+\DoxyCodeLine{00035\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{struct_choice}{Choice}}\ \{}
+\DoxyCodeLine{00036\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{struct_choice_a4424daeb40e3c4d9e92fd49fab4d6c77}{index}};}
+\DoxyCodeLine{00037\ \ \ \ \ \mbox{\hyperlink{struct_chat_message}{ChatMessage}}\ \mbox{\hyperlink{struct_choice_a178f81b1e509d721def578675861c5fa}{message}};}
+\DoxyCodeLine{00038\ \ \ \ \ std::string\ \mbox{\hyperlink{struct_choice_ac0fb05c9ae7d91596c09d3daff38c50b}{finish\_reason}};}
+\DoxyCodeLine{00039\ }
+\DoxyCodeLine{00040\ \ \ \ \ \mbox{\hyperlink{struct_choice_a1f63383fdd4201acc44ae3f1c896774b}{Choice}}()\ :\ \mbox{\hyperlink{struct_choice_ac0fb05c9ae7d91596c09d3daff38c50b}{finish\_reason}}(\textcolor{stringliteral}{"{}"{}})\ \{\}}
+\DoxyCodeLine{00041\ \ \ \ \ \mbox{\hyperlink{struct_choice_a34f17031bbce53287d0c1aa8161c3dca}{Choice}}(\mbox{\hyperlink{struct_chat_message}{ChatMessage}}\ \&message\_)\ :\ \mbox{\hyperlink{struct_choice_a178f81b1e509d721def578675861c5fa}{message}}(message\_),\ \mbox{\hyperlink{struct_choice_ac0fb05c9ae7d91596c09d3daff38c50b}{finish\_reason}}(\textcolor{stringliteral}{"{}"{}})\ \{\}}
+\DoxyCodeLine{00042\ \ \ \ \ \mbox{\hyperlink{struct_choice_a06538609fbb2dc35229fe52697bc3db0}{Choice}}(\textcolor{keyword}{const}\ std::string\ \&reason\_)\ :\ \mbox{\hyperlink{struct_choice_ac0fb05c9ae7d91596c09d3daff38c50b}{finish\_reason}}(reason\_)\ \{\}}
+\DoxyCodeLine{00043\ \};}
+\DoxyCodeLine{00044\ }
+\DoxyCodeLine{00045\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{struct_chat_completion_chunk}{ChatCompletionChunk}}\ \{}
+\DoxyCodeLine{00046\ \ \ \ \ std::string\ \mbox{\hyperlink{struct_chat_completion_chunk_ac74187ed83c1f9ca31f4f5722f1d207e}{id}};}
+\DoxyCodeLine{00047\ \ \ \ \ std::string\ \mbox{\hyperlink{struct_chat_completion_chunk_a5ef1b9678785010b346ed9b5e6ccccf9}{object}};}
+\DoxyCodeLine{00048\ \ \ \ \ \textcolor{keywordtype}{long}\ \textcolor{keywordtype}{long}\ \mbox{\hyperlink{struct_chat_completion_chunk_a41894c0082eb0845bef56b6ea22fbb28}{created}};}
+\DoxyCodeLine{00049\ \ \ \ \ std::string\ \mbox{\hyperlink{struct_chat_completion_chunk_a1106977ac3b0f11e29c2fd227e7bf1ea}{model}};}
+\DoxyCodeLine{00050\ \ \ \ \ std::vector<ChunkChoice>\ \mbox{\hyperlink{struct_chat_completion_chunk_afad26abeb7047436b283411a378e517b}{choices}};}
+\DoxyCodeLine{00051\ }
+\DoxyCodeLine{00052\ \ \ \ \ \mbox{\hyperlink{struct_chat_completion_chunk_a6bd4ebab82758fcb40b75ac0a8db4031}{ChatCompletionChunk}}(\mbox{\hyperlink{struct_chunk_choice}{ChunkChoice}}\ \&choice\_)\ }
+\DoxyCodeLine{00053\ \ \ \ \ \ \ \ \ :\ \mbox{\hyperlink{struct_chat_completion_chunk_ac74187ed83c1f9ca31f4f5722f1d207e}{id}}(\textcolor{stringliteral}{"{}cmpl-\/c0"{}}),\ \mbox{\hyperlink{struct_chat_completion_chunk_a5ef1b9678785010b346ed9b5e6ccccf9}{object}}(\textcolor{stringliteral}{"{}chat.completion"{}}),\ \mbox{\hyperlink{struct_chat_completion_chunk_a1106977ac3b0f11e29c2fd227e7bf1ea}{model}}(\textcolor{stringliteral}{"{}Distributed\ Model"{}})\ \{}
+\DoxyCodeLine{00054\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{struct_chat_completion_chunk_a41894c0082eb0845bef56b6ea22fbb28}{created}}\ =\ std::time(\textcolor{keyword}{nullptr});\ \textcolor{comment}{//\ Set\ created\ to\ current\ Unix\ timestamp}}
+\DoxyCodeLine{00055\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{struct_chat_completion_chunk_afad26abeb7047436b283411a378e517b}{choices}}.push\_back(choice\_);}
+\DoxyCodeLine{00056\ \ \ \ \ \}}
+\DoxyCodeLine{00057\ \};}
+\DoxyCodeLine{00058\ }
+\DoxyCodeLine{00059\ \textcolor{comment}{//\ Struct\ to\ represent\ the\ usage\ object}}
+\DoxyCodeLine{00060\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{struct_chat_usage}{ChatUsage}}\ \{}
+\DoxyCodeLine{00061\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{struct_chat_usage_a276ed2773788b81ec112aca5b52d3e57}{prompt\_tokens}};}
+\DoxyCodeLine{00062\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{struct_chat_usage_a0a12787aab1b4761673f875dd6f3361c}{completion\_tokens}};}
+\DoxyCodeLine{00063\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{struct_chat_usage_ad316bc987554109a074b1d98fc23a2b4}{total\_tokens}};}
+\DoxyCodeLine{00064\ }
+\DoxyCodeLine{00065\ \ \ \ \ \mbox{\hyperlink{struct_chat_usage_a99dfd7d276f047bcc183696baff92d9b}{ChatUsage}}()\ :\ \mbox{\hyperlink{struct_chat_usage_a276ed2773788b81ec112aca5b52d3e57}{prompt\_tokens}}(0),\ \mbox{\hyperlink{struct_chat_usage_a0a12787aab1b4761673f875dd6f3361c}{completion\_tokens}}(0),\ \mbox{\hyperlink{struct_chat_usage_ad316bc987554109a074b1d98fc23a2b4}{total\_tokens}}(0)\ \{\}}
+\DoxyCodeLine{00066\ \ \ \ \ \mbox{\hyperlink{struct_chat_usage_adef8999512c17ca3482f01b10d25c0bf}{ChatUsage}}(\textcolor{keywordtype}{int}\ pt,\ \textcolor{keywordtype}{int}\ ct,\ \textcolor{keywordtype}{int}\ tt)\ :\ \mbox{\hyperlink{struct_chat_usage_a276ed2773788b81ec112aca5b52d3e57}{prompt\_tokens}}(pt),\ \mbox{\hyperlink{struct_chat_usage_a0a12787aab1b4761673f875dd6f3361c}{completion\_tokens}}(ct),\ \mbox{\hyperlink{struct_chat_usage_ad316bc987554109a074b1d98fc23a2b4}{total\_tokens}}(tt)\ \{\}}
+\DoxyCodeLine{00067\ \};}
+\DoxyCodeLine{00068\ }
+\DoxyCodeLine{00069\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{struct_chat_completion}{ChatCompletion}}\ \{}
+\DoxyCodeLine{00070\ \ \ \ \ std::string\ \mbox{\hyperlink{struct_chat_completion_a2c08543dd54ccf6edf18b42754850dc2}{id}};}
+\DoxyCodeLine{00071\ \ \ \ \ std::string\ \mbox{\hyperlink{struct_chat_completion_a6d80f61db52f73125759a310cb26d22f}{object}};}
+\DoxyCodeLine{00072\ \ \ \ \ \textcolor{keywordtype}{long}\ \textcolor{keywordtype}{long}\ \mbox{\hyperlink{struct_chat_completion_a716e96ddd4dc58bed8b48a23b44db8fe}{created}};\ \textcolor{comment}{//\ Unix\ timestamp}}
+\DoxyCodeLine{00073\ \ \ \ \ std::string\ \mbox{\hyperlink{struct_chat_completion_a6498431e2ea281a95c8331a5b90ec954}{model}};}
+\DoxyCodeLine{00074\ \ \ \ \ std::vector<Choice>\ \mbox{\hyperlink{struct_chat_completion_ab97c41821e991fe6beb1af344e853cae}{choices}};}
+\DoxyCodeLine{00075\ \ \ \ \ \mbox{\hyperlink{struct_chat_usage}{ChatUsage}}\ \mbox{\hyperlink{struct_chat_completion_a7db74aad6ac6f3c4f97f5ed4455251fa}{usage}};}
+\DoxyCodeLine{00076\ }
+\DoxyCodeLine{00077\ \ \ \ \ \mbox{\hyperlink{struct_chat_completion_a360a09486a0981c38859ed4c7e29f3e1}{ChatCompletion}}()\ :\ \mbox{\hyperlink{struct_chat_completion_a2c08543dd54ccf6edf18b42754850dc2}{id}}(),\ \mbox{\hyperlink{struct_chat_completion_a6d80f61db52f73125759a310cb26d22f}{object}}(),\ \mbox{\hyperlink{struct_chat_completion_a6498431e2ea281a95c8331a5b90ec954}{model}}()\ \{\}}
+\DoxyCodeLine{00078\ \ \ \ \ \mbox{\hyperlink{struct_chat_completion_a32551d9ec206fdb54e442dd2a8e9d0f8}{ChatCompletion}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{struct_choice}{Choice}}\ \&choice\_,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{struct_chat_usage}{ChatUsage}}\&\ usage\_)\ }
+\DoxyCodeLine{00079\ \ \ \ \ \ \ \ \ :\ \mbox{\hyperlink{struct_chat_completion_a2c08543dd54ccf6edf18b42754850dc2}{id}}(\textcolor{stringliteral}{"{}cmpl-\/j0"{}}),\ \mbox{\hyperlink{struct_chat_completion_a6d80f61db52f73125759a310cb26d22f}{object}}(\textcolor{stringliteral}{"{}chat.completion"{}}),\ \mbox{\hyperlink{struct_chat_completion_a6498431e2ea281a95c8331a5b90ec954}{model}}(\textcolor{stringliteral}{"{}Distributed\ Model"{}}),\ \mbox{\hyperlink{struct_chat_completion_a7db74aad6ac6f3c4f97f5ed4455251fa}{usage}}(usage\_)\ \{}
+\DoxyCodeLine{00080\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{struct_chat_completion_a716e96ddd4dc58bed8b48a23b44db8fe}{created}}\ =\ std::time(\textcolor{keyword}{nullptr});\ \textcolor{comment}{//\ Set\ created\ to\ current\ Unix\ timestamp}}
+\DoxyCodeLine{00081\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{struct_chat_completion_ab97c41821e991fe6beb1af344e853cae}{choices}}.push\_back(choice\_);}
+\DoxyCodeLine{00082\ \ \ \ \ \}}
+\DoxyCodeLine{00083\ \};}
+\DoxyCodeLine{00084\ }
+\DoxyCodeLine{00085\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{struct_model}{Model}}\ \{}
+\DoxyCodeLine{00086\ \ \ \ \ std::string\ \mbox{\hyperlink{struct_model_a92ed07039f26fe6a54fef65abe4c06e3}{id}};}
+\DoxyCodeLine{00087\ \ \ \ \ std::string\ \mbox{\hyperlink{struct_model_aeccd404977b42ee2dd304c28928833e8}{object}};}
+\DoxyCodeLine{00088\ \ \ \ \ \textcolor{keywordtype}{long}\ \textcolor{keywordtype}{long}\ \mbox{\hyperlink{struct_model_ae226b62a41276b04937d1a06bce3fa95}{created}};}
+\DoxyCodeLine{00089\ \ \ \ \ std::string\ \mbox{\hyperlink{struct_model_a198c43e6c8e261adda0d9d50a583c96e}{owned\_by}};}
+\DoxyCodeLine{00090\ }
+\DoxyCodeLine{00091\ \ \ \ \ \mbox{\hyperlink{struct_model_ae3b375de5f6df4faf74a95d64748e048}{Model}}()\ :\ \mbox{\hyperlink{struct_model_a92ed07039f26fe6a54fef65abe4c06e3}{id}}(),\ \mbox{\hyperlink{struct_model_aeccd404977b42ee2dd304c28928833e8}{object}}(),\ \mbox{\hyperlink{struct_model_ae226b62a41276b04937d1a06bce3fa95}{created}}(0),\ \mbox{\hyperlink{struct_model_a198c43e6c8e261adda0d9d50a583c96e}{owned\_by}}()\ \{\}}
+\DoxyCodeLine{00092\ \ \ \ \ \mbox{\hyperlink{struct_model_a856f60c57526a9dd46a5cdbb5206a4e3}{Model}}(\textcolor{keyword}{const}\ std::string\ \&id\_)\ :\ \mbox{\hyperlink{struct_model_a92ed07039f26fe6a54fef65abe4c06e3}{id}}(id\_),\ \mbox{\hyperlink{struct_model_aeccd404977b42ee2dd304c28928833e8}{object}}(\textcolor{stringliteral}{"{}model"{}}),\ \mbox{\hyperlink{struct_model_ae226b62a41276b04937d1a06bce3fa95}{created}}(0),\ \mbox{\hyperlink{struct_model_a198c43e6c8e261adda0d9d50a583c96e}{owned\_by}}(\textcolor{stringliteral}{"{}user"{}})\ \{\}}
+\DoxyCodeLine{00093\ \};}
+\DoxyCodeLine{00094\ }
+\DoxyCodeLine{00095\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{struct_model_list}{ModelList}}\ \{}
+\DoxyCodeLine{00096\ \ \ \ \ std::string\ \mbox{\hyperlink{struct_model_list_ac6aa17dee36138bfd56629f356c4639e}{object}};}
+\DoxyCodeLine{00097\ \ \ \ \ std::vector<Model>\ \mbox{\hyperlink{struct_model_list_af62341ea94d6ccef26b130b906541764}{data}};}
+\DoxyCodeLine{00098\ \ \ \ \ \mbox{\hyperlink{struct_model_list_aac0674cce0ed002a44904d8ea2726634}{ModelList}}():\ \mbox{\hyperlink{struct_model_list_ac6aa17dee36138bfd56629f356c4639e}{object}}(\textcolor{stringliteral}{"{}list"{}})\ \{\}}
+\DoxyCodeLine{00099\ \ \ \ \ \mbox{\hyperlink{struct_model_list_a869a81bbfda657cb6152dd26e79bc03b}{ModelList}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{struct_model}{Model}}\ \&model\_)\ :\ \mbox{\hyperlink{struct_model_list_ac6aa17dee36138bfd56629f356c4639e}{object}}(\textcolor{stringliteral}{"{}list"{}})\ \{}
+\DoxyCodeLine{00100\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{struct_model_list_af62341ea94d6ccef26b130b906541764}{data}}.push\_back(model\_);}
+\DoxyCodeLine{00101\ \ \ \ \ \}}
+\DoxyCodeLine{00102\ \};}
+\DoxyCodeLine{00103\ }
+\DoxyCodeLine{00104\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{struct_inference_params}{InferenceParams}}\ \{}
+\DoxyCodeLine{00105\ \ \ \ \ std::vector<ChatMessage>\ \mbox{\hyperlink{struct_inference_params_a817eb93165ac429e4a41c78c77260529}{messages}};}
+\DoxyCodeLine{00106\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{struct_inference_params_acd19f3e3389d29bd3fa8a6cdb0aea1d1}{max\_tokens}};}
+\DoxyCodeLine{00107\ \ \ \ \ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{struct_inference_params_a1a005442fe56073f068dac02bd7b544d}{temperature}};}
+\DoxyCodeLine{00108\ \ \ \ \ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{struct_inference_params_ade10ba65593dfa432b71a81e24b754d9}{top\_p}};}
+\DoxyCodeLine{00109\ \ \ \ \ std::vector<std::string>\ \mbox{\hyperlink{struct_inference_params_a4aa4ece19e02ba2228816b3d98d78b83}{stop}};}
+\DoxyCodeLine{00110\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{struct_inference_params_a18b2cd2fbb01afac1843f5bb0a2eb22c}{stream}};}
+\DoxyCodeLine{00111\ \ \ \ \ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{long}\ \textcolor{keywordtype}{long}\ \mbox{\hyperlink{struct_inference_params_ab7a1695220547759b8a2878fa619a23a}{seed}};}
+\DoxyCodeLine{00112\ \};}
+\DoxyCodeLine{00113\ }
+\DoxyCodeLine{00114\ \textcolor{comment}{//\ Define\ to\_json\ for\ Delta\ struct}}
+\DoxyCodeLine{00115\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{api-types_8hpp_ae1b3ddda78f3a7aaba48dd7d81382f3d}{to\_json}}(\mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}}\&\ j,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{struct_chat_message_delta}{ChatMessageDelta}}\&\ msg)\ \{}
+\DoxyCodeLine{00116\ \ \ \ \ j\ =\ \mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}}\{\{\textcolor{stringliteral}{"{}role"{}},\ msg.\mbox{\hyperlink{struct_chat_message_delta_a40070636031bf2feae0e189cdd3e0bfd}{role}}\},\ \{\textcolor{stringliteral}{"{}content"{}},\ msg.\mbox{\hyperlink{struct_chat_message_delta_ac23b4ce9ca4a6d4b3848225386ca6819}{content}}\}\};}
+\DoxyCodeLine{00117\ \}}
+\DoxyCodeLine{00118\ }
+\DoxyCodeLine{00119\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{api-types_8hpp_ae1b3ddda78f3a7aaba48dd7d81382f3d}{to\_json}}(\mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}}\&\ j,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{struct_chat_message}{ChatMessage}}\&\ msg)\ \{}
+\DoxyCodeLine{00120\ \ \ \ \ j\ =\ \mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}}\{\{\textcolor{stringliteral}{"{}role"{}},\ msg.\mbox{\hyperlink{struct_chat_message_a2fe438e92a64356d436e62465bdab515}{role}}\},\ \{\textcolor{stringliteral}{"{}content"{}},\ msg.\mbox{\hyperlink{struct_chat_message_a73d91c015a029aba1928441650fbc210}{content}}\}\};}
+\DoxyCodeLine{00121\ \}}
+\DoxyCodeLine{00122\ }
+\DoxyCodeLine{00123\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{api-types_8hpp_ae1b3ddda78f3a7aaba48dd7d81382f3d}{to\_json}}(\mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}}\&\ j,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{struct_chunk_choice}{ChunkChoice}}\&\ choice)\ \{}
+\DoxyCodeLine{00124\ \ \ \ \ j\ =\ \mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}}\{\{\textcolor{stringliteral}{"{}index"{}},\ choice.\mbox{\hyperlink{struct_chunk_choice_aa8065aaaf62e8d07f3f367b66ec69b53}{index}}\},\ \{\textcolor{stringliteral}{"{}delta"{}},\ choice.\mbox{\hyperlink{struct_chunk_choice_a6512fb47e12b28444d8bd723606f9290}{delta}}\},\ \{\textcolor{stringliteral}{"{}finish\_reason"{}},\ choice.\mbox{\hyperlink{struct_chunk_choice_acf5746eddf46a7ec449e3183713fbae7}{finish\_reason}}\}\};}
+\DoxyCodeLine{00125\ \}}
+\DoxyCodeLine{00126\ }
+\DoxyCodeLine{00127\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{api-types_8hpp_ae1b3ddda78f3a7aaba48dd7d81382f3d}{to\_json}}(\mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}}\&\ j,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{struct_choice}{Choice}}\&\ choice)\ \{}
+\DoxyCodeLine{00128\ \ \ \ \ j\ =\ \mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}}\{\{\textcolor{stringliteral}{"{}index"{}},\ choice.\mbox{\hyperlink{struct_choice_a4424daeb40e3c4d9e92fd49fab4d6c77}{index}}\},\ \{\textcolor{stringliteral}{"{}message"{}},\ choice.\mbox{\hyperlink{struct_choice_a178f81b1e509d721def578675861c5fa}{message}}\},\ \{\textcolor{stringliteral}{"{}finish\_reason"{}},\ choice.\mbox{\hyperlink{struct_choice_ac0fb05c9ae7d91596c09d3daff38c50b}{finish\_reason}}\}\};}
+\DoxyCodeLine{00129\ \}}
+\DoxyCodeLine{00130\ }
+\DoxyCodeLine{00131\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{api-types_8hpp_ae1b3ddda78f3a7aaba48dd7d81382f3d}{to\_json}}(\mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}}\&\ j,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{struct_chat_completion_chunk}{ChatCompletionChunk}}\&\ completion)\ \{}
+\DoxyCodeLine{00132\ \ \ \ \ j\ =\ \mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}}\{\{\textcolor{stringliteral}{"{}id"{}},\ completion.\mbox{\hyperlink{struct_chat_completion_chunk_ac74187ed83c1f9ca31f4f5722f1d207e}{id}}\},}
+\DoxyCodeLine{00133\ \ \ \ \ \ \ \ \ \{\textcolor{stringliteral}{"{}object"{}},\ completion.\mbox{\hyperlink{struct_chat_completion_chunk_a5ef1b9678785010b346ed9b5e6ccccf9}{object}}\},}
+\DoxyCodeLine{00134\ \ \ \ \ \ \ \ \ \{\textcolor{stringliteral}{"{}created"{}},\ completion.\mbox{\hyperlink{struct_chat_completion_chunk_a41894c0082eb0845bef56b6ea22fbb28}{created}}\},}
+\DoxyCodeLine{00135\ \ \ \ \ \ \ \ \ \{\textcolor{stringliteral}{"{}model"{}},\ completion.\mbox{\hyperlink{struct_chat_completion_chunk_a1106977ac3b0f11e29c2fd227e7bf1ea}{model}}\},}
+\DoxyCodeLine{00136\ \ \ \ \ \ \ \ \ \{\textcolor{stringliteral}{"{}choices"{}},\ completion.\mbox{\hyperlink{struct_chat_completion_chunk_afad26abeb7047436b283411a378e517b}{choices}}\}\};}
+\DoxyCodeLine{00137\ \}}
+\DoxyCodeLine{00138\ }
+\DoxyCodeLine{00139\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{api-types_8hpp_ae1b3ddda78f3a7aaba48dd7d81382f3d}{to\_json}}(\mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}}\&\ j,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{struct_chat_usage}{ChatUsage}}\&\ \mbox{\hyperlink{dllama-api_8cpp_a2ef30c42cbc289d899a8be5d2d8f77d0}{usage}})\ \{}
+\DoxyCodeLine{00140\ \ \ \ \ j\ =\ \mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}}\{\{\textcolor{stringliteral}{"{}completion\_tokens"{}},\ \mbox{\hyperlink{dllama-api_8cpp_a2ef30c42cbc289d899a8be5d2d8f77d0}{usage}}.completion\_tokens\},}
+\DoxyCodeLine{00141\ \ \ \ \ \ \ \ \ \{\textcolor{stringliteral}{"{}prompt\_tokens"{}},\ \mbox{\hyperlink{dllama-api_8cpp_a2ef30c42cbc289d899a8be5d2d8f77d0}{usage}}.prompt\_tokens\},}
+\DoxyCodeLine{00142\ \ \ \ \ \ \ \ \ \{\textcolor{stringliteral}{"{}total\_tokens"{}},\ \mbox{\hyperlink{dllama-api_8cpp_a2ef30c42cbc289d899a8be5d2d8f77d0}{usage}}.total\_tokens\}\};}
+\DoxyCodeLine{00143\ \}}
+\DoxyCodeLine{00144\ }
+\DoxyCodeLine{00145\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{api-types_8hpp_ae1b3ddda78f3a7aaba48dd7d81382f3d}{to\_json}}(\mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}}\&\ j,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{struct_chat_completion}{ChatCompletion}}\&\ completion)\ \{}
+\DoxyCodeLine{00146\ \ \ \ \ j\ =\ \mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}}\{\{\textcolor{stringliteral}{"{}id"{}},\ completion.\mbox{\hyperlink{struct_chat_completion_a2c08543dd54ccf6edf18b42754850dc2}{id}}\},}
+\DoxyCodeLine{00147\ \ \ \ \ \ \ \ \ \{\textcolor{stringliteral}{"{}object"{}},\ completion.\mbox{\hyperlink{struct_chat_completion_a6d80f61db52f73125759a310cb26d22f}{object}}\},}
+\DoxyCodeLine{00148\ \ \ \ \ \ \ \ \ \{\textcolor{stringliteral}{"{}created"{}},\ completion.\mbox{\hyperlink{struct_chat_completion_a716e96ddd4dc58bed8b48a23b44db8fe}{created}}\},}
+\DoxyCodeLine{00149\ \ \ \ \ \ \ \ \ \{\textcolor{stringliteral}{"{}model"{}},\ completion.\mbox{\hyperlink{struct_chat_completion_a6498431e2ea281a95c8331a5b90ec954}{model}}\},}
+\DoxyCodeLine{00150\ \ \ \ \ \ \ \ \ \{\textcolor{stringliteral}{"{}usage"{}},\ completion.\mbox{\hyperlink{struct_chat_completion_a7db74aad6ac6f3c4f97f5ed4455251fa}{usage}}\},}
+\DoxyCodeLine{00151\ \ \ \ \ \ \ \ \ \{\textcolor{stringliteral}{"{}choices"{}},\ completion.\mbox{\hyperlink{struct_chat_completion_ab97c41821e991fe6beb1af344e853cae}{choices}}\}\};}
+\DoxyCodeLine{00152\ \}}
+\DoxyCodeLine{00153\ }
+\DoxyCodeLine{00154\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{api-types_8hpp_ae1b3ddda78f3a7aaba48dd7d81382f3d}{to\_json}}(\mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}}\&\ j,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{struct_model}{Model}}\&\ model)\ \{}
+\DoxyCodeLine{00155\ \ \ \ \ j\ =\ \mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}}\{\{\textcolor{stringliteral}{"{}id"{}},\ model.\mbox{\hyperlink{struct_model_a92ed07039f26fe6a54fef65abe4c06e3}{id}}\},}
+\DoxyCodeLine{00156\ \ \ \ \ \ \ \ \ \{\textcolor{stringliteral}{"{}object"{}},\ model.\mbox{\hyperlink{struct_model_aeccd404977b42ee2dd304c28928833e8}{object}}\},}
+\DoxyCodeLine{00157\ \ \ \ \ \ \ \ \ \{\textcolor{stringliteral}{"{}created"{}},\ model.\mbox{\hyperlink{struct_model_ae226b62a41276b04937d1a06bce3fa95}{created}}\},}
+\DoxyCodeLine{00158\ \ \ \ \ \ \ \ \ \{\textcolor{stringliteral}{"{}owned\_by"{}},\ model.\mbox{\hyperlink{struct_model_a198c43e6c8e261adda0d9d50a583c96e}{owned\_by}}\}\};}
+\DoxyCodeLine{00159\ \}}
+\DoxyCodeLine{00160\ }
+\DoxyCodeLine{00161\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{api-types_8hpp_ae1b3ddda78f3a7aaba48dd7d81382f3d}{to\_json}}(\mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}}\&\ j,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{struct_model_list}{ModelList}}\&\ models)\ \{}
+\DoxyCodeLine{00162\ \ \ \ \ j\ =\ \mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}}\{\{\textcolor{stringliteral}{"{}object"{}},\ models.\mbox{\hyperlink{struct_model_list_ac6aa17dee36138bfd56629f356c4639e}{object}}\},}
+\DoxyCodeLine{00163\ \ \ \ \ \ \ \ \ \{\textcolor{stringliteral}{"{}data"{}},\ models.\mbox{\hyperlink{struct_model_list_af62341ea94d6ccef26b130b906541764}{data}}\}\};}
+\DoxyCodeLine{00164\ \}}
+\DoxyCodeLine{00165\ }
+\DoxyCodeLine{00166\ std::vector<ChatMessage>\ \mbox{\hyperlink{api-types_8hpp_a1814e0cd98f752a40ffe4c0566011922}{parseChatMessages}}(\mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}}\ \&\mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}})\{}
+\DoxyCodeLine{00167\ \ \ \ \ std::vector<ChatMessage>\ messages;}
+\DoxyCodeLine{00168\ \ \ \ \ messages.reserve(\mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}}.size());}
+\DoxyCodeLine{00169\ }
+\DoxyCodeLine{00170\ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keyword}{const}\ \textcolor{keyword}{auto}\&\ item\ :\ \mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}})\ \{}
+\DoxyCodeLine{00171\ \ \ \ \ \ \ \ \ messages.emplace\_back(}
+\DoxyCodeLine{00172\ \ \ \ \ \ \ \ \ \ \ \ item[\textcolor{stringliteral}{"{}role"{}}].\textcolor{keyword}{template}\ get<std::string>(),}
+\DoxyCodeLine{00173\ \ \ \ \ \ \ \ \ \ \ \ item[\textcolor{stringliteral}{"{}content"{}}].template\ get<std::string>()}
+\DoxyCodeLine{00174\ \ \ \ \ \ \ \ \ );}
+\DoxyCodeLine{00175\ \ \ \ \ \}}
+\DoxyCodeLine{00176\ \ \ \ \ \textcolor{keywordflow}{return}\ messages;}
+\DoxyCodeLine{00177\ \}}
+\DoxyCodeLine{00178\ }
+\DoxyCodeLine{00179\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

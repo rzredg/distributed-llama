@@ -1,0 +1,90 @@
+\doxysection{app.\+hpp File Reference}
+\hypertarget{app_8hpp}{}\label{app_8hpp}\index{app.hpp@{app.hpp}}
+{\ttfamily \#include $<$chrono$>$}\newline
+{\ttfamily \#include "{}nn/nn-\/core.\+hpp"{}}\newline
+{\ttfamily \#include "{}nn/nn-\/cpu.\+hpp"{}}\newline
+{\ttfamily \#include "{}tokenizer.\+hpp"{}}\newline
+{\ttfamily \#include "{}llm.\+hpp"{}}\newline
+Include dependency graph for app.\+hpp\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{app_8hpp__incl}
+\end{center}
+\end{figure}
+This graph shows which files directly or indirectly include this file\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=309pt]{app_8hpp__dep__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+class \mbox{\hyperlink{class_app_cli_args}{App\+Cli\+Args}}
+\item 
+struct \mbox{\hyperlink{struct_llm_control_packet}{Llm\+Control\+Packet}}
+\item 
+class \mbox{\hyperlink{class_root_llm_inference}{Root\+Llm\+Inference}}
+\item 
+class \mbox{\hyperlink{class_worker_llm_inference}{Worker\+Llm\+Inference}}
+\item 
+struct \mbox{\hyperlink{struct_app_inference_context}{App\+Inference\+Context}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{app_8hpp_abef2a82e0dd0ae18b1a0b6b356a316af}{run\+Inference\+App}} (\mbox{\hyperlink{class_app_cli_args}{App\+Cli\+Args}} \texorpdfstring{$\ast$}{*}args, void(\texorpdfstring{$\ast$}{*}handler)(\mbox{\hyperlink{struct_app_inference_context}{App\+Inference\+Context}} \texorpdfstring{$\ast$}{*}context))
+\item 
+void \mbox{\hyperlink{app_8hpp_ad71c7cbe3f46bdcb96146f4b36f19bf5}{run\+Worker\+App}} (\mbox{\hyperlink{class_app_cli_args}{App\+Cli\+Args}} \texorpdfstring{$\ast$}{*}args)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Function Documentation}
+\Hypertarget{app_8hpp_abef2a82e0dd0ae18b1a0b6b356a316af}\label{app_8hpp_abef2a82e0dd0ae18b1a0b6b356a316af} 
+\index{app.hpp@{app.hpp}!runInferenceApp@{runInferenceApp}}
+\index{runInferenceApp@{runInferenceApp}!app.hpp@{app.hpp}}
+\doxysubsubsection{\texorpdfstring{runInferenceApp()}{runInferenceApp()}}
+{\footnotesize\ttfamily void run\+Inference\+App (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_app_cli_args}{App\+Cli\+Args}} \texorpdfstring{$\ast$}{*}}]{args,  }\item[{void(\texorpdfstring{$\ast$}{*})(\mbox{\hyperlink{struct_app_inference_context}{App\+Inference\+Context}} \texorpdfstring{$\ast$}{*}context)}]{handler }\end{DoxyParamCaption})}
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{app_8hpp_abef2a82e0dd0ae18b1a0b6b356a316af_cgraph}
+\end{center}
+\end{figure}
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=240pt]{app_8hpp_abef2a82e0dd0ae18b1a0b6b356a316af_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{app_8hpp_ad71c7cbe3f46bdcb96146f4b36f19bf5}\label{app_8hpp_ad71c7cbe3f46bdcb96146f4b36f19bf5} 
+\index{app.hpp@{app.hpp}!runWorkerApp@{runWorkerApp}}
+\index{runWorkerApp@{runWorkerApp}!app.hpp@{app.hpp}}
+\doxysubsubsection{\texorpdfstring{runWorkerApp()}{runWorkerApp()}}
+{\footnotesize\ttfamily void run\+Worker\+App (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_app_cli_args}{App\+Cli\+Args}} \texorpdfstring{$\ast$}{*}}]{args }\end{DoxyParamCaption})}
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=312pt]{app_8hpp_ad71c7cbe3f46bdcb96146f4b36f19bf5_cgraph}
+\end{center}
+\end{figure}
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=231pt]{app_8hpp_ad71c7cbe3f46bdcb96146f4b36f19bf5_icgraph}
+\end{center}
+\end{figure}

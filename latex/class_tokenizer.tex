@@ -1,0 +1,235 @@
+\doxysection{Tokenizer Class Reference}
+\hypertarget{class_tokenizer}{}\label{class_tokenizer}\index{Tokenizer@{Tokenizer}}
+
+
+{\ttfamily \#include $<$tokenizer.\+hpp$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_tokenizer_aa8209494b7d913a25a0d7d39cc932093}{Tokenizer}} (const char \texorpdfstring{$\ast$}{*}tokenizer\+\_\+path)
+\item 
+\mbox{\hyperlink{class_tokenizer_a3f60f887953edf0f95ba5f36102f7017}{\texorpdfstring{$\sim$}{\string~}\+Tokenizer}} ()
+\item 
+void \mbox{\hyperlink{class_tokenizer_a7371749bb074c6a279902dc2efdbb9da}{print\+Header}} ()
+\item 
+int \mbox{\hyperlink{class_tokenizer_ad6ae9281ac74fa85ec9a9d743b9731d0}{find\+Special\+Token\+Start\+With}} (char \texorpdfstring{$\ast$}{*}piece)
+\item 
+int \mbox{\hyperlink{class_tokenizer_a0fd690b9cd385079222cd8099ac97216}{find\+Regular\+Token}} (char \texorpdfstring{$\ast$}{*}piece)
+\item 
+void \mbox{\hyperlink{class_tokenizer_a08fed04b0b0bfd96e99d07c78e6dc9f7}{encode}} (char \texorpdfstring{$\ast$}{*}text, int \texorpdfstring{$\ast$}{*}tokens, int \texorpdfstring{$\ast$}{*}n\+Tokens, bool is\+Start, bool add\+Special\+Tokens)
+\item 
+bool \mbox{\hyperlink{class_tokenizer_a1e5caf6410aac2862d3a41d1e39dbd5d}{is\+Eos}} (int token)
+\item 
+char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_tokenizer_a7e035919b60d5a165efa96ab9d5306e0}{decode}} (int token)
+\item 
+void \mbox{\hyperlink{class_tokenizer_aa0eff762efbc526cd2d3d362ddfe5d73}{reset\+Decoder}} ()
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+std\+::vector$<$ int $>$ \mbox{\hyperlink{class_tokenizer_aa5e912ce1a8ad17b0dc59ab922061bd2}{eos\+Token\+Ids}}
+\item 
+unsigned int \mbox{\hyperlink{class_tokenizer_a78c770e5ddeb7acdc0efa5df1b0829fd}{vocab\+Size}}
+\item 
+char \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_tokenizer_a5f0bb7d339c328b06b7f8f0d7220e185}{vocab}}
+\item 
+int \mbox{\hyperlink{class_tokenizer_a234ea6f3e83c0227806e7f389e15ad4f}{bos\+Id}}
+\item 
+bool \mbox{\hyperlink{class_tokenizer_a0b95fb1ad9d9fb7005099a0ca40b71db}{add\+Bos}}
+\item 
+char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_tokenizer_add6435b2bf2815c6ba43c60092d62fa3}{chat\+Template}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_tokenizer_aa8209494b7d913a25a0d7d39cc932093}\label{class_tokenizer_aa8209494b7d913a25a0d7d39cc932093} 
+\index{Tokenizer@{Tokenizer}!Tokenizer@{Tokenizer}}
+\index{Tokenizer@{Tokenizer}!Tokenizer@{Tokenizer}}
+\doxysubsubsection{\texorpdfstring{Tokenizer()}{Tokenizer()}}
+{\footnotesize\ttfamily Tokenizer\+::\+Tokenizer (\begin{DoxyParamCaption}\item[{const char \texorpdfstring{$\ast$}{*}}]{tokenizer\+\_\+path }\end{DoxyParamCaption})}
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=307pt]{class_tokenizer_aa8209494b7d913a25a0d7d39cc932093_cgraph}
+\end{center}
+\end{figure}
+\Hypertarget{class_tokenizer_a3f60f887953edf0f95ba5f36102f7017}\label{class_tokenizer_a3f60f887953edf0f95ba5f36102f7017} 
+\index{Tokenizer@{Tokenizer}!````~Tokenizer@{\texorpdfstring{$\sim$}{\string~}Tokenizer}}
+\index{````~Tokenizer@{\texorpdfstring{$\sim$}{\string~}Tokenizer}!Tokenizer@{Tokenizer}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}Tokenizer()}{\string~Tokenizer()}}
+{\footnotesize\ttfamily Tokenizer\+::\texorpdfstring{$\sim$}{\string~}\+Tokenizer (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_tokenizer_a7e035919b60d5a165efa96ab9d5306e0}\label{class_tokenizer_a7e035919b60d5a165efa96ab9d5306e0} 
+\index{Tokenizer@{Tokenizer}!decode@{decode}}
+\index{decode@{decode}!Tokenizer@{Tokenizer}}
+\doxysubsubsection{\texorpdfstring{decode()}{decode()}}
+{\footnotesize\ttfamily char \texorpdfstring{$\ast$}{*} Tokenizer\+::decode (\begin{DoxyParamCaption}\item[{int}]{token }\end{DoxyParamCaption})}
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=300pt]{class_tokenizer_a7e035919b60d5a165efa96ab9d5306e0_cgraph}
+\end{center}
+\end{figure}
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{class_tokenizer_a7e035919b60d5a165efa96ab9d5306e0_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{class_tokenizer_a08fed04b0b0bfd96e99d07c78e6dc9f7}\label{class_tokenizer_a08fed04b0b0bfd96e99d07c78e6dc9f7} 
+\index{Tokenizer@{Tokenizer}!encode@{encode}}
+\index{encode@{encode}!Tokenizer@{Tokenizer}}
+\doxysubsubsection{\texorpdfstring{encode()}{encode()}}
+{\footnotesize\ttfamily void Tokenizer\+::encode (\begin{DoxyParamCaption}\item[{char \texorpdfstring{$\ast$}{*}}]{text,  }\item[{int \texorpdfstring{$\ast$}{*}}]{tokens,  }\item[{int \texorpdfstring{$\ast$}{*}}]{n\+Tokens,  }\item[{bool}]{is\+Start,  }\item[{bool}]{add\+Special\+Tokens }\end{DoxyParamCaption})}
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{class_tokenizer_a08fed04b0b0bfd96e99d07c78e6dc9f7_cgraph}
+\end{center}
+\end{figure}
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{class_tokenizer_a08fed04b0b0bfd96e99d07c78e6dc9f7_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{class_tokenizer_a0fd690b9cd385079222cd8099ac97216}\label{class_tokenizer_a0fd690b9cd385079222cd8099ac97216} 
+\index{Tokenizer@{Tokenizer}!findRegularToken@{findRegularToken}}
+\index{findRegularToken@{findRegularToken}!Tokenizer@{Tokenizer}}
+\doxysubsubsection{\texorpdfstring{findRegularToken()}{findRegularToken()}}
+{\footnotesize\ttfamily int Tokenizer\+::find\+Regular\+Token (\begin{DoxyParamCaption}\item[{char \texorpdfstring{$\ast$}{*}}]{piece }\end{DoxyParamCaption})}
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=341pt]{class_tokenizer_a0fd690b9cd385079222cd8099ac97216_cgraph}
+\end{center}
+\end{figure}
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{class_tokenizer_a0fd690b9cd385079222cd8099ac97216_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{class_tokenizer_ad6ae9281ac74fa85ec9a9d743b9731d0}\label{class_tokenizer_ad6ae9281ac74fa85ec9a9d743b9731d0} 
+\index{Tokenizer@{Tokenizer}!findSpecialTokenStartWith@{findSpecialTokenStartWith}}
+\index{findSpecialTokenStartWith@{findSpecialTokenStartWith}!Tokenizer@{Tokenizer}}
+\doxysubsubsection{\texorpdfstring{findSpecialTokenStartWith()}{findSpecialTokenStartWith()}}
+{\footnotesize\ttfamily int Tokenizer\+::find\+Special\+Token\+Start\+With (\begin{DoxyParamCaption}\item[{char \texorpdfstring{$\ast$}{*}}]{piece }\end{DoxyParamCaption})}
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{class_tokenizer_ad6ae9281ac74fa85ec9a9d743b9731d0_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{class_tokenizer_a1e5caf6410aac2862d3a41d1e39dbd5d}\label{class_tokenizer_a1e5caf6410aac2862d3a41d1e39dbd5d} 
+\index{Tokenizer@{Tokenizer}!isEos@{isEos}}
+\index{isEos@{isEos}!Tokenizer@{Tokenizer}}
+\doxysubsubsection{\texorpdfstring{isEos()}{isEos()}}
+{\footnotesize\ttfamily bool Tokenizer\+::is\+Eos (\begin{DoxyParamCaption}\item[{int}]{token }\end{DoxyParamCaption})}
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{class_tokenizer_a1e5caf6410aac2862d3a41d1e39dbd5d_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{class_tokenizer_a7371749bb074c6a279902dc2efdbb9da}\label{class_tokenizer_a7371749bb074c6a279902dc2efdbb9da} 
+\index{Tokenizer@{Tokenizer}!printHeader@{printHeader}}
+\index{printHeader@{printHeader}!Tokenizer@{Tokenizer}}
+\doxysubsubsection{\texorpdfstring{printHeader()}{printHeader()}}
+{\footnotesize\ttfamily void Tokenizer\+::print\+Header (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{class_tokenizer_a7371749bb074c6a279902dc2efdbb9da_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{class_tokenizer_aa0eff762efbc526cd2d3d362ddfe5d73}\label{class_tokenizer_aa0eff762efbc526cd2d3d362ddfe5d73} 
+\index{Tokenizer@{Tokenizer}!resetDecoder@{resetDecoder}}
+\index{resetDecoder@{resetDecoder}!Tokenizer@{Tokenizer}}
+\doxysubsubsection{\texorpdfstring{resetDecoder()}{resetDecoder()}}
+{\footnotesize\ttfamily void Tokenizer\+::reset\+Decoder (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{class_tokenizer_aa0eff762efbc526cd2d3d362ddfe5d73_icgraph}
+\end{center}
+\end{figure}
+
+
+\doxysubsection{Member Data Documentation}
+\Hypertarget{class_tokenizer_a0b95fb1ad9d9fb7005099a0ca40b71db}\label{class_tokenizer_a0b95fb1ad9d9fb7005099a0ca40b71db} 
+\index{Tokenizer@{Tokenizer}!addBos@{addBos}}
+\index{addBos@{addBos}!Tokenizer@{Tokenizer}}
+\doxysubsubsection{\texorpdfstring{addBos}{addBos}}
+{\footnotesize\ttfamily bool Tokenizer\+::add\+Bos}
+
+\Hypertarget{class_tokenizer_a234ea6f3e83c0227806e7f389e15ad4f}\label{class_tokenizer_a234ea6f3e83c0227806e7f389e15ad4f} 
+\index{Tokenizer@{Tokenizer}!bosId@{bosId}}
+\index{bosId@{bosId}!Tokenizer@{Tokenizer}}
+\doxysubsubsection{\texorpdfstring{bosId}{bosId}}
+{\footnotesize\ttfamily int Tokenizer\+::bos\+Id}
+
+\Hypertarget{class_tokenizer_add6435b2bf2815c6ba43c60092d62fa3}\label{class_tokenizer_add6435b2bf2815c6ba43c60092d62fa3} 
+\index{Tokenizer@{Tokenizer}!chatTemplate@{chatTemplate}}
+\index{chatTemplate@{chatTemplate}!Tokenizer@{Tokenizer}}
+\doxysubsubsection{\texorpdfstring{chatTemplate}{chatTemplate}}
+{\footnotesize\ttfamily char\texorpdfstring{$\ast$}{*} Tokenizer\+::chat\+Template}
+
+\Hypertarget{class_tokenizer_aa5e912ce1a8ad17b0dc59ab922061bd2}\label{class_tokenizer_aa5e912ce1a8ad17b0dc59ab922061bd2} 
+\index{Tokenizer@{Tokenizer}!eosTokenIds@{eosTokenIds}}
+\index{eosTokenIds@{eosTokenIds}!Tokenizer@{Tokenizer}}
+\doxysubsubsection{\texorpdfstring{eosTokenIds}{eosTokenIds}}
+{\footnotesize\ttfamily std\+::vector$<$int$>$ Tokenizer\+::eos\+Token\+Ids}
+
+\Hypertarget{class_tokenizer_a5f0bb7d339c328b06b7f8f0d7220e185}\label{class_tokenizer_a5f0bb7d339c328b06b7f8f0d7220e185} 
+\index{Tokenizer@{Tokenizer}!vocab@{vocab}}
+\index{vocab@{vocab}!Tokenizer@{Tokenizer}}
+\doxysubsubsection{\texorpdfstring{vocab}{vocab}}
+{\footnotesize\ttfamily char\texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*} Tokenizer\+::vocab}
+
+\Hypertarget{class_tokenizer_a78c770e5ddeb7acdc0efa5df1b0829fd}\label{class_tokenizer_a78c770e5ddeb7acdc0efa5df1b0829fd} 
+\index{Tokenizer@{Tokenizer}!vocabSize@{vocabSize}}
+\index{vocabSize@{vocabSize}!Tokenizer@{Tokenizer}}
+\doxysubsubsection{\texorpdfstring{vocabSize}{vocabSize}}
+{\footnotesize\ttfamily unsigned int Tokenizer\+::vocab\+Size}
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{tokenizer_8hpp}{tokenizer.\+hpp}}\item 
+\mbox{\hyperlink{tokenizer_8cpp}{tokenizer.\+cpp}}\end{DoxyCompactItemize}

@@ -1,0 +1,246 @@
+\doxysection{App\+Cli\+Args Class Reference}
+\hypertarget{class_app_cli_args}{}\label{class_app_cli_args}\index{AppCliArgs@{AppCliArgs}}
+
+
+{\ttfamily \#include $<$app.\+hpp$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_app_cli_args_a003870ed2ac4c7a29b740ec8f8eae4c8}{\texorpdfstring{$\sim$}{\string~}\+App\+Cli\+Args}} ()
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static \mbox{\hyperlink{class_app_cli_args}{App\+Cli\+Args}} \mbox{\hyperlink{class_app_cli_args_a164607b8f881a362f73c82f3f0f2d481}{parse}} (int argc, char \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*}argv, bool has\+Mode)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_app_cli_args_a86b905e523ac855678c94a0d59971068}{mode}}
+\item 
+Nn\+Uint \mbox{\hyperlink{class_app_cli_args_a87ebbcf01e2fdce40a0a343cf44b6716}{n\+Threads}}
+\item 
+Nn\+Uint \mbox{\hyperlink{class_app_cli_args_af064f2801f6fa37d04e31b3e557a8e0d}{n\+Batches}}
+\item 
+bool \mbox{\hyperlink{class_app_cli_args_ac4847f23ef03146636963cb653bccde1}{info}}
+\item 
+bool \mbox{\hyperlink{class_app_cli_args_a7175d99cf28e3684cea723844460291f}{help}}
+\item 
+char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_app_cli_args_adbfd83b473cbdc1ac1136836027db054}{model\+Path}}
+\item 
+char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_app_cli_args_a933fd83b9d9f63170c49895f41497426}{tokenizer\+Path}}
+\item 
+char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_app_cli_args_a4eecc503b3fcfb9780d4cc35ab05848f}{prompt}}
+\item 
+Nn\+Float\+Type \mbox{\hyperlink{class_app_cli_args_a182d7ba16314441921e3e2925d4290c5}{sync\+Type}}
+\item 
+Nn\+Uint \mbox{\hyperlink{class_app_cli_args_ac5115aa81524b1ca925f1b87cef0832f}{n\+Workers}}
+\item 
+char \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_app_cli_args_a7ed07534073743c29417acc5c8ad6db0}{worker\+Hosts}}
+\item 
+Nn\+Uint \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_app_cli_args_aa082180881aa8a146a0486a4f1bd0337}{worker\+Ports}}
+\item 
+float \mbox{\hyperlink{class_app_cli_args_a0b96c5b4f1f4ad40894fc7b965614eec}{temperature}}
+\item 
+float \mbox{\hyperlink{class_app_cli_args_aa05895a43825699884d3d53ab3f9872a}{topp}}
+\item 
+Nn\+Uint \mbox{\hyperlink{class_app_cli_args_a7e9d7648731d8c75254b03e42db37a5a}{steps}}
+\item 
+bool \mbox{\hyperlink{class_app_cli_args_ad0f019e9a1e3b7cfc0771803a1de1d95}{benchmark}}
+\item 
+unsigned long long \mbox{\hyperlink{class_app_cli_args_a3aa60ffd7ce144d5e7e70aaa963303b5}{seed}}
+\item 
+\mbox{\hyperlink{tokenizer_8hpp_a34a49339011ec90768afdb73eee227ab}{Chat\+Template\+Type}} \mbox{\hyperlink{class_app_cli_args_a7418f656f73c7c7724dab75fab2613b6}{chat\+Template\+Type}}
+\item 
+Nn\+Uint \mbox{\hyperlink{class_app_cli_args_afbf7026ba0bbf7092aef14c02e7f0249}{max\+Seq\+Len}}
+\item 
+bool \mbox{\hyperlink{class_app_cli_args_a0667f73565ba14bb22a6fa7704376f84}{net\+Turbo}}
+\item 
+int \mbox{\hyperlink{class_app_cli_args_a0c94e4e53d058b432fb5283618c239ba}{gpu\+Index}}
+\item 
+int \mbox{\hyperlink{class_app_cli_args_ab0cb72dfa207c78f561464b3803b2206}{gpu\+Segment\+From}}
+\item 
+int \mbox{\hyperlink{class_app_cli_args_a9d189910695eda4427ab389cb54f995b}{gpu\+Segment\+To}}
+\item 
+Nn\+Uint \mbox{\hyperlink{class_app_cli_args_a874398b07ffe5ce685be136a898b5e42}{port}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_app_cli_args_a003870ed2ac4c7a29b740ec8f8eae4c8}\label{class_app_cli_args_a003870ed2ac4c7a29b740ec8f8eae4c8} 
+\index{AppCliArgs@{AppCliArgs}!````~AppCliArgs@{\texorpdfstring{$\sim$}{\string~}AppCliArgs}}
+\index{````~AppCliArgs@{\texorpdfstring{$\sim$}{\string~}AppCliArgs}!AppCliArgs@{AppCliArgs}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}AppCliArgs()}{\string~AppCliArgs()}}
+{\footnotesize\ttfamily App\+Cli\+Args\+::\texorpdfstring{$\sim$}{\string~}\+App\+Cli\+Args (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_app_cli_args_a164607b8f881a362f73c82f3f0f2d481}\label{class_app_cli_args_a164607b8f881a362f73c82f3f0f2d481} 
+\index{AppCliArgs@{AppCliArgs}!parse@{parse}}
+\index{parse@{parse}!AppCliArgs@{AppCliArgs}}
+\doxysubsubsection{\texorpdfstring{parse()}{parse()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{class_app_cli_args}{App\+Cli\+Args}} App\+Cli\+Args\+::parse (\begin{DoxyParamCaption}\item[{int}]{argc,  }\item[{char \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*}}]{argv,  }\item[{bool}]{has\+Mode }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=249pt]{class_app_cli_args_a164607b8f881a362f73c82f3f0f2d481_icgraph}
+\end{center}
+\end{figure}
+
+
+\doxysubsection{Member Data Documentation}
+\Hypertarget{class_app_cli_args_ad0f019e9a1e3b7cfc0771803a1de1d95}\label{class_app_cli_args_ad0f019e9a1e3b7cfc0771803a1de1d95} 
+\index{AppCliArgs@{AppCliArgs}!benchmark@{benchmark}}
+\index{benchmark@{benchmark}!AppCliArgs@{AppCliArgs}}
+\doxysubsubsection{\texorpdfstring{benchmark}{benchmark}}
+{\footnotesize\ttfamily bool App\+Cli\+Args\+::benchmark}
+
+\Hypertarget{class_app_cli_args_a7418f656f73c7c7724dab75fab2613b6}\label{class_app_cli_args_a7418f656f73c7c7724dab75fab2613b6} 
+\index{AppCliArgs@{AppCliArgs}!chatTemplateType@{chatTemplateType}}
+\index{chatTemplateType@{chatTemplateType}!AppCliArgs@{AppCliArgs}}
+\doxysubsubsection{\texorpdfstring{chatTemplateType}{chatTemplateType}}
+{\footnotesize\ttfamily \mbox{\hyperlink{tokenizer_8hpp_a34a49339011ec90768afdb73eee227ab}{Chat\+Template\+Type}} App\+Cli\+Args\+::chat\+Template\+Type}
+
+\Hypertarget{class_app_cli_args_a0c94e4e53d058b432fb5283618c239ba}\label{class_app_cli_args_a0c94e4e53d058b432fb5283618c239ba} 
+\index{AppCliArgs@{AppCliArgs}!gpuIndex@{gpuIndex}}
+\index{gpuIndex@{gpuIndex}!AppCliArgs@{AppCliArgs}}
+\doxysubsubsection{\texorpdfstring{gpuIndex}{gpuIndex}}
+{\footnotesize\ttfamily int App\+Cli\+Args\+::gpu\+Index}
+
+\Hypertarget{class_app_cli_args_ab0cb72dfa207c78f561464b3803b2206}\label{class_app_cli_args_ab0cb72dfa207c78f561464b3803b2206} 
+\index{AppCliArgs@{AppCliArgs}!gpuSegmentFrom@{gpuSegmentFrom}}
+\index{gpuSegmentFrom@{gpuSegmentFrom}!AppCliArgs@{AppCliArgs}}
+\doxysubsubsection{\texorpdfstring{gpuSegmentFrom}{gpuSegmentFrom}}
+{\footnotesize\ttfamily int App\+Cli\+Args\+::gpu\+Segment\+From}
+
+\Hypertarget{class_app_cli_args_a9d189910695eda4427ab389cb54f995b}\label{class_app_cli_args_a9d189910695eda4427ab389cb54f995b} 
+\index{AppCliArgs@{AppCliArgs}!gpuSegmentTo@{gpuSegmentTo}}
+\index{gpuSegmentTo@{gpuSegmentTo}!AppCliArgs@{AppCliArgs}}
+\doxysubsubsection{\texorpdfstring{gpuSegmentTo}{gpuSegmentTo}}
+{\footnotesize\ttfamily int App\+Cli\+Args\+::gpu\+Segment\+To}
+
+\Hypertarget{class_app_cli_args_a7175d99cf28e3684cea723844460291f}\label{class_app_cli_args_a7175d99cf28e3684cea723844460291f} 
+\index{AppCliArgs@{AppCliArgs}!help@{help}}
+\index{help@{help}!AppCliArgs@{AppCliArgs}}
+\doxysubsubsection{\texorpdfstring{help}{help}}
+{\footnotesize\ttfamily bool App\+Cli\+Args\+::help}
+
+\Hypertarget{class_app_cli_args_ac4847f23ef03146636963cb653bccde1}\label{class_app_cli_args_ac4847f23ef03146636963cb653bccde1} 
+\index{AppCliArgs@{AppCliArgs}!info@{info}}
+\index{info@{info}!AppCliArgs@{AppCliArgs}}
+\doxysubsubsection{\texorpdfstring{info}{info}}
+{\footnotesize\ttfamily bool App\+Cli\+Args\+::info}
+
+\Hypertarget{class_app_cli_args_afbf7026ba0bbf7092aef14c02e7f0249}\label{class_app_cli_args_afbf7026ba0bbf7092aef14c02e7f0249} 
+\index{AppCliArgs@{AppCliArgs}!maxSeqLen@{maxSeqLen}}
+\index{maxSeqLen@{maxSeqLen}!AppCliArgs@{AppCliArgs}}
+\doxysubsubsection{\texorpdfstring{maxSeqLen}{maxSeqLen}}
+{\footnotesize\ttfamily Nn\+Uint App\+Cli\+Args\+::max\+Seq\+Len}
+
+\Hypertarget{class_app_cli_args_a86b905e523ac855678c94a0d59971068}\label{class_app_cli_args_a86b905e523ac855678c94a0d59971068} 
+\index{AppCliArgs@{AppCliArgs}!mode@{mode}}
+\index{mode@{mode}!AppCliArgs@{AppCliArgs}}
+\doxysubsubsection{\texorpdfstring{mode}{mode}}
+{\footnotesize\ttfamily char\texorpdfstring{$\ast$}{*} App\+Cli\+Args\+::mode}
+
+\Hypertarget{class_app_cli_args_adbfd83b473cbdc1ac1136836027db054}\label{class_app_cli_args_adbfd83b473cbdc1ac1136836027db054} 
+\index{AppCliArgs@{AppCliArgs}!modelPath@{modelPath}}
+\index{modelPath@{modelPath}!AppCliArgs@{AppCliArgs}}
+\doxysubsubsection{\texorpdfstring{modelPath}{modelPath}}
+{\footnotesize\ttfamily char\texorpdfstring{$\ast$}{*} App\+Cli\+Args\+::model\+Path}
+
+\Hypertarget{class_app_cli_args_af064f2801f6fa37d04e31b3e557a8e0d}\label{class_app_cli_args_af064f2801f6fa37d04e31b3e557a8e0d} 
+\index{AppCliArgs@{AppCliArgs}!nBatches@{nBatches}}
+\index{nBatches@{nBatches}!AppCliArgs@{AppCliArgs}}
+\doxysubsubsection{\texorpdfstring{nBatches}{nBatches}}
+{\footnotesize\ttfamily Nn\+Uint App\+Cli\+Args\+::n\+Batches}
+
+\Hypertarget{class_app_cli_args_a0667f73565ba14bb22a6fa7704376f84}\label{class_app_cli_args_a0667f73565ba14bb22a6fa7704376f84} 
+\index{AppCliArgs@{AppCliArgs}!netTurbo@{netTurbo}}
+\index{netTurbo@{netTurbo}!AppCliArgs@{AppCliArgs}}
+\doxysubsubsection{\texorpdfstring{netTurbo}{netTurbo}}
+{\footnotesize\ttfamily bool App\+Cli\+Args\+::net\+Turbo}
+
+\Hypertarget{class_app_cli_args_a87ebbcf01e2fdce40a0a343cf44b6716}\label{class_app_cli_args_a87ebbcf01e2fdce40a0a343cf44b6716} 
+\index{AppCliArgs@{AppCliArgs}!nThreads@{nThreads}}
+\index{nThreads@{nThreads}!AppCliArgs@{AppCliArgs}}
+\doxysubsubsection{\texorpdfstring{nThreads}{nThreads}}
+{\footnotesize\ttfamily Nn\+Uint App\+Cli\+Args\+::n\+Threads}
+
+\Hypertarget{class_app_cli_args_ac5115aa81524b1ca925f1b87cef0832f}\label{class_app_cli_args_ac5115aa81524b1ca925f1b87cef0832f} 
+\index{AppCliArgs@{AppCliArgs}!nWorkers@{nWorkers}}
+\index{nWorkers@{nWorkers}!AppCliArgs@{AppCliArgs}}
+\doxysubsubsection{\texorpdfstring{nWorkers}{nWorkers}}
+{\footnotesize\ttfamily Nn\+Uint App\+Cli\+Args\+::n\+Workers}
+
+\Hypertarget{class_app_cli_args_a874398b07ffe5ce685be136a898b5e42}\label{class_app_cli_args_a874398b07ffe5ce685be136a898b5e42} 
+\index{AppCliArgs@{AppCliArgs}!port@{port}}
+\index{port@{port}!AppCliArgs@{AppCliArgs}}
+\doxysubsubsection{\texorpdfstring{port}{port}}
+{\footnotesize\ttfamily Nn\+Uint App\+Cli\+Args\+::port}
+
+\Hypertarget{class_app_cli_args_a4eecc503b3fcfb9780d4cc35ab05848f}\label{class_app_cli_args_a4eecc503b3fcfb9780d4cc35ab05848f} 
+\index{AppCliArgs@{AppCliArgs}!prompt@{prompt}}
+\index{prompt@{prompt}!AppCliArgs@{AppCliArgs}}
+\doxysubsubsection{\texorpdfstring{prompt}{prompt}}
+{\footnotesize\ttfamily char\texorpdfstring{$\ast$}{*} App\+Cli\+Args\+::prompt}
+
+\Hypertarget{class_app_cli_args_a3aa60ffd7ce144d5e7e70aaa963303b5}\label{class_app_cli_args_a3aa60ffd7ce144d5e7e70aaa963303b5} 
+\index{AppCliArgs@{AppCliArgs}!seed@{seed}}
+\index{seed@{seed}!AppCliArgs@{AppCliArgs}}
+\doxysubsubsection{\texorpdfstring{seed}{seed}}
+{\footnotesize\ttfamily unsigned long long App\+Cli\+Args\+::seed}
+
+\Hypertarget{class_app_cli_args_a7e9d7648731d8c75254b03e42db37a5a}\label{class_app_cli_args_a7e9d7648731d8c75254b03e42db37a5a} 
+\index{AppCliArgs@{AppCliArgs}!steps@{steps}}
+\index{steps@{steps}!AppCliArgs@{AppCliArgs}}
+\doxysubsubsection{\texorpdfstring{steps}{steps}}
+{\footnotesize\ttfamily Nn\+Uint App\+Cli\+Args\+::steps}
+
+\Hypertarget{class_app_cli_args_a182d7ba16314441921e3e2925d4290c5}\label{class_app_cli_args_a182d7ba16314441921e3e2925d4290c5} 
+\index{AppCliArgs@{AppCliArgs}!syncType@{syncType}}
+\index{syncType@{syncType}!AppCliArgs@{AppCliArgs}}
+\doxysubsubsection{\texorpdfstring{syncType}{syncType}}
+{\footnotesize\ttfamily Nn\+Float\+Type App\+Cli\+Args\+::sync\+Type}
+
+\Hypertarget{class_app_cli_args_a0b96c5b4f1f4ad40894fc7b965614eec}\label{class_app_cli_args_a0b96c5b4f1f4ad40894fc7b965614eec} 
+\index{AppCliArgs@{AppCliArgs}!temperature@{temperature}}
+\index{temperature@{temperature}!AppCliArgs@{AppCliArgs}}
+\doxysubsubsection{\texorpdfstring{temperature}{temperature}}
+{\footnotesize\ttfamily float App\+Cli\+Args\+::temperature}
+
+\Hypertarget{class_app_cli_args_a933fd83b9d9f63170c49895f41497426}\label{class_app_cli_args_a933fd83b9d9f63170c49895f41497426} 
+\index{AppCliArgs@{AppCliArgs}!tokenizerPath@{tokenizerPath}}
+\index{tokenizerPath@{tokenizerPath}!AppCliArgs@{AppCliArgs}}
+\doxysubsubsection{\texorpdfstring{tokenizerPath}{tokenizerPath}}
+{\footnotesize\ttfamily char\texorpdfstring{$\ast$}{*} App\+Cli\+Args\+::tokenizer\+Path}
+
+\Hypertarget{class_app_cli_args_aa05895a43825699884d3d53ab3f9872a}\label{class_app_cli_args_aa05895a43825699884d3d53ab3f9872a} 
+\index{AppCliArgs@{AppCliArgs}!topp@{topp}}
+\index{topp@{topp}!AppCliArgs@{AppCliArgs}}
+\doxysubsubsection{\texorpdfstring{topp}{topp}}
+{\footnotesize\ttfamily float App\+Cli\+Args\+::topp}
+
+\Hypertarget{class_app_cli_args_a7ed07534073743c29417acc5c8ad6db0}\label{class_app_cli_args_a7ed07534073743c29417acc5c8ad6db0} 
+\index{AppCliArgs@{AppCliArgs}!workerHosts@{workerHosts}}
+\index{workerHosts@{workerHosts}!AppCliArgs@{AppCliArgs}}
+\doxysubsubsection{\texorpdfstring{workerHosts}{workerHosts}}
+{\footnotesize\ttfamily char\texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*} App\+Cli\+Args\+::worker\+Hosts}
+
+\Hypertarget{class_app_cli_args_aa082180881aa8a146a0486a4f1bd0337}\label{class_app_cli_args_aa082180881aa8a146a0486a4f1bd0337} 
+\index{AppCliArgs@{AppCliArgs}!workerPorts@{workerPorts}}
+\index{workerPorts@{workerPorts}!AppCliArgs@{AppCliArgs}}
+\doxysubsubsection{\texorpdfstring{workerPorts}{workerPorts}}
+{\footnotesize\ttfamily Nn\+Uint\texorpdfstring{$\ast$}{*} App\+Cli\+Args\+::worker\+Ports}
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{app_8hpp}{app.\+hpp}}\item 
+\mbox{\hyperlink{app_8cpp}{app.\+cpp}}\end{DoxyCompactItemize}

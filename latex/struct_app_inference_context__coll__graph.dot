@@ -1,0 +1,18 @@
+digraph "AppInferenceContext"
+{
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  Node1 [id="Node000001",label="AppInferenceContext",height=0.2,width=0.4,color="gray40", fillcolor="grey60", style="filled", fontcolor="black",tooltip=" "];
+  Node2 -> Node1 [id="edge6_Node000001_Node000002",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" args",fontcolor="grey" ];
+  Node2 [id="Node000002",label="AppCliArgs",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$class_app_cli_args.html",tooltip=" "];
+  Node3 -> Node1 [id="edge7_Node000001_Node000003",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" header",fontcolor="grey" ];
+  Node3 [id="Node000003",label="LlmHeader",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$struct_llm_header.html",tooltip=" "];
+  Node4 -> Node1 [id="edge8_Node000001_Node000004",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" inference",fontcolor="grey" ];
+  Node4 [id="Node000004",label="RootLlmInference",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$class_root_llm_inference.html",tooltip=" "];
+  Node5 -> Node1 [id="edge9_Node000001_Node000005",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" tokenizer",fontcolor="grey" ];
+  Node5 [id="Node000005",label="Tokenizer",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$class_tokenizer.html",tooltip=" "];
+  Node6 -> Node1 [id="edge10_Node000001_Node000006",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" sampler",fontcolor="grey" ];
+  Node6 [id="Node000006",label="Sampler",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$class_sampler.html",tooltip=" "];
+}

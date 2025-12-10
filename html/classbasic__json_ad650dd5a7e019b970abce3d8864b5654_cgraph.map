@@ -1,0 +1,17 @@
+<map id="basic_json::is_primitive" name="basic_json::is_primitive">
+<area shape="rect" id="Node000001" title="return whether type is primitive" alt="" coords="5,107,163,133"/>
+<area shape="rect" id="Node000002" href="$classbasic__json.html#abbdd993df08641faa3e24b5d2151e8f8" title="return whether value is a binary array" alt="" coords="216,5,359,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="103,104,151,73,210,42,227,36,223,39,212,46,153,78,107,108"/>
+<area shape="rect" id="Node000003" href="$classbasic__json.html#acfe2e3c359b545f8edbb72f6bd78718c" title="return whether value is a boolean" alt="" coords="211,56,364,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="140,104,218,85,214,89,142,108"/>
+<area shape="rect" id="Node000004" href="$classbasic__json.html#ad8789d0a365d5afaab61e7492908d8b2" title="return whether value is null" alt="" coords="223,107,352,133"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="162,117,210,119,205,121,163,123"/>
+<area shape="rect" id="Node000005" href="$classbasic__json.html#aacf244be5088fb183f4ba21a66af9631" title="return whether value is a number" alt="" coords="212,157,363,184"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="141,131,219,152,214,154,141,137"/>
+<area shape="rect" id="Node000008" href="$classbasic__json.html#a007ecebde9a7d40714e300ce0ff52908" title="return whether value is a string" alt="" coords="217,208,358,235"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="105,131,153,162,212,194,228,202,222,202,210,198,151,167,104,136"/>
+<area shape="rect" id="Node000006" href="$classbasic__json.html#a8d5bb82dfc8cceae1753b52a588eef92" title="return whether value is a floating&#45;point number" alt="" coords="412,116,563,159"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="363,155,399,152,394,153,364,161"/>
+<area shape="rect" id="Node000007" href="$classbasic__json.html#a2330e35cda16540058fef090abc709bf" title="return whether value is an integer number" alt="" coords="412,183,563,225"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="363,181,399,189,394,189,363,186"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="basic_json::to_bjdata" name="basic_json::to_bjdata">
+<area shape="rect" id="Node000001" title="create a BJData serialization of a given JSON value" alt="" coords="5,5,150,32"/>
+<area shape="rect" id="Node000002" href="$classbasic__json.html#a0ab31c7fdbab38898070bca01637f886" title="get a (pointer) value (explicit)" alt="" coords="198,5,307,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="150,16,185,19,180,19,150,21"/>
+</map>

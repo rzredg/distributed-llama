@@ -1,0 +1,179 @@
+\doxysection{Llm\+Net Struct Reference}
+\hypertarget{struct_llm_net}{}\label{struct_llm_net}\index{LlmNet@{LlmNet}}
+
+
+{\ttfamily \#include $<$llm.\+hpp$>$}
+
+
+
+Collaboration diagram for Llm\+Net\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=144pt]{struct_llm_net__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{struct_llm_header}{Llm\+Header}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{struct_llm_net_ad736f54d0fa40e398bf1a8149d9f5a32}{header}}
+\item 
+Nn\+Net\+Config \mbox{\hyperlink{struct_llm_net_abbace3e1f84a59a8066f8a8d52351269}{net\+Config}}
+\item 
+Nn\+Node\+Config \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{struct_llm_net_a284eff2b3492ea053ec28f37f2f0fe87}{node\+Configs}}
+\item 
+Nn\+Row\+Matmul\+Slice \mbox{\hyperlink{struct_llm_net_ada1178e1fba04026c516e476bc4e1889}{q\+Slice}}
+\item 
+Nn\+Row\+Matmul\+Slice \mbox{\hyperlink{struct_llm_net_ae89312ef11bdb9bdff4e5bc6767d8c28}{k\+Slice}}
+\item 
+Nn\+Row\+Matmul\+Slice \mbox{\hyperlink{struct_llm_net_a40574352b260f2ec670725068761fc05}{v\+Slice}}
+\item 
+Nn\+Col\+Matmul\+Slice \mbox{\hyperlink{struct_llm_net_a848d08016d640e739dcdd5d2bec442cd}{wo\+Slice}}
+\item 
+Nn\+Row\+Matmul\+Slice \mbox{\hyperlink{struct_llm_net_a0094c3b5b72650273ac6648bc5e9db72}{w1\+Slice}}
+\item 
+Nn\+Col\+Matmul\+Slice \mbox{\hyperlink{struct_llm_net_aa90b75ae768ca25642f8a2bb27ba0176}{w2\+Slice}}
+\item 
+Nn\+Row\+Matmul\+Slice \mbox{\hyperlink{struct_llm_net_ae233078ce6c9ff6b2f4343a562de1096}{w3\+Slice}}
+\item 
+Nn\+Row\+Matmul\+Slice \mbox{\hyperlink{struct_llm_net_acd9aa03ddf7a7dc18380ee729161f7f7}{wcls\+Slice}}
+\item 
+Nn\+Uint \mbox{\hyperlink{struct_llm_net_a2e4c14070386e2aa29cbc483d3e972f5}{position\+Pipe\+Index}}
+\item 
+Nn\+Uint \mbox{\hyperlink{struct_llm_net_aa79ad5716747b7cc547e5406f73ff1ed}{token\+Pipe\+Index}}
+\item 
+Nn\+Uint \mbox{\hyperlink{struct_llm_net_a5a299ed99b9481fa1d01451ff2d91898}{x\+Pipe\+Index}}
+\item 
+Nn\+Uint \mbox{\hyperlink{struct_llm_net_aeae6b13a7affa7bb05fefb9bb6217a95}{logits\+Pipe\+Index}}
+\item 
+Nn\+Size3D \mbox{\hyperlink{struct_llm_net_aea420163ac0a169b09ebac579f7f0117}{token\+Embedding\+Size}}
+\item 
+Nn\+Size3D \mbox{\hyperlink{struct_llm_net_a5c6cbf1139e3f8a77ebaeb8296511579}{rms\+Norm\+Size}}
+\item 
+Nn\+Size3D \mbox{\hyperlink{struct_llm_net_a456f47ccf513814bba4d256cbba4bc31}{qk\+Rms\+Norm\+Size}}
+\item 
+Nn\+Size3D \mbox{\hyperlink{struct_llm_net_aa3a73bea57f3c83fb94ab111dd355805}{moe\+Gate\+Size}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Member Data Documentation}
+\Hypertarget{struct_llm_net_ad736f54d0fa40e398bf1a8149d9f5a32}\label{struct_llm_net_ad736f54d0fa40e398bf1a8149d9f5a32} 
+\index{LlmNet@{LlmNet}!header@{header}}
+\index{header@{header}!LlmNet@{LlmNet}}
+\doxysubsubsection{\texorpdfstring{header}{header}}
+{\footnotesize\ttfamily \mbox{\hyperlink{struct_llm_header}{Llm\+Header}}\texorpdfstring{$\ast$}{*} Llm\+Net\+::header}
+
+\Hypertarget{struct_llm_net_ae89312ef11bdb9bdff4e5bc6767d8c28}\label{struct_llm_net_ae89312ef11bdb9bdff4e5bc6767d8c28} 
+\index{LlmNet@{LlmNet}!kSlice@{kSlice}}
+\index{kSlice@{kSlice}!LlmNet@{LlmNet}}
+\doxysubsubsection{\texorpdfstring{kSlice}{kSlice}}
+{\footnotesize\ttfamily Nn\+Row\+Matmul\+Slice Llm\+Net\+::k\+Slice}
+
+\Hypertarget{struct_llm_net_aeae6b13a7affa7bb05fefb9bb6217a95}\label{struct_llm_net_aeae6b13a7affa7bb05fefb9bb6217a95} 
+\index{LlmNet@{LlmNet}!logitsPipeIndex@{logitsPipeIndex}}
+\index{logitsPipeIndex@{logitsPipeIndex}!LlmNet@{LlmNet}}
+\doxysubsubsection{\texorpdfstring{logitsPipeIndex}{logitsPipeIndex}}
+{\footnotesize\ttfamily Nn\+Uint Llm\+Net\+::logits\+Pipe\+Index}
+
+\Hypertarget{struct_llm_net_aa3a73bea57f3c83fb94ab111dd355805}\label{struct_llm_net_aa3a73bea57f3c83fb94ab111dd355805} 
+\index{LlmNet@{LlmNet}!moeGateSize@{moeGateSize}}
+\index{moeGateSize@{moeGateSize}!LlmNet@{LlmNet}}
+\doxysubsubsection{\texorpdfstring{moeGateSize}{moeGateSize}}
+{\footnotesize\ttfamily Nn\+Size3D Llm\+Net\+::moe\+Gate\+Size}
+
+\Hypertarget{struct_llm_net_abbace3e1f84a59a8066f8a8d52351269}\label{struct_llm_net_abbace3e1f84a59a8066f8a8d52351269} 
+\index{LlmNet@{LlmNet}!netConfig@{netConfig}}
+\index{netConfig@{netConfig}!LlmNet@{LlmNet}}
+\doxysubsubsection{\texorpdfstring{netConfig}{netConfig}}
+{\footnotesize\ttfamily Nn\+Net\+Config Llm\+Net\+::net\+Config}
+
+\Hypertarget{struct_llm_net_a284eff2b3492ea053ec28f37f2f0fe87}\label{struct_llm_net_a284eff2b3492ea053ec28f37f2f0fe87} 
+\index{LlmNet@{LlmNet}!nodeConfigs@{nodeConfigs}}
+\index{nodeConfigs@{nodeConfigs}!LlmNet@{LlmNet}}
+\doxysubsubsection{\texorpdfstring{nodeConfigs}{nodeConfigs}}
+{\footnotesize\ttfamily Nn\+Node\+Config\texorpdfstring{$\ast$}{*} Llm\+Net\+::node\+Configs}
+
+\Hypertarget{struct_llm_net_a2e4c14070386e2aa29cbc483d3e972f5}\label{struct_llm_net_a2e4c14070386e2aa29cbc483d3e972f5} 
+\index{LlmNet@{LlmNet}!positionPipeIndex@{positionPipeIndex}}
+\index{positionPipeIndex@{positionPipeIndex}!LlmNet@{LlmNet}}
+\doxysubsubsection{\texorpdfstring{positionPipeIndex}{positionPipeIndex}}
+{\footnotesize\ttfamily Nn\+Uint Llm\+Net\+::position\+Pipe\+Index}
+
+\Hypertarget{struct_llm_net_a456f47ccf513814bba4d256cbba4bc31}\label{struct_llm_net_a456f47ccf513814bba4d256cbba4bc31} 
+\index{LlmNet@{LlmNet}!qkRmsNormSize@{qkRmsNormSize}}
+\index{qkRmsNormSize@{qkRmsNormSize}!LlmNet@{LlmNet}}
+\doxysubsubsection{\texorpdfstring{qkRmsNormSize}{qkRmsNormSize}}
+{\footnotesize\ttfamily Nn\+Size3D Llm\+Net\+::qk\+Rms\+Norm\+Size}
+
+\Hypertarget{struct_llm_net_ada1178e1fba04026c516e476bc4e1889}\label{struct_llm_net_ada1178e1fba04026c516e476bc4e1889} 
+\index{LlmNet@{LlmNet}!qSlice@{qSlice}}
+\index{qSlice@{qSlice}!LlmNet@{LlmNet}}
+\doxysubsubsection{\texorpdfstring{qSlice}{qSlice}}
+{\footnotesize\ttfamily Nn\+Row\+Matmul\+Slice Llm\+Net\+::q\+Slice}
+
+\Hypertarget{struct_llm_net_a5c6cbf1139e3f8a77ebaeb8296511579}\label{struct_llm_net_a5c6cbf1139e3f8a77ebaeb8296511579} 
+\index{LlmNet@{LlmNet}!rmsNormSize@{rmsNormSize}}
+\index{rmsNormSize@{rmsNormSize}!LlmNet@{LlmNet}}
+\doxysubsubsection{\texorpdfstring{rmsNormSize}{rmsNormSize}}
+{\footnotesize\ttfamily Nn\+Size3D Llm\+Net\+::rms\+Norm\+Size}
+
+\Hypertarget{struct_llm_net_aea420163ac0a169b09ebac579f7f0117}\label{struct_llm_net_aea420163ac0a169b09ebac579f7f0117} 
+\index{LlmNet@{LlmNet}!tokenEmbeddingSize@{tokenEmbeddingSize}}
+\index{tokenEmbeddingSize@{tokenEmbeddingSize}!LlmNet@{LlmNet}}
+\doxysubsubsection{\texorpdfstring{tokenEmbeddingSize}{tokenEmbeddingSize}}
+{\footnotesize\ttfamily Nn\+Size3D Llm\+Net\+::token\+Embedding\+Size}
+
+\Hypertarget{struct_llm_net_aa79ad5716747b7cc547e5406f73ff1ed}\label{struct_llm_net_aa79ad5716747b7cc547e5406f73ff1ed} 
+\index{LlmNet@{LlmNet}!tokenPipeIndex@{tokenPipeIndex}}
+\index{tokenPipeIndex@{tokenPipeIndex}!LlmNet@{LlmNet}}
+\doxysubsubsection{\texorpdfstring{tokenPipeIndex}{tokenPipeIndex}}
+{\footnotesize\ttfamily Nn\+Uint Llm\+Net\+::token\+Pipe\+Index}
+
+\Hypertarget{struct_llm_net_a40574352b260f2ec670725068761fc05}\label{struct_llm_net_a40574352b260f2ec670725068761fc05} 
+\index{LlmNet@{LlmNet}!vSlice@{vSlice}}
+\index{vSlice@{vSlice}!LlmNet@{LlmNet}}
+\doxysubsubsection{\texorpdfstring{vSlice}{vSlice}}
+{\footnotesize\ttfamily Nn\+Row\+Matmul\+Slice Llm\+Net\+::v\+Slice}
+
+\Hypertarget{struct_llm_net_a0094c3b5b72650273ac6648bc5e9db72}\label{struct_llm_net_a0094c3b5b72650273ac6648bc5e9db72} 
+\index{LlmNet@{LlmNet}!w1Slice@{w1Slice}}
+\index{w1Slice@{w1Slice}!LlmNet@{LlmNet}}
+\doxysubsubsection{\texorpdfstring{w1Slice}{w1Slice}}
+{\footnotesize\ttfamily Nn\+Row\+Matmul\+Slice Llm\+Net\+::w1\+Slice}
+
+\Hypertarget{struct_llm_net_aa90b75ae768ca25642f8a2bb27ba0176}\label{struct_llm_net_aa90b75ae768ca25642f8a2bb27ba0176} 
+\index{LlmNet@{LlmNet}!w2Slice@{w2Slice}}
+\index{w2Slice@{w2Slice}!LlmNet@{LlmNet}}
+\doxysubsubsection{\texorpdfstring{w2Slice}{w2Slice}}
+{\footnotesize\ttfamily Nn\+Col\+Matmul\+Slice Llm\+Net\+::w2\+Slice}
+
+\Hypertarget{struct_llm_net_ae233078ce6c9ff6b2f4343a562de1096}\label{struct_llm_net_ae233078ce6c9ff6b2f4343a562de1096} 
+\index{LlmNet@{LlmNet}!w3Slice@{w3Slice}}
+\index{w3Slice@{w3Slice}!LlmNet@{LlmNet}}
+\doxysubsubsection{\texorpdfstring{w3Slice}{w3Slice}}
+{\footnotesize\ttfamily Nn\+Row\+Matmul\+Slice Llm\+Net\+::w3\+Slice}
+
+\Hypertarget{struct_llm_net_acd9aa03ddf7a7dc18380ee729161f7f7}\label{struct_llm_net_acd9aa03ddf7a7dc18380ee729161f7f7} 
+\index{LlmNet@{LlmNet}!wclsSlice@{wclsSlice}}
+\index{wclsSlice@{wclsSlice}!LlmNet@{LlmNet}}
+\doxysubsubsection{\texorpdfstring{wclsSlice}{wclsSlice}}
+{\footnotesize\ttfamily Nn\+Row\+Matmul\+Slice Llm\+Net\+::wcls\+Slice}
+
+\Hypertarget{struct_llm_net_a848d08016d640e739dcdd5d2bec442cd}\label{struct_llm_net_a848d08016d640e739dcdd5d2bec442cd} 
+\index{LlmNet@{LlmNet}!woSlice@{woSlice}}
+\index{woSlice@{woSlice}!LlmNet@{LlmNet}}
+\doxysubsubsection{\texorpdfstring{woSlice}{woSlice}}
+{\footnotesize\ttfamily Nn\+Col\+Matmul\+Slice Llm\+Net\+::wo\+Slice}
+
+\Hypertarget{struct_llm_net_a5a299ed99b9481fa1d01451ff2d91898}\label{struct_llm_net_a5a299ed99b9481fa1d01451ff2d91898} 
+\index{LlmNet@{LlmNet}!xPipeIndex@{xPipeIndex}}
+\index{xPipeIndex@{xPipeIndex}!LlmNet@{LlmNet}}
+\doxysubsubsection{\texorpdfstring{xPipeIndex}{xPipeIndex}}
+{\footnotesize\ttfamily Nn\+Uint Llm\+Net\+::x\+Pipe\+Index}
+
+
+
+The documentation for this struct was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{llm_8hpp}{llm.\+hpp}}\end{DoxyCompactItemize}

@@ -1,0 +1,180 @@
+\doxysection{tokenizer.\+hpp File Reference}
+\hypertarget{tokenizer_8hpp}{}\label{tokenizer_8hpp}\index{tokenizer.hpp@{tokenizer.hpp}}
+{\ttfamily \#include $<$cstdio$>$}\newline
+{\ttfamily \#include $<$string$>$}\newline
+{\ttfamily \#include $<$vector$>$}\newline
+Include dependency graph for tokenizer.\+hpp\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=242pt]{tokenizer_8hpp__incl}
+\end{center}
+\end{figure}
+This graph shows which files directly or indirectly include this file\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{tokenizer_8hpp__dep__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+struct \mbox{\hyperlink{struct_token_index}{Token\+Index}}
+\item 
+struct \mbox{\hyperlink{struct_tokenizer_old_header}{Tokenizer\+Old\+Header}}
+\item 
+class \mbox{\hyperlink{class_tokenizer}{Tokenizer}}
+\item 
+struct \mbox{\hyperlink{struct_prob_index}{Prob\+Index}}
+\item 
+class \mbox{\hyperlink{class_sampler}{Sampler}}
+\item 
+class \mbox{\hyperlink{class_tokenizer_chat_stops}{Tokenizer\+Chat\+Stops}}
+\item 
+struct \mbox{\hyperlink{struct_chat_item}{Chat\+Item}}
+\item 
+struct \mbox{\hyperlink{struct_generated_chat}{Generated\+Chat}}
+\item 
+class \mbox{\hyperlink{class_chat_template_generator}{Chat\+Template\+Generator}}
+\item 
+class \mbox{\hyperlink{class_eos_detector}{Eos\+Detector}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Enumerations}
+\begin{DoxyCompactItemize}
+\item 
+enum \mbox{\hyperlink{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7b}{Tokenizer\+Header\+Key}} \{ \newline
+\mbox{\hyperlink{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7bab0c7bca3d418e80056f8940187db746f}{TOK\+\_\+\+VERSION}} = 0
+, \mbox{\hyperlink{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7bae303d5cbe391c80667a507034cf01d4c}{TOK\+\_\+\+VOCAB\+\_\+\+SIZE}} = 1
+, \mbox{\hyperlink{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7baf8efd3aef12f4a98f2e9eb15afb3a0d0}{MAX\+\_\+\+TOKEN\+\_\+\+LENGTH}} = 2
+, \mbox{\hyperlink{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7ba71f83504273e0b75f0cc1d51c0f2ad10}{BOS\+\_\+\+ID}} = 3
+, \newline
+\mbox{\hyperlink{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7ba23a07ab213e4ad1d6e0da7db8536b95c}{EOS\+\_\+\+ID}} = 4
+, \mbox{\hyperlink{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7ba6ff97420748b031156d16a95939f5d5a}{PAD\+\_\+\+ID}} = 5
+, \mbox{\hyperlink{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7ba3158e966a7f92fbbff02d3c8e49bc14d}{CHAT\+\_\+\+EOS\+\_\+\+ID}} = 6
+, \mbox{\hyperlink{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7ba5f13617778679a813817400396d75792}{CHAT\+\_\+\+TEMPLATE}} = 7
+, \newline
+\mbox{\hyperlink{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7ba173fd98eaeb5ae055cdeae0e032c045f}{CHAT\+\_\+\+STOP}} = 8
+, \mbox{\hyperlink{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7ba68e0d068cf33a13983197129933627d9}{N\+\_\+\+EOS\+\_\+\+TOKENS}} = 9
+, \mbox{\hyperlink{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7bad1e35fc3080b0455caf662069626de21}{ADD\+\_\+\+BOS}} = 10
+ \}
+\item 
+enum \mbox{\hyperlink{tokenizer_8hpp_a34a49339011ec90768afdb73eee227ab}{Chat\+Template\+Type}} \{ \newline
+\mbox{\hyperlink{tokenizer_8hpp_a34a49339011ec90768afdb73eee227aba5b0dbdbc51a3a8a60c666fe725e790bf}{TEMPLATE\+\_\+\+UNKNOWN}} = 0
+, \mbox{\hyperlink{tokenizer_8hpp_a34a49339011ec90768afdb73eee227ababae462369202e8d5d3527d89905e2a86}{TEMPLATE\+\_\+\+LLAMA2}} = 1
+, \mbox{\hyperlink{tokenizer_8hpp_a34a49339011ec90768afdb73eee227aba340f60200ffef0b7300d952f3eda287c}{TEMPLATE\+\_\+\+LLAMA3}} = 2
+, \mbox{\hyperlink{tokenizer_8hpp_a34a49339011ec90768afdb73eee227aba4d310705d782a6b0a47f071dd2cdbe7f}{TEMPLATE\+\_\+\+DEEP\+\_\+\+SEEK3}} = 3
+, \newline
+\mbox{\hyperlink{tokenizer_8hpp_a34a49339011ec90768afdb73eee227aba62a3b00a042c7ca68b55df0ad071bd34}{TEMPLATE\+\_\+\+CHATML}} = 4
+ \}
+\item 
+enum \mbox{\hyperlink{tokenizer_8hpp_ab494a9eefd5e4c70a6b4aaf405fa94a9}{Eos\+Detector\+Type}} \{ \mbox{\hyperlink{tokenizer_8hpp_ab494a9eefd5e4c70a6b4aaf405fa94a9a9cffd7e173b0f499bcc439f0488a3628}{MAYBE\+\_\+\+EOS}} = 0
+, \mbox{\hyperlink{tokenizer_8hpp_ab494a9eefd5e4c70a6b4aaf405fa94a9ae4953b2aea10c683c1f4990a11e01d4d}{EOS}} = 1
+, \mbox{\hyperlink{tokenizer_8hpp_ab494a9eefd5e4c70a6b4aaf405fa94a9a24865212d0701d30e46becc8dc5a5a79}{NOT\+\_\+\+EOS}} = 2
+ \}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Enumeration Type Documentation}
+\Hypertarget{tokenizer_8hpp_a34a49339011ec90768afdb73eee227ab}\label{tokenizer_8hpp_a34a49339011ec90768afdb73eee227ab} 
+\index{tokenizer.hpp@{tokenizer.hpp}!ChatTemplateType@{ChatTemplateType}}
+\index{ChatTemplateType@{ChatTemplateType}!tokenizer.hpp@{tokenizer.hpp}}
+\doxysubsubsection{\texorpdfstring{ChatTemplateType}{ChatTemplateType}}
+{\footnotesize\ttfamily enum \mbox{\hyperlink{tokenizer_8hpp_a34a49339011ec90768afdb73eee227ab}{Chat\+Template\+Type}}}
+
+\begin{DoxyEnumFields}{Enumerator}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{TEMPLATE\_UNKNOWN@{TEMPLATE\_UNKNOWN}!tokenizer.hpp@{tokenizer.hpp}}\index{tokenizer.hpp@{tokenizer.hpp}!TEMPLATE\_UNKNOWN@{TEMPLATE\_UNKNOWN}}}\Hypertarget{tokenizer_8hpp_a34a49339011ec90768afdb73eee227aba5b0dbdbc51a3a8a60c666fe725e790bf}\label{tokenizer_8hpp_a34a49339011ec90768afdb73eee227aba5b0dbdbc51a3a8a60c666fe725e790bf} 
+TEMPLATE\+\_\+\+UNKNOWN&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{TEMPLATE\_LLAMA2@{TEMPLATE\_LLAMA2}!tokenizer.hpp@{tokenizer.hpp}}\index{tokenizer.hpp@{tokenizer.hpp}!TEMPLATE\_LLAMA2@{TEMPLATE\_LLAMA2}}}\Hypertarget{tokenizer_8hpp_a34a49339011ec90768afdb73eee227ababae462369202e8d5d3527d89905e2a86}\label{tokenizer_8hpp_a34a49339011ec90768afdb73eee227ababae462369202e8d5d3527d89905e2a86} 
+TEMPLATE\+\_\+\+LLAMA2&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{TEMPLATE\_LLAMA3@{TEMPLATE\_LLAMA3}!tokenizer.hpp@{tokenizer.hpp}}\index{tokenizer.hpp@{tokenizer.hpp}!TEMPLATE\_LLAMA3@{TEMPLATE\_LLAMA3}}}\Hypertarget{tokenizer_8hpp_a34a49339011ec90768afdb73eee227aba340f60200ffef0b7300d952f3eda287c}\label{tokenizer_8hpp_a34a49339011ec90768afdb73eee227aba340f60200ffef0b7300d952f3eda287c} 
+TEMPLATE\+\_\+\+LLAMA3&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{TEMPLATE\_DEEP\_SEEK3@{TEMPLATE\_DEEP\_SEEK3}!tokenizer.hpp@{tokenizer.hpp}}\index{tokenizer.hpp@{tokenizer.hpp}!TEMPLATE\_DEEP\_SEEK3@{TEMPLATE\_DEEP\_SEEK3}}}\Hypertarget{tokenizer_8hpp_a34a49339011ec90768afdb73eee227aba4d310705d782a6b0a47f071dd2cdbe7f}\label{tokenizer_8hpp_a34a49339011ec90768afdb73eee227aba4d310705d782a6b0a47f071dd2cdbe7f} 
+TEMPLATE\+\_\+\+DEEP\+\_\+\+SEEK3&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{TEMPLATE\_CHATML@{TEMPLATE\_CHATML}!tokenizer.hpp@{tokenizer.hpp}}\index{tokenizer.hpp@{tokenizer.hpp}!TEMPLATE\_CHATML@{TEMPLATE\_CHATML}}}\Hypertarget{tokenizer_8hpp_a34a49339011ec90768afdb73eee227aba62a3b00a042c7ca68b55df0ad071bd34}\label{tokenizer_8hpp_a34a49339011ec90768afdb73eee227aba62a3b00a042c7ca68b55df0ad071bd34} 
+TEMPLATE\+\_\+\+CHATML&\\
+\hline
+
+\end{DoxyEnumFields}
+\Hypertarget{tokenizer_8hpp_ab494a9eefd5e4c70a6b4aaf405fa94a9}\label{tokenizer_8hpp_ab494a9eefd5e4c70a6b4aaf405fa94a9} 
+\index{tokenizer.hpp@{tokenizer.hpp}!EosDetectorType@{EosDetectorType}}
+\index{EosDetectorType@{EosDetectorType}!tokenizer.hpp@{tokenizer.hpp}}
+\doxysubsubsection{\texorpdfstring{EosDetectorType}{EosDetectorType}}
+{\footnotesize\ttfamily enum \mbox{\hyperlink{tokenizer_8hpp_ab494a9eefd5e4c70a6b4aaf405fa94a9}{Eos\+Detector\+Type}}}
+
+\begin{DoxyEnumFields}{Enumerator}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{MAYBE\_EOS@{MAYBE\_EOS}!tokenizer.hpp@{tokenizer.hpp}}\index{tokenizer.hpp@{tokenizer.hpp}!MAYBE\_EOS@{MAYBE\_EOS}}}\Hypertarget{tokenizer_8hpp_ab494a9eefd5e4c70a6b4aaf405fa94a9a9cffd7e173b0f499bcc439f0488a3628}\label{tokenizer_8hpp_ab494a9eefd5e4c70a6b4aaf405fa94a9a9cffd7e173b0f499bcc439f0488a3628} 
+MAYBE\+\_\+\+EOS&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{EOS@{EOS}!tokenizer.hpp@{tokenizer.hpp}}\index{tokenizer.hpp@{tokenizer.hpp}!EOS@{EOS}}}\Hypertarget{tokenizer_8hpp_ab494a9eefd5e4c70a6b4aaf405fa94a9ae4953b2aea10c683c1f4990a11e01d4d}\label{tokenizer_8hpp_ab494a9eefd5e4c70a6b4aaf405fa94a9ae4953b2aea10c683c1f4990a11e01d4d} 
+EOS&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{NOT\_EOS@{NOT\_EOS}!tokenizer.hpp@{tokenizer.hpp}}\index{tokenizer.hpp@{tokenizer.hpp}!NOT\_EOS@{NOT\_EOS}}}\Hypertarget{tokenizer_8hpp_ab494a9eefd5e4c70a6b4aaf405fa94a9a24865212d0701d30e46becc8dc5a5a79}\label{tokenizer_8hpp_ab494a9eefd5e4c70a6b4aaf405fa94a9a24865212d0701d30e46becc8dc5a5a79} 
+NOT\+\_\+\+EOS&\\
+\hline
+
+\end{DoxyEnumFields}
+\Hypertarget{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7b}\label{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7b} 
+\index{tokenizer.hpp@{tokenizer.hpp}!TokenizerHeaderKey@{TokenizerHeaderKey}}
+\index{TokenizerHeaderKey@{TokenizerHeaderKey}!tokenizer.hpp@{tokenizer.hpp}}
+\doxysubsubsection{\texorpdfstring{TokenizerHeaderKey}{TokenizerHeaderKey}}
+{\footnotesize\ttfamily enum \mbox{\hyperlink{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7b}{Tokenizer\+Header\+Key}}}
+
+\begin{DoxyEnumFields}{Enumerator}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{TOK\_VERSION@{TOK\_VERSION}!tokenizer.hpp@{tokenizer.hpp}}\index{tokenizer.hpp@{tokenizer.hpp}!TOK\_VERSION@{TOK\_VERSION}}}\Hypertarget{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7bab0c7bca3d418e80056f8940187db746f}\label{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7bab0c7bca3d418e80056f8940187db746f} 
+TOK\+\_\+\+VERSION&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{TOK\_VOCAB\_SIZE@{TOK\_VOCAB\_SIZE}!tokenizer.hpp@{tokenizer.hpp}}\index{tokenizer.hpp@{tokenizer.hpp}!TOK\_VOCAB\_SIZE@{TOK\_VOCAB\_SIZE}}}\Hypertarget{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7bae303d5cbe391c80667a507034cf01d4c}\label{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7bae303d5cbe391c80667a507034cf01d4c} 
+TOK\+\_\+\+VOCAB\+\_\+\+SIZE&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{MAX\_TOKEN\_LENGTH@{MAX\_TOKEN\_LENGTH}!tokenizer.hpp@{tokenizer.hpp}}\index{tokenizer.hpp@{tokenizer.hpp}!MAX\_TOKEN\_LENGTH@{MAX\_TOKEN\_LENGTH}}}\Hypertarget{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7baf8efd3aef12f4a98f2e9eb15afb3a0d0}\label{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7baf8efd3aef12f4a98f2e9eb15afb3a0d0} 
+MAX\+\_\+\+TOKEN\+\_\+\+LENGTH&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{BOS\_ID@{BOS\_ID}!tokenizer.hpp@{tokenizer.hpp}}\index{tokenizer.hpp@{tokenizer.hpp}!BOS\_ID@{BOS\_ID}}}\Hypertarget{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7ba71f83504273e0b75f0cc1d51c0f2ad10}\label{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7ba71f83504273e0b75f0cc1d51c0f2ad10} 
+BOS\+\_\+\+ID&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{EOS\_ID@{EOS\_ID}!tokenizer.hpp@{tokenizer.hpp}}\index{tokenizer.hpp@{tokenizer.hpp}!EOS\_ID@{EOS\_ID}}}\Hypertarget{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7ba23a07ab213e4ad1d6e0da7db8536b95c}\label{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7ba23a07ab213e4ad1d6e0da7db8536b95c} 
+EOS\+\_\+\+ID&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{PAD\_ID@{PAD\_ID}!tokenizer.hpp@{tokenizer.hpp}}\index{tokenizer.hpp@{tokenizer.hpp}!PAD\_ID@{PAD\_ID}}}\Hypertarget{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7ba6ff97420748b031156d16a95939f5d5a}\label{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7ba6ff97420748b031156d16a95939f5d5a} 
+PAD\+\_\+\+ID&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{CHAT\_EOS\_ID@{CHAT\_EOS\_ID}!tokenizer.hpp@{tokenizer.hpp}}\index{tokenizer.hpp@{tokenizer.hpp}!CHAT\_EOS\_ID@{CHAT\_EOS\_ID}}}\Hypertarget{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7ba3158e966a7f92fbbff02d3c8e49bc14d}\label{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7ba3158e966a7f92fbbff02d3c8e49bc14d} 
+CHAT\+\_\+\+EOS\+\_\+\+ID&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{CHAT\_TEMPLATE@{CHAT\_TEMPLATE}!tokenizer.hpp@{tokenizer.hpp}}\index{tokenizer.hpp@{tokenizer.hpp}!CHAT\_TEMPLATE@{CHAT\_TEMPLATE}}}\Hypertarget{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7ba5f13617778679a813817400396d75792}\label{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7ba5f13617778679a813817400396d75792} 
+CHAT\+\_\+\+TEMPLATE&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{CHAT\_STOP@{CHAT\_STOP}!tokenizer.hpp@{tokenizer.hpp}}\index{tokenizer.hpp@{tokenizer.hpp}!CHAT\_STOP@{CHAT\_STOP}}}\Hypertarget{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7ba173fd98eaeb5ae055cdeae0e032c045f}\label{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7ba173fd98eaeb5ae055cdeae0e032c045f} 
+CHAT\+\_\+\+STOP&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{N\_EOS\_TOKENS@{N\_EOS\_TOKENS}!tokenizer.hpp@{tokenizer.hpp}}\index{tokenizer.hpp@{tokenizer.hpp}!N\_EOS\_TOKENS@{N\_EOS\_TOKENS}}}\Hypertarget{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7ba68e0d068cf33a13983197129933627d9}\label{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7ba68e0d068cf33a13983197129933627d9} 
+N\+\_\+\+EOS\+\_\+\+TOKENS&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{ADD\_BOS@{ADD\_BOS}!tokenizer.hpp@{tokenizer.hpp}}\index{tokenizer.hpp@{tokenizer.hpp}!ADD\_BOS@{ADD\_BOS}}}\Hypertarget{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7bad1e35fc3080b0455caf662069626de21}\label{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7bad1e35fc3080b0455caf662069626de21} 
+ADD\+\_\+\+BOS&\\
+\hline
+
+\end{DoxyEnumFields}

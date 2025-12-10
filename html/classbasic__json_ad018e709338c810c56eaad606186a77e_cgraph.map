@@ -1,0 +1,8 @@
+<map id="basic_json::sax_parse" name="basic_json::sax_parse">
+<area shape="rect" id="Node000001" title="generate SAX events" alt="" coords="5,43,157,69"/>
+<area shape="rect" id="Node000002" href="$classbasic__json.html#a0ab31c7fdbab38898070bca01637f886" title="get a (pointer) value (explicit)" alt="" coords="205,5,314,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="147,40,192,32,187,34,148,45"/>
+<area shape="rect" id="Node000003" href="$namespacedetail.html#a7116703ea757fe9821bf2e903b91c160" title=" " alt="" coords="220,80,298,107"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="148,67,208,82,202,82,148,73"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="229,78,223,71,227,62,239,55,259,53,281,56,293,65,288,64,279,61,259,59,241,61,231,65,229,71,233,81"/>
+</map>

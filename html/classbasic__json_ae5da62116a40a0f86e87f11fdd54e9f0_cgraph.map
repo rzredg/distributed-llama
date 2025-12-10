@@ -1,0 +1,40 @@
+<map id="basic_json::insert" name="basic_json::insert">
+<area shape="rect" id="Node000001" title="inserts element into array" alt="" coords="5,85,129,112"/>
+<area shape="rect" id="Node000002" href="$classbasic__json.html#a0ab31c7fdbab38898070bca01637f886" title="get a (pointer) value (explicit)" alt="" coords="575,81,684,108"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="94,83,167,52,269,21,326,9,386,4,446,5,504,16,558,39,603,71,598,71,555,44,503,21,445,10,386,9,327,15,270,26,169,57,98,86"/>
+<area shape="rect" id="Node000003" href="$classbasic__json.html#a7f3817060c2bec896a99cb2c236b9c27" title="inserts element into array" alt="" coords="177,161,300,188"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="99,110,195,153,190,156,100,115"/>
+<area shape="poly" id="edge20_Node000003_Node000002" title=" " alt="" coords="259,158,299,136,347,117,402,105,458,97,562,92,557,95,459,102,403,110,349,122,302,141,263,162"/>
+<area shape="rect" id="Node000004" href="$namespacedetail.html#a266fb3d4bf633ad6c506434cc91164da" title=" " alt="" coords="756,300,855,326"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="258,185,300,211,349,234,454,265,562,286,661,300,743,309,738,310,660,305,561,292,453,270,347,239,297,216,259,191"/>
+<area shape="rect" id="Node000008" href="$classdetail_1_1invalid__iterator.html#a35d0b713b151188622791891314949f9" title=" " alt="" coords="354,342,498,385"/>
+<area shape="poly" id="edge8_Node000003_Node000008" title=" " alt="" coords="254,185,395,330,390,332,252,190"/>
+<area shape="rect" id="Node000011" href="$classdetail_1_1type__error.html#a2d25372628cf1e09ec67718f4bc42762" title=" " alt="" coords="366,452,485,494"/>
+<area shape="poly" id="edge15_Node000003_Node000011" title=" " alt="" coords="245,186,284,278,314,338,350,395,390,441,385,441,346,399,310,340,279,280,244,191"/>
+<area shape="rect" id="Node000012" href="$classbasic__json.html#af8c5ca19d22a32054452470669c43bb9" title=" " alt="" coords="364,182,487,225"/>
+<area shape="poly" id="edge21_Node000003_Node000012" title=" " alt="" coords="300,181,351,190,346,193,301,187"/>
+<area shape="rect" id="Node000013" href="$classbasic__json.html#a184ba4a6b47e6da3703af19349bd776f" title="return whether value is an array" alt="" coords="357,30,494,57"/>
+<area shape="poly" id="edge23_Node000003_Node000013" title=" " alt="" coords="250,159,291,118,347,73,372,62,368,65,349,78,294,122,254,162"/>
+<area shape="rect" id="Node000014" href="$classbasic__json.html#a15b177614647598e238e15ab1cc889c7" title="return the type as string" alt="" coords="348,132,503,158"/>
+<area shape="poly" id="edge24_Node000003_Node000014" title=" " alt="" coords="299,162,335,158,331,161,302,167"/>
+<area shape="rect" id="Node000005" href="$namespacedetail.html#a89f967b745cf8df11ba9d59f93d97753" title=" " alt="" coords="910,256,1037,282"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="855,297,908,286,903,287,856,303"/>
+<area shape="rect" id="Node000006" href="$namespacedetail.html#ac185140ed8c8fcc07a302a890b714b0d" title=" " alt="" coords="903,306,1044,333"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="855,312,890,316,884,316,856,318"/>
+<area shape="rect" id="Node000007" href="$namespacedetail.html#a7116703ea757fe9821bf2e903b91c160" title=" " alt="" coords="934,388,1013,414"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="833,324,936,380,930,380,832,329"/>
+<area shape="poly" id="edge7_Node000007_Node000007" title=" " alt="" coords="945,386,940,379,943,369,955,363,974,361,994,364,1006,373,1001,372,992,369,974,366,956,368,947,373,945,378,949,388"/>
+<area shape="poly" id="edge9_Node000008_Node000004" title=" " alt="" coords="497,350,551,342,742,320,737,321,552,348,499,355"/>
+<area shape="poly" id="edge11_Node000008_Node000007" title=" " alt="" coords="498,364,855,386,922,395,917,395,855,392,498,370"/>
+<area shape="rect" id="Node000009" href="$classdetail_1_1exception.html#a6b4a786b5c1c25dd3edaceb1bf2d5120" title=" " alt="" coords="567,452,692,494"/>
+<area shape="poly" id="edge10_Node000008_Node000009" title=" " alt="" coords="461,383,553,437,564,445,559,444,550,442,459,388"/>
+<area shape="rect" id="Node000010" href="$classdetail_1_1exception.html#a8f1eb56b9964c8dd84d89d0da98d883b" title=" " alt="" coords="551,401,708,428"/>
+<area shape="poly" id="edge12_Node000008_Node000010" title=" " alt="" coords="499,379,561,396,556,397,498,384"/>
+<area shape="poly" id="edge13_Node000010_Node000004" title=" " alt="" coords="653,398,765,335,770,333,656,403"/>
+<area shape="poly" id="edge14_Node000010_Node000007" title=" " alt="" coords="708,409,922,403,917,403,709,414"/>
+<area shape="poly" id="edge16_Node000011_Node000004" title=" " alt="" coords="473,492,525,511,585,524,617,526,648,524,678,517,706,504,726,489,743,470,770,426,787,380,797,343,801,339,792,381,775,428,748,473,730,492,709,509,680,522,649,530,617,532,585,529,523,516,472,497"/>
+<area shape="poly" id="edge18_Node000011_Node000007" title=" " alt="" coords="461,492,504,515,552,532,595,541,630,544,664,541,707,532,775,510,839,480,896,449,938,424,943,422,898,453,842,485,777,515,708,537,665,546,630,549,594,546,551,537,502,520,460,497"/>
+<area shape="poly" id="edge17_Node000011_Node000009" title=" " alt="" coords="485,470,555,473,549,473,485,476"/>
+<area shape="poly" id="edge19_Node000011_Node000010" title=" " alt="" coords="485,453,563,433,568,432,486,459"/>
+<area shape="poly" id="edge22_Node000012_Node000002" title=" " alt="" coords="478,179,502,168,597,115,593,118,505,173,481,184"/>
+</map>

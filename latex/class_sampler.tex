@@ -1,0 +1,77 @@
+\doxysection{Sampler Class Reference}
+\hypertarget{class_sampler}{}\label{class_sampler}\index{Sampler@{Sampler}}
+
+
+{\ttfamily \#include $<$tokenizer.\+hpp$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_sampler_a2de28bb02cc63306d65b6ba56acc8d4b}{Sampler}} (int vocab\+\_\+size, float temperature, float topp, unsigned long long rng\+Seed)
+\item 
+\mbox{\hyperlink{class_sampler_afbbbd238b78dd3024686c852b69fa64e}{\texorpdfstring{$\sim$}{\string~}\+Sampler}} ()
+\item 
+int \mbox{\hyperlink{class_sampler_a9efbacfbe88fab73e19ff22c78ae98a6}{sample}} (float \texorpdfstring{$\ast$}{*}logits)
+\item 
+void \mbox{\hyperlink{class_sampler_aa3efce1e1e1ea08cc1b983352ba5ce77}{set\+Temp}} (float temp)
+\item 
+void \mbox{\hyperlink{class_sampler_a8026ba2e92c8e0dd43be1afe10eb4a96}{set\+Seed}} (unsigned long long rng\+Seed)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_sampler_a2de28bb02cc63306d65b6ba56acc8d4b}\label{class_sampler_a2de28bb02cc63306d65b6ba56acc8d4b} 
+\index{Sampler@{Sampler}!Sampler@{Sampler}}
+\index{Sampler@{Sampler}!Sampler@{Sampler}}
+\doxysubsubsection{\texorpdfstring{Sampler()}{Sampler()}}
+{\footnotesize\ttfamily Sampler\+::\+Sampler (\begin{DoxyParamCaption}\item[{int}]{vocab\+\_\+size,  }\item[{float}]{temperature,  }\item[{float}]{topp,  }\item[{unsigned long long}]{rng\+Seed }\end{DoxyParamCaption})}
+
+\Hypertarget{class_sampler_afbbbd238b78dd3024686c852b69fa64e}\label{class_sampler_afbbbd238b78dd3024686c852b69fa64e} 
+\index{Sampler@{Sampler}!````~Sampler@{\texorpdfstring{$\sim$}{\string~}Sampler}}
+\index{````~Sampler@{\texorpdfstring{$\sim$}{\string~}Sampler}!Sampler@{Sampler}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}Sampler()}{\string~Sampler()}}
+{\footnotesize\ttfamily Sampler\+::\texorpdfstring{$\sim$}{\string~}\+Sampler (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_sampler_a9efbacfbe88fab73e19ff22c78ae98a6}\label{class_sampler_a9efbacfbe88fab73e19ff22c78ae98a6} 
+\index{Sampler@{Sampler}!sample@{sample}}
+\index{sample@{sample}!Sampler@{Sampler}}
+\doxysubsubsection{\texorpdfstring{sample()}{sample()}}
+{\footnotesize\ttfamily int Sampler\+::sample (\begin{DoxyParamCaption}\item[{float \texorpdfstring{$\ast$}{*}}]{logits }\end{DoxyParamCaption})}
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{class_sampler_a9efbacfbe88fab73e19ff22c78ae98a6_cgraph}
+\end{center}
+\end{figure}
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{class_sampler_a9efbacfbe88fab73e19ff22c78ae98a6_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{class_sampler_a8026ba2e92c8e0dd43be1afe10eb4a96}\label{class_sampler_a8026ba2e92c8e0dd43be1afe10eb4a96} 
+\index{Sampler@{Sampler}!setSeed@{setSeed}}
+\index{setSeed@{setSeed}!Sampler@{Sampler}}
+\doxysubsubsection{\texorpdfstring{setSeed()}{setSeed()}}
+{\footnotesize\ttfamily void Sampler\+::set\+Seed (\begin{DoxyParamCaption}\item[{unsigned long long}]{rng\+Seed }\end{DoxyParamCaption})}
+
+\Hypertarget{class_sampler_aa3efce1e1e1ea08cc1b983352ba5ce77}\label{class_sampler_aa3efce1e1e1ea08cc1b983352ba5ce77} 
+\index{Sampler@{Sampler}!setTemp@{setTemp}}
+\index{setTemp@{setTemp}!Sampler@{Sampler}}
+\doxysubsubsection{\texorpdfstring{setTemp()}{setTemp()}}
+{\footnotesize\ttfamily void Sampler\+::set\+Temp (\begin{DoxyParamCaption}\item[{float}]{temp }\end{DoxyParamCaption})}
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{tokenizer_8hpp}{tokenizer.\+hpp}}\item 
+\mbox{\hyperlink{tokenizer_8cpp}{tokenizer.\+cpp}}\end{DoxyCompactItemize}

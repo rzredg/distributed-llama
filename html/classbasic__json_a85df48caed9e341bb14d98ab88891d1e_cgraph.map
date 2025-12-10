@@ -1,0 +1,8 @@
+<map id="basic_json::dump" name="basic_json::dump">
+<area shape="rect" id="Node000001" title="serialization" alt="" coords="5,43,129,69"/>
+<area shape="rect" id="Node000002" href="$classbasic__json.html#a0ab31c7fdbab38898070bca01637f886" title="get a (pointer) value (explicit)" alt="" coords="177,5,286,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="128,40,164,33,159,36,129,45"/>
+<area shape="rect" id="Node000003" href="$namespacedetail.html#a7116703ea757fe9821bf2e903b91c160" title=" " alt="" coords="192,80,270,107"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="129,67,180,81,174,82,128,73"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="203,78,198,71,201,62,213,56,231,53,251,56,263,65,258,64,249,61,231,59,214,61,205,65,203,71,208,81"/>
+</map>

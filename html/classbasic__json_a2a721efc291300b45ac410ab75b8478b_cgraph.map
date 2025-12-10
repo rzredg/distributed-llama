@@ -1,0 +1,8 @@
+<map id="basic_json::from_msgpack" name="basic_json::from_msgpack">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,31,183,57"/>
+<area shape="rect" id="Node000002" href="$classbasic__json.html#ab0c025488572f913ca5529a2ef62d066" title="create a JSON value from an input in MessagePack format" alt="" coords="231,5,408,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="182,31,218,30,212,31,183,37"/>
+<area shape="rect" id="Node000003" href="$classbasic__json.html#a0ab31c7fdbab38898070bca01637f886" title="get a (pointer) value (explicit)" alt="" coords="456,31,565,57"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="183,41,441,41,440,47,183,47"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="408,28,443,35,438,35,408,33"/>
+</map>

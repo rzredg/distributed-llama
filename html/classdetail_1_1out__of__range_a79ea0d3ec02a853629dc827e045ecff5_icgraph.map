@@ -1,0 +1,28 @@
+<map id="detail::out_of_range::create" name="detail::out_of_range::create">
+<area shape="rect" id="Node000001" title=" " alt="" coords="599,225,735,268"/>
+<area shape="rect" id="Node000002" href="$classbasic__json.html#accafaaf23f60bb245ddb1fa0972b33a3" title="access specified object element with bounds checking" alt="" coords="422,5,525,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="652,210,637,173,615,129,586,84,550,46,526,32,525,27,553,42,590,81,620,126,642,171,657,212"/>
+<area shape="rect" id="Node000003" href="$classbasic__json.html#aba9a21714e81e98fc5786a2339ea1665" title="access specified object element with bounds checking" alt="" coords="422,56,525,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="645,211,606,153,580,123,550,97,525,84,525,78,553,92,584,119,610,150,650,212"/>
+<area shape="rect" id="Node000004" href="$classbasic__json.html#a4cd9ba2f2164d9cee83b07f76d40843f" title="access specified object element with bounds checking" alt="" coords="422,107,525,133"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="633,214,596,180,550,148,525,136,525,131,553,143,599,176,638,214"/>
+<area shape="rect" id="Node000005" href="$classbasic__json.html#a7ae6267ca4bd85e25f61dc5ba30204da" title="access specified object element with bounds checking" alt="" coords="422,157,525,184"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="602,219,550,198,519,187,519,182,552,194,607,218"/>
+<area shape="rect" id="Node000006" href="$classbasic__json.html#a899e4623fe377af5c9ad14c40c64280c" title="access specified array element with bounds checking" alt="" coords="422,208,525,235"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="581,236,525,231,525,225,587,235"/>
+<area shape="rect" id="Node000007" href="$classbasic__json.html#a693812b31e106dec9166e93d8f6dd7d7" title="applies a JSON patch in&#45;place without copying the object" alt="" coords="177,233,348,260"/>
+<area shape="poly" id="edge11_Node000001_Node000007" title=" " alt="" coords="582,248,349,249,348,244,586,245"/>
+<area shape="rect" id="Node000009" href="$classbasic__json.html#af076d8a80f4263cf821da2033d5773b6" title="access specified array element with bounds checking" alt="" coords="422,309,525,336"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="599,273,511,311,509,306,594,275"/>
+<area shape="rect" id="Node000010" href="$classjson__pointer.html#aba71e63e4032cfc46dd90aeb09e5cb0f" title="return last reference token" alt="" coords="410,360,537,387"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="638,278,599,317,553,350,528,362,526,357,550,346,596,313,633,281"/>
+<area shape="rect" id="Node000011" href="$classbasic__json.html#ac2c58b5f34c2ff56e27630214f5a9df4" title="remove element from a JSON array given an index" alt="" coords="412,411,535,437"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="650,280,610,343,584,374,553,401,531,413,529,408,550,396,580,370,606,340,645,283"/>
+<area shape="rect" id="Node000012" href="$classjson__pointer.html#a662118b470c87a1b564946c2602c49ce" title="remove last reference token" alt="" coords="396,461,551,488"/>
+<area shape="poly" id="edge12_Node000001_Node000012" title=" " alt="" coords="657,281,642,322,620,367,590,412,553,451,533,463,532,458,550,447,586,409,615,365,637,320,653,284"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="405,230,349,239,347,234,410,228"/>
+<area shape="rect" id="Node000008" href="$classbasic__json.html#a145a004c0a2fa5be84b260ecc98ab5d9" title="applies a JSON patch to a copy of the current object" alt="" coords="5,233,129,260"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="159,248,130,249,128,244,164,245"/>
+<area shape="rect" id="Node000013" href="$classjson__pointer.html#aa03c0c1206e171342d27a4583258858b" title="returns the parent of this JSON pointer" alt="" coords="195,453,330,496"/>
+<area shape="poly" id="edge13_Node000012_Node000013" title=" " alt="" coords="378,475,331,477,330,472,383,475"/>
+</map>

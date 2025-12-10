@@ -1,0 +1,5 @@
+<map id="basic_json::to_bson" name="basic_json::to_bson">
+<area shape="rect" id="Node000001" title="create a BSON serialization of a given JSON value" alt="" coords="5,5,143,32"/>
+<area shape="rect" id="Node000002" href="$classbasic__json.html#a0ab31c7fdbab38898070bca01637f886" title="get a (pointer) value (explicit)" alt="" coords="191,5,300,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="143,16,178,18,172,19,143,21"/>
+</map>

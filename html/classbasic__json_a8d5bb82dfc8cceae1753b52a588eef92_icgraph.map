@@ -1,0 +1,7 @@
+<map id="basic_json::is_number_float" name="basic_json::is_number_float">
+<area shape="rect" id="Node000001" title="return whether value is a floating&#45;point number" alt="" coords="410,5,561,48"/>
+<area shape="rect" id="Node000002" href="$classbasic__json.html#aacf244be5088fb183f4ba21a66af9631" title="return whether value is a number" alt="" coords="211,13,362,40"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="392,27,362,29,362,24,397,27"/>
+<area shape="rect" id="Node000003" href="$classbasic__json.html#ad650dd5a7e019b970abce3d8864b5654" title="return whether type is primitive" alt="" coords="5,13,163,40"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="192,27,163,29,163,24,198,26"/>
+</map>

@@ -1,0 +1,151 @@
+\doxysection{api-\/types.hpp File Reference}
+\hypertarget{api-types_8hpp}{}\label{api-types_8hpp}\index{api-\/types.hpp@{api-\/types.hpp}}
+{\ttfamily \#include $<$string$>$}\newline
+{\ttfamily \#include "{}json.\+hpp"{}}\newline
+Include dependency graph for api-\/types.hpp\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{api-types_8hpp__incl}
+\end{center}
+\end{figure}
+This graph shows which files directly or indirectly include this file\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=159pt]{api-types_8hpp__dep__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+struct \mbox{\hyperlink{struct_chat_message_delta}{Chat\+Message\+Delta}}
+\item 
+struct \mbox{\hyperlink{struct_chat_message}{Chat\+Message}}
+\item 
+struct \mbox{\hyperlink{struct_chunk_choice}{Chunk\+Choice}}
+\item 
+struct \mbox{\hyperlink{struct_choice}{Choice}}
+\item 
+struct \mbox{\hyperlink{struct_chat_completion_chunk}{Chat\+Completion\+Chunk}}
+\item 
+struct \mbox{\hyperlink{struct_chat_usage}{Chat\+Usage}}
+\item 
+struct \mbox{\hyperlink{struct_chat_completion}{Chat\+Completion}}
+\item 
+struct \mbox{\hyperlink{struct_model}{Model}}
+\item 
+struct \mbox{\hyperlink{struct_model_list}{Model\+List}}
+\item 
+struct \mbox{\hyperlink{struct_inference_params}{Inference\+Params}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Typedefs}
+\begin{DoxyCompactItemize}
+\item 
+using \mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}} = nlohmann\+::json
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{api-types_8hpp_ae1b3ddda78f3a7aaba48dd7d81382f3d}{to\+\_\+json}} (\mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}} \&j, const \mbox{\hyperlink{struct_chat_message_delta}{Chat\+Message\+Delta}} \&msg)
+\item 
+void \mbox{\hyperlink{api-types_8hpp_aa0dcc103269185a56e92602bb23021f9}{to\+\_\+json}} (\mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}} \&j, const \mbox{\hyperlink{struct_chat_message}{Chat\+Message}} \&msg)
+\item 
+void \mbox{\hyperlink{api-types_8hpp_a7337fbea11e6278cc1fbdbe0c818afee}{to\+\_\+json}} (\mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}} \&j, const \mbox{\hyperlink{struct_chunk_choice}{Chunk\+Choice}} \&choice)
+\item 
+void \mbox{\hyperlink{api-types_8hpp_a9b5bdd035eac346236b3028c98e75509}{to\+\_\+json}} (\mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}} \&j, const \mbox{\hyperlink{struct_choice}{Choice}} \&choice)
+\item 
+void \mbox{\hyperlink{api-types_8hpp_ab1a5e5929f910d4c7c8e503ea4b2102d}{to\+\_\+json}} (\mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}} \&j, const \mbox{\hyperlink{struct_chat_completion_chunk}{Chat\+Completion\+Chunk}} \&completion)
+\item 
+void \mbox{\hyperlink{api-types_8hpp_a8daaa1900efea2b8bb821b8d4c86a753}{to\+\_\+json}} (\mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}} \&j, const \mbox{\hyperlink{struct_chat_usage}{Chat\+Usage}} \&\mbox{\hyperlink{dllama-api_8cpp_a2ef30c42cbc289d899a8be5d2d8f77d0}{usage}})
+\item 
+void \mbox{\hyperlink{api-types_8hpp_aa9110d0f762961d123b58c550e250882}{to\+\_\+json}} (\mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}} \&j, const \mbox{\hyperlink{struct_chat_completion}{Chat\+Completion}} \&completion)
+\item 
+void \mbox{\hyperlink{api-types_8hpp_a87866fe1bf2262c770a282f16aa5ee28}{to\+\_\+json}} (\mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}} \&j, const \mbox{\hyperlink{struct_model}{Model}} \&model)
+\item 
+void \mbox{\hyperlink{api-types_8hpp_a4a7ba7f7e912064308a25331024f6f82}{to\+\_\+json}} (\mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}} \&j, const \mbox{\hyperlink{struct_model_list}{Model\+List}} \&models)
+\item 
+std\+::vector$<$ \mbox{\hyperlink{struct_chat_message}{Chat\+Message}} $>$ \mbox{\hyperlink{api-types_8hpp_a1814e0cd98f752a40ffe4c0566011922}{parse\+Chat\+Messages}} (\mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}} \&\mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}})
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Typedef Documentation}
+\Hypertarget{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}\label{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d} 
+\index{api-\/types.hpp@{api-\/types.hpp}!json@{json}}
+\index{json@{json}!api-\/types.hpp@{api-\/types.hpp}}
+\doxysubsubsection{\texorpdfstring{json}{json}}
+{\footnotesize\ttfamily using \mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}} =  nlohmann\+::json}
+
+
+
+\doxysubsection{Function Documentation}
+\Hypertarget{api-types_8hpp_a1814e0cd98f752a40ffe4c0566011922}\label{api-types_8hpp_a1814e0cd98f752a40ffe4c0566011922} 
+\index{api-\/types.hpp@{api-\/types.hpp}!parseChatMessages@{parseChatMessages}}
+\index{parseChatMessages@{parseChatMessages}!api-\/types.hpp@{api-\/types.hpp}}
+\doxysubsubsection{\texorpdfstring{parseChatMessages()}{parseChatMessages()}}
+{\footnotesize\ttfamily std\+::vector$<$ \mbox{\hyperlink{struct_chat_message}{Chat\+Message}} $>$ parse\+Chat\+Messages (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}} \&}]{json }\end{DoxyParamCaption})}
+
+\Hypertarget{api-types_8hpp_aa9110d0f762961d123b58c550e250882}\label{api-types_8hpp_aa9110d0f762961d123b58c550e250882} 
+\index{api-\/types.hpp@{api-\/types.hpp}!to\_json@{to\_json}}
+\index{to\_json@{to\_json}!api-\/types.hpp@{api-\/types.hpp}}
+\doxysubsubsection{\texorpdfstring{to\_json()}{to\_json()}\hspace{0.1cm}{\footnotesize\ttfamily [1/9]}}
+{\footnotesize\ttfamily void to\+\_\+json (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}} \&}]{j,  }\item[{const \mbox{\hyperlink{struct_chat_completion}{Chat\+Completion}} \&}]{completion }\end{DoxyParamCaption})}
+
+\Hypertarget{api-types_8hpp_ab1a5e5929f910d4c7c8e503ea4b2102d}\label{api-types_8hpp_ab1a5e5929f910d4c7c8e503ea4b2102d} 
+\index{api-\/types.hpp@{api-\/types.hpp}!to\_json@{to\_json}}
+\index{to\_json@{to\_json}!api-\/types.hpp@{api-\/types.hpp}}
+\doxysubsubsection{\texorpdfstring{to\_json()}{to\_json()}\hspace{0.1cm}{\footnotesize\ttfamily [2/9]}}
+{\footnotesize\ttfamily void to\+\_\+json (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}} \&}]{j,  }\item[{const \mbox{\hyperlink{struct_chat_completion_chunk}{Chat\+Completion\+Chunk}} \&}]{completion }\end{DoxyParamCaption})}
+
+\Hypertarget{api-types_8hpp_aa0dcc103269185a56e92602bb23021f9}\label{api-types_8hpp_aa0dcc103269185a56e92602bb23021f9} 
+\index{api-\/types.hpp@{api-\/types.hpp}!to\_json@{to\_json}}
+\index{to\_json@{to\_json}!api-\/types.hpp@{api-\/types.hpp}}
+\doxysubsubsection{\texorpdfstring{to\_json()}{to\_json()}\hspace{0.1cm}{\footnotesize\ttfamily [3/9]}}
+{\footnotesize\ttfamily void to\+\_\+json (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}} \&}]{j,  }\item[{const \mbox{\hyperlink{struct_chat_message}{Chat\+Message}} \&}]{msg }\end{DoxyParamCaption})}
+
+\Hypertarget{api-types_8hpp_ae1b3ddda78f3a7aaba48dd7d81382f3d}\label{api-types_8hpp_ae1b3ddda78f3a7aaba48dd7d81382f3d} 
+\index{api-\/types.hpp@{api-\/types.hpp}!to\_json@{to\_json}}
+\index{to\_json@{to\_json}!api-\/types.hpp@{api-\/types.hpp}}
+\doxysubsubsection{\texorpdfstring{to\_json()}{to\_json()}\hspace{0.1cm}{\footnotesize\ttfamily [4/9]}}
+{\footnotesize\ttfamily void to\+\_\+json (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}} \&}]{j,  }\item[{const \mbox{\hyperlink{struct_chat_message_delta}{Chat\+Message\+Delta}} \&}]{msg }\end{DoxyParamCaption})}
+
+\Hypertarget{api-types_8hpp_a8daaa1900efea2b8bb821b8d4c86a753}\label{api-types_8hpp_a8daaa1900efea2b8bb821b8d4c86a753} 
+\index{api-\/types.hpp@{api-\/types.hpp}!to\_json@{to\_json}}
+\index{to\_json@{to\_json}!api-\/types.hpp@{api-\/types.hpp}}
+\doxysubsubsection{\texorpdfstring{to\_json()}{to\_json()}\hspace{0.1cm}{\footnotesize\ttfamily [5/9]}}
+{\footnotesize\ttfamily void to\+\_\+json (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}} \&}]{j,  }\item[{const \mbox{\hyperlink{struct_chat_usage}{Chat\+Usage}} \&}]{usage }\end{DoxyParamCaption})}
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=206pt]{api-types_8hpp_a8daaa1900efea2b8bb821b8d4c86a753_cgraph}
+\end{center}
+\end{figure}
+\Hypertarget{api-types_8hpp_a9b5bdd035eac346236b3028c98e75509}\label{api-types_8hpp_a9b5bdd035eac346236b3028c98e75509} 
+\index{api-\/types.hpp@{api-\/types.hpp}!to\_json@{to\_json}}
+\index{to\_json@{to\_json}!api-\/types.hpp@{api-\/types.hpp}}
+\doxysubsubsection{\texorpdfstring{to\_json()}{to\_json()}\hspace{0.1cm}{\footnotesize\ttfamily [6/9]}}
+{\footnotesize\ttfamily void to\+\_\+json (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}} \&}]{j,  }\item[{const \mbox{\hyperlink{struct_choice}{Choice}} \&}]{choice }\end{DoxyParamCaption})}
+
+\Hypertarget{api-types_8hpp_a7337fbea11e6278cc1fbdbe0c818afee}\label{api-types_8hpp_a7337fbea11e6278cc1fbdbe0c818afee} 
+\index{api-\/types.hpp@{api-\/types.hpp}!to\_json@{to\_json}}
+\index{to\_json@{to\_json}!api-\/types.hpp@{api-\/types.hpp}}
+\doxysubsubsection{\texorpdfstring{to\_json()}{to\_json()}\hspace{0.1cm}{\footnotesize\ttfamily [7/9]}}
+{\footnotesize\ttfamily void to\+\_\+json (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}} \&}]{j,  }\item[{const \mbox{\hyperlink{struct_chunk_choice}{Chunk\+Choice}} \&}]{choice }\end{DoxyParamCaption})}
+
+\Hypertarget{api-types_8hpp_a87866fe1bf2262c770a282f16aa5ee28}\label{api-types_8hpp_a87866fe1bf2262c770a282f16aa5ee28} 
+\index{api-\/types.hpp@{api-\/types.hpp}!to\_json@{to\_json}}
+\index{to\_json@{to\_json}!api-\/types.hpp@{api-\/types.hpp}}
+\doxysubsubsection{\texorpdfstring{to\_json()}{to\_json()}\hspace{0.1cm}{\footnotesize\ttfamily [8/9]}}
+{\footnotesize\ttfamily void to\+\_\+json (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}} \&}]{j,  }\item[{const \mbox{\hyperlink{struct_model}{Model}} \&}]{model }\end{DoxyParamCaption})}
+
+\Hypertarget{api-types_8hpp_a4a7ba7f7e912064308a25331024f6f82}\label{api-types_8hpp_a4a7ba7f7e912064308a25331024f6f82} 
+\index{api-\/types.hpp@{api-\/types.hpp}!to\_json@{to\_json}}
+\index{to\_json@{to\_json}!api-\/types.hpp@{api-\/types.hpp}}
+\doxysubsubsection{\texorpdfstring{to\_json()}{to\_json()}\hspace{0.1cm}{\footnotesize\ttfamily [9/9]}}
+{\footnotesize\ttfamily void to\+\_\+json (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{api-types_8hpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}} \&}]{j,  }\item[{const \mbox{\hyperlink{struct_model_list}{Model\+List}} \&}]{models }\end{DoxyParamCaption})}
+

@@ -1,0 +1,14 @@
+<map id="basic_json::meta" name="basic_json::meta">
+<area shape="rect" id="Node000001" title="returns version information on the library" alt="" coords="5,81,126,108"/>
+<area shape="rect" id="Node000002" href="$namespacedetail.html#a266fb3d4bf633ad6c506434cc91164da" title=" " alt="" coords="179,56,278,83"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="125,83,165,78,161,81,127,88"/>
+<area shape="rect" id="Node000006" href="$classbasic__json.html#a0ab31c7fdbab38898070bca01637f886" title="get a (pointer) value (explicit)" alt="" coords="174,107,283,133"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="126,101,161,109,156,110,126,107"/>
+<area shape="rect" id="Node000003" href="$namespacedetail.html#a89f967b745cf8df11ba9d59f93d97753" title=" " alt="" coords="338,5,465,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="276,53,341,36,336,38,278,58"/>
+<area shape="rect" id="Node000004" href="$namespacedetail.html#ac185140ed8c8fcc07a302a890b714b0d" title=" " alt="" coords="331,56,472,83"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="278,67,318,69,313,70,279,72"/>
+<area shape="rect" id="Node000005" href="$namespacedetail.html#a7116703ea757fe9821bf2e903b91c160" title=" " alt="" coords="362,131,441,157"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="262,81,358,124,352,124,261,86"/>
+<area shape="poly" id="edge5_Node000005_Node000005" title=" " alt="" coords="372,129,367,122,370,112,382,106,402,104,423,107,435,116,430,115,421,112,402,109,384,111,374,116,372,121,377,131"/>
+</map>

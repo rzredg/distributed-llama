@@ -1,0 +1,123 @@
+\doxysection{Root\+Llm\+Inference Class Reference}
+\hypertarget{class_root_llm_inference}{}\label{class_root_llm_inference}\index{RootLlmInference@{RootLlmInference}}
+
+
+{\ttfamily \#include $<$app.\+hpp$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_root_llm_inference_ac45266a3e39b36b6baabd1b5f560223a}{Root\+Llm\+Inference}} (\mbox{\hyperlink{struct_llm_net}{Llm\+Net}} \texorpdfstring{$\ast$}{*}net, Nn\+Net\+Execution \texorpdfstring{$\ast$}{*}execution, Nn\+Executor \texorpdfstring{$\ast$}{*}executor, Nn\+Network \texorpdfstring{$\ast$}{*}network)
+\item 
+void \mbox{\hyperlink{class_root_llm_inference_a1b85877b15bd3cdacdcb531856b2f3b8}{set\+Batch\+Size}} (Nn\+Uint batch\+Size)
+\item 
+void \mbox{\hyperlink{class_root_llm_inference_a844405cf62dd1967e9cad2ab8b2a9704}{set\+Position}} (Nn\+Uint position)
+\item 
+void \mbox{\hyperlink{class_root_llm_inference_a970cc1400a1b711a86ccc9633d871bdd}{set\+Token}} (Nn\+Uint batch\+Index, Nn\+Uint token)
+\item 
+void \mbox{\hyperlink{class_root_llm_inference_a14a1171e38624dee82db6518dc311272}{forward}} ()
+\item 
+void \mbox{\hyperlink{class_root_llm_inference_af35b6917758edf3493596413435ec494}{finish}} ()
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+float \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_root_llm_inference_a0ddead7e900b859b2549a50cfd53b7ed}{logits\+Pipe}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_root_llm_inference_ac45266a3e39b36b6baabd1b5f560223a}\label{class_root_llm_inference_ac45266a3e39b36b6baabd1b5f560223a} 
+\index{RootLlmInference@{RootLlmInference}!RootLlmInference@{RootLlmInference}}
+\index{RootLlmInference@{RootLlmInference}!RootLlmInference@{RootLlmInference}}
+\doxysubsubsection{\texorpdfstring{RootLlmInference()}{RootLlmInference()}}
+{\footnotesize\ttfamily Root\+Llm\+Inference\+::\+Root\+Llm\+Inference (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{struct_llm_net}{Llm\+Net}} \texorpdfstring{$\ast$}{*}}]{net,  }\item[{Nn\+Net\+Execution \texorpdfstring{$\ast$}{*}}]{execution,  }\item[{Nn\+Executor \texorpdfstring{$\ast$}{*}}]{executor,  }\item[{Nn\+Network \texorpdfstring{$\ast$}{*}}]{network }\end{DoxyParamCaption})}
+
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_root_llm_inference_af35b6917758edf3493596413435ec494}\label{class_root_llm_inference_af35b6917758edf3493596413435ec494} 
+\index{RootLlmInference@{RootLlmInference}!finish@{finish}}
+\index{finish@{finish}!RootLlmInference@{RootLlmInference}}
+\doxysubsubsection{\texorpdfstring{finish()}{finish()}}
+{\footnotesize\ttfamily void Root\+Llm\+Inference\+::finish (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{class_root_llm_inference_af35b6917758edf3493596413435ec494_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{class_root_llm_inference_a14a1171e38624dee82db6518dc311272}\label{class_root_llm_inference_a14a1171e38624dee82db6518dc311272} 
+\index{RootLlmInference@{RootLlmInference}!forward@{forward}}
+\index{forward@{forward}!RootLlmInference@{RootLlmInference}}
+\doxysubsubsection{\texorpdfstring{forward()}{forward()}}
+{\footnotesize\ttfamily void Root\+Llm\+Inference\+::forward (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{class_root_llm_inference_a14a1171e38624dee82db6518dc311272_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{class_root_llm_inference_a1b85877b15bd3cdacdcb531856b2f3b8}\label{class_root_llm_inference_a1b85877b15bd3cdacdcb531856b2f3b8} 
+\index{RootLlmInference@{RootLlmInference}!setBatchSize@{setBatchSize}}
+\index{setBatchSize@{setBatchSize}!RootLlmInference@{RootLlmInference}}
+\doxysubsubsection{\texorpdfstring{setBatchSize()}{setBatchSize()}}
+{\footnotesize\ttfamily void Root\+Llm\+Inference\+::set\+Batch\+Size (\begin{DoxyParamCaption}\item[{Nn\+Uint}]{batch\+Size }\end{DoxyParamCaption})}
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{class_root_llm_inference_a1b85877b15bd3cdacdcb531856b2f3b8_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{class_root_llm_inference_a844405cf62dd1967e9cad2ab8b2a9704}\label{class_root_llm_inference_a844405cf62dd1967e9cad2ab8b2a9704} 
+\index{RootLlmInference@{RootLlmInference}!setPosition@{setPosition}}
+\index{setPosition@{setPosition}!RootLlmInference@{RootLlmInference}}
+\doxysubsubsection{\texorpdfstring{setPosition()}{setPosition()}}
+{\footnotesize\ttfamily void Root\+Llm\+Inference\+::set\+Position (\begin{DoxyParamCaption}\item[{Nn\+Uint}]{position }\end{DoxyParamCaption})}
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{class_root_llm_inference_a844405cf62dd1967e9cad2ab8b2a9704_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{class_root_llm_inference_a970cc1400a1b711a86ccc9633d871bdd}\label{class_root_llm_inference_a970cc1400a1b711a86ccc9633d871bdd} 
+\index{RootLlmInference@{RootLlmInference}!setToken@{setToken}}
+\index{setToken@{setToken}!RootLlmInference@{RootLlmInference}}
+\doxysubsubsection{\texorpdfstring{setToken()}{setToken()}}
+{\footnotesize\ttfamily void Root\+Llm\+Inference\+::set\+Token (\begin{DoxyParamCaption}\item[{Nn\+Uint}]{batch\+Index,  }\item[{Nn\+Uint}]{token }\end{DoxyParamCaption})}
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{class_root_llm_inference_a970cc1400a1b711a86ccc9633d871bdd_icgraph}
+\end{center}
+\end{figure}
+
+
+\doxysubsection{Member Data Documentation}
+\Hypertarget{class_root_llm_inference_a0ddead7e900b859b2549a50cfd53b7ed}\label{class_root_llm_inference_a0ddead7e900b859b2549a50cfd53b7ed} 
+\index{RootLlmInference@{RootLlmInference}!logitsPipe@{logitsPipe}}
+\index{logitsPipe@{logitsPipe}!RootLlmInference@{RootLlmInference}}
+\doxysubsubsection{\texorpdfstring{logitsPipe}{logitsPipe}}
+{\footnotesize\ttfamily float\texorpdfstring{$\ast$}{*} Root\+Llm\+Inference\+::logits\+Pipe}
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{app_8hpp}{app.\+hpp}}\item 
+\mbox{\hyperlink{app_8cpp}{app.\+cpp}}\end{DoxyCompactItemize}

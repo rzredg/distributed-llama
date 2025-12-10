@@ -1,0 +1,17 @@
+<map id="std::swap" name="std::swap">
+<area shape="rect" id="Node000001" title="exchanges the values of two JSON objects" alt="" coords="200,157,278,184"/>
+<area shape="rect" id="Node000002" href="$classbasic__json.html#ab8154023fc24515222c9cf61d677871e" title="copy assignment" alt="" coords="5,5,152,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="223,143,194,94,174,68,150,46,133,35,131,30,153,42,178,65,198,91,228,143"/>
+<area shape="rect" id="Node000003" href="$classbasic__json.html#ac1e32c91d5e641c25c52486341f5a9db" title="exchanges the values" alt="" coords="17,56,140,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="212,146,184,122,150,97,128,86,127,81,153,92,188,117,217,146"/>
+<area shape="rect" id="Node000004" href="$classbasic__json.html#a3624e1bbc880bd196e3fa4a220554755" title="exchanges the values" alt="" coords="17,107,140,133"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="183,155,124,137,123,131,188,153"/>
+<area shape="rect" id="Node000005" href="$classbasic__json.html#abc9ea6dec87e254de172c2bfeaeef7df" title="exchanges the values" alt="" coords="17,157,140,184"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="182,172,141,173,139,168,187,169"/>
+<area shape="rect" id="Node000006" href="$classbasic__json.html#a1a94e5348ebb34852092d51a44e21d24" title="exchanges the values" alt="" coords="17,208,140,235"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="183,189,124,210,122,205,187,186"/>
+<area shape="rect" id="Node000007" href="$classbasic__json.html#aeac8816c033c659ef8b43a5f03d5f553" title="exchanges the values" alt="" coords="17,259,140,285"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="217,194,188,224,153,249,129,260,127,256,150,244,184,220,213,197"/>
+<area shape="rect" id="Node000008" href="$classbasic__json.html#aa987625005046c81e7748dca1e84a0e3" title="exchanges the values" alt="" coords="17,309,140,336"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="227,197,198,250,178,277,153,299,133,311,131,306,150,295,174,273,194,247,223,200"/>
+</map>

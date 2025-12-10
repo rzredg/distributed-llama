@@ -1,0 +1,88 @@
+\doxysection{mmap.\+hpp}
+\hypertarget{mmap_8hpp_source}{}\label{mmap_8hpp_source}\mbox{\hyperlink{mmap_8hpp}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ MMAP\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ MMAP\_HPP}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <cstdio>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <stdexcept>}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#ifdef\ \_WIN32}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ <windows.h>}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#else}}
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ <sys/mman.h>}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ <fcntl.h>}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ <unistd.h>}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00013\ }
+\DoxyCodeLine{00014\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{struct_mmap_file}{MmapFile}}\ \{}
+\DoxyCodeLine{00015\ \ \ \ \ \textcolor{keywordtype}{void}*\ \mbox{\hyperlink{struct_mmap_file_a1794b907b66fbbb27bd26114df444da8}{data}};}
+\DoxyCodeLine{00016\ \ \ \ \ \textcolor{keywordtype}{size\_t}\ \mbox{\hyperlink{struct_mmap_file_a6d77a3eed47aef0666f895b8b67017ef}{size}};}
+\DoxyCodeLine{00017\ \textcolor{preprocessor}{\#ifdef\ \_WIN32}}
+\DoxyCodeLine{00018\ \ \ \ \ HANDLE\ hFile;}
+\DoxyCodeLine{00019\ \ \ \ \ HANDLE\ hMapping;}
+\DoxyCodeLine{00020\ \textcolor{preprocessor}{\#else}}
+\DoxyCodeLine{00021\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{struct_mmap_file_ac67034c25af91904d30c5c98a041290a}{fd}};}
+\DoxyCodeLine{00022\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00023\ \};}
+\DoxyCodeLine{00024\ }
+\DoxyCodeLine{00025\ \textcolor{keywordtype}{long}\ \mbox{\hyperlink{mmap_8hpp_a317d1506d242f9bc28895149a56e8e74}{seekToEnd}}(FILE*\ file)\ \{}
+\DoxyCodeLine{00026\ \textcolor{preprocessor}{\#ifdef\ \_WIN32}}
+\DoxyCodeLine{00027\ \ \ \ \ \_fseeki64(file,\ 0,\ SEEK\_END);}
+\DoxyCodeLine{00028\ \ \ \ \ \textcolor{keywordflow}{return}\ \_ftelli64(file);}
+\DoxyCodeLine{00029\ \textcolor{preprocessor}{\#else}}
+\DoxyCodeLine{00030\ \ \ \ \ fseek(file,\ 0,\ SEEK\_END);}
+\DoxyCodeLine{00031\ \ \ \ \ \textcolor{keywordflow}{return}\ ftell(file);}
+\DoxyCodeLine{00032\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00033\ \}}
+\DoxyCodeLine{00034\ }
+\DoxyCodeLine{00035\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{mmap_8hpp_a961fc0c7f312a49e1f29e8d95fa6e8ff}{openMmapFile}}(\mbox{\hyperlink{struct_mmap_file}{MmapFile}}\ *file,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}\ *path,\ \textcolor{keywordtype}{size\_t}\ size)\ \{}
+\DoxyCodeLine{00036\ \ \ \ \ file-\/>\mbox{\hyperlink{struct_mmap_file_a6d77a3eed47aef0666f895b8b67017ef}{size}}\ =\ size;}
+\DoxyCodeLine{00037\ \textcolor{preprocessor}{\#ifdef\ \_WIN32}}
+\DoxyCodeLine{00038\ \ \ \ \ file-\/>hFile\ =\ CreateFileA(path,\ GENERIC\_READ,\ 0,\ NULL,\ OPEN\_EXISTING,\ FILE\_ATTRIBUTE\_NORMAL,\ NULL);}
+\DoxyCodeLine{00039\ \ \ \ \ \textcolor{keywordflow}{if}\ (file-\/>hFile\ ==\ INVALID\_HANDLE\_VALUE)\ \{}
+\DoxyCodeLine{00040\ \ \ \ \ \ \ \ \ printf(\textcolor{stringliteral}{"{}Cannot\ open\ file\ \%s\(\backslash\)n"{}},\ path);}
+\DoxyCodeLine{00041\ \ \ \ \ \ \ \ \ exit(EXIT\_FAILURE);}
+\DoxyCodeLine{00042\ \ \ \ \ \}}
+\DoxyCodeLine{00043\ }
+\DoxyCodeLine{00044\ \ \ \ \ file-\/>hMapping\ =\ CreateFileMappingA(file-\/>hFile,\ NULL,\ PAGE\_READONLY,\ 0,\ 0,\ NULL);}
+\DoxyCodeLine{00045\ \ \ \ \ \textcolor{keywordflow}{if}\ (file-\/>hMapping\ ==\ NULL)\ \{}
+\DoxyCodeLine{00046\ \ \ \ \ \ \ \ \ printf(\textcolor{stringliteral}{"{}CreateFileMappingA\ failed,\ error:\ \%lu\(\backslash\)n"{}},\ GetLastError());}
+\DoxyCodeLine{00047\ \ \ \ \ \ \ \ \ CloseHandle(file-\/>hFile);}
+\DoxyCodeLine{00048\ \ \ \ \ \ \ \ \ exit(EXIT\_FAILURE);}
+\DoxyCodeLine{00049\ \ \ \ \ \}}
+\DoxyCodeLine{00050\ }
+\DoxyCodeLine{00051\ \ \ \ \ file-\/>\mbox{\hyperlink{struct_mmap_file_a1794b907b66fbbb27bd26114df444da8}{data}}\ =\ (\textcolor{keywordtype}{void}\ *)MapViewOfFile(file-\/>hMapping,\ FILE\_MAP\_READ,\ 0,\ 0,\ 0);}
+\DoxyCodeLine{00052\ \ \ \ \ \textcolor{keywordflow}{if}\ (file-\/>\mbox{\hyperlink{struct_mmap_file_a1794b907b66fbbb27bd26114df444da8}{data}}\ ==\ NULL)\ \{}
+\DoxyCodeLine{00053\ \ \ \ \ \ \ \ \ printf(\textcolor{stringliteral}{"{}MapViewOfFile\ failed!\(\backslash\)n"{}});}
+\DoxyCodeLine{00054\ \ \ \ \ \ \ \ \ CloseHandle(file-\/>hMapping);}
+\DoxyCodeLine{00055\ \ \ \ \ \ \ \ \ CloseHandle(file-\/>hFile);}
+\DoxyCodeLine{00056\ \ \ \ \ \ \ \ \ exit(EXIT\_FAILURE);}
+\DoxyCodeLine{00057\ \ \ \ \ \}}
+\DoxyCodeLine{00058\ \textcolor{preprocessor}{\#else}}
+\DoxyCodeLine{00059\ \ \ \ \ file-\/>\mbox{\hyperlink{struct_mmap_file_ac67034c25af91904d30c5c98a041290a}{fd}}\ =\ open(path,\ O\_RDONLY);}
+\DoxyCodeLine{00060\ \ \ \ \ \textcolor{keywordflow}{if}\ (file-\/>\mbox{\hyperlink{struct_mmap_file_ac67034c25af91904d30c5c98a041290a}{fd}}\ ==\ -\/1)\ \{}
+\DoxyCodeLine{00061\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{throw}\ std::runtime\_error(\textcolor{stringliteral}{"{}Cannot\ open\ file"{}});}
+\DoxyCodeLine{00062\ \ \ \ \ \}}
+\DoxyCodeLine{00063\ }
+\DoxyCodeLine{00064\ \ \ \ \ file-\/>\mbox{\hyperlink{struct_mmap_file_a1794b907b66fbbb27bd26114df444da8}{data}}\ =\ mmap(NULL,\ size,\ PROT\_READ,\ MAP\_PRIVATE,\ file-\/>\mbox{\hyperlink{struct_mmap_file_ac67034c25af91904d30c5c98a041290a}{fd}},\ 0);}
+\DoxyCodeLine{00065\ \ \ \ \ \textcolor{keywordflow}{if}\ (file-\/>\mbox{\hyperlink{struct_mmap_file_a1794b907b66fbbb27bd26114df444da8}{data}}\ ==\ MAP\_FAILED)\ \{}
+\DoxyCodeLine{00066\ \ \ \ \ \ \ \ \ close(file-\/>\mbox{\hyperlink{struct_mmap_file_ac67034c25af91904d30c5c98a041290a}{fd}});}
+\DoxyCodeLine{00067\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{throw}\ std::runtime\_error(\textcolor{stringliteral}{"{}Mmap\ failed"{}});}
+\DoxyCodeLine{00068\ \ \ \ \ \}}
+\DoxyCodeLine{00069\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00070\ \}}
+\DoxyCodeLine{00071\ }
+\DoxyCodeLine{00072\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{mmap_8hpp_ae0c4cf1ac1215cbd852a3317134afb32}{closeMmapFile}}(\mbox{\hyperlink{struct_mmap_file}{MmapFile}}\ *file)\ \{}
+\DoxyCodeLine{00073\ \textcolor{preprocessor}{\#ifdef\ \_WIN32}}
+\DoxyCodeLine{00074\ \ \ \ \ UnmapViewOfFile(file-\/>\mbox{\hyperlink{struct_mmap_file_a1794b907b66fbbb27bd26114df444da8}{data}});}
+\DoxyCodeLine{00075\ \ \ \ \ CloseHandle(file-\/>hMapping);}
+\DoxyCodeLine{00076\ \ \ \ \ CloseHandle(file-\/>hFile);}
+\DoxyCodeLine{00077\ \textcolor{preprocessor}{\#else}}
+\DoxyCodeLine{00078\ \ \ \ \ munmap(file-\/>\mbox{\hyperlink{struct_mmap_file_a1794b907b66fbbb27bd26114df444da8}{data}},\ file-\/>\mbox{\hyperlink{struct_mmap_file_a6d77a3eed47aef0666f895b8b67017ef}{size}});}
+\DoxyCodeLine{00079\ \ \ \ \ close(file-\/>\mbox{\hyperlink{struct_mmap_file_ac67034c25af91904d30c5c98a041290a}{fd}});}
+\DoxyCodeLine{00080\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00081\ \}}
+\DoxyCodeLine{00082\ }
+\DoxyCodeLine{00083\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

@@ -1,0 +1,225 @@
+\doxysection{Http\+Request Class Reference}
+\hypertarget{class_http_request}{}\label{class_http_request}\index{HttpRequest@{HttpRequest}}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_http_request_a491a78b57c274f0a052d10c27b1261ab}{Http\+Request}} (int server\+Socket)
+\item 
+std\+::vector$<$ char $>$ \mbox{\hyperlink{class_http_request_a5f57b40993cfb5887e48c0ce294250c2}{read\+Http\+Request}} ()
+\item 
+std\+::string \mbox{\hyperlink{class_http_request_ab71053bfdeac7cab93f438361f0a800d}{get\+Method}} ()
+\item 
+void \mbox{\hyperlink{class_http_request_a8b3f1c0715922005b07d804209e6e601}{write\+Cors}} ()
+\item 
+void \mbox{\hyperlink{class_http_request_a65933c565b24a5bf19b80b1d3bd212b9}{write\+Not\+Found}} ()
+\item 
+void \mbox{\hyperlink{class_http_request_ae1859d85b462386d268ae36886a01a44}{write\+Json}} (std\+::string \mbox{\hyperlink{dllama-api_8cpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}})
+\item 
+void \mbox{\hyperlink{class_http_request_a2df551be649d8666bd170f0d049550c5}{write\+Stream\+Start\+Chunk}} ()
+\item 
+void \mbox{\hyperlink{class_http_request_a09b4e8dc6d620d0611c775fbeb4cb33a}{write\+Stream\+Chunk}} (const std\+::string data)
+\item 
+void \mbox{\hyperlink{class_http_request_ac09e6a6a692446c9fdcf534241e53089}{write\+Stream\+End\+Chunk}} ()
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static \mbox{\hyperlink{class_http_request}{Http\+Request}} \mbox{\hyperlink{class_http_request_a273e4a86e8312c010a854cdef2a8b102}{read}} (int server\+Socket)
+\item 
+static \mbox{\hyperlink{dllama-api_8cpp_a4353a75834bb35c4acd80b51434eef59}{Http\+Method}} \mbox{\hyperlink{class_http_request_ac4e6af18a8395ae5de5b2088ffe44f30}{parse\+Method}} (const std\+::string \&\mbox{\hyperlink{class_http_request_acdd7e20e19bd37d971fde83a14eac8f5}{method}})
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+std\+::string \mbox{\hyperlink{class_http_request_a7ae4a6b64b8b890a4fe81c53a76e8a51}{path}}
+\item 
+std\+::unordered\+\_\+map$<$ std\+::string, std\+::string $>$ \mbox{\hyperlink{class_http_request_a5e7330fc459e3937960cf9ca86fcb128}{headers}}
+\item 
+std\+::string \mbox{\hyperlink{class_http_request_a61d8ed5d589f27f751832a9e08940e02}{body}}
+\item 
+\mbox{\hyperlink{dllama-api_8cpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}} \mbox{\hyperlink{class_http_request_a527605c2860298e7a8d0a594251f5a94}{parsed\+Json}}
+\item 
+\mbox{\hyperlink{dllama-api_8cpp_a4353a75834bb35c4acd80b51434eef59}{Http\+Method}} \mbox{\hyperlink{class_http_request_acdd7e20e19bd37d971fde83a14eac8f5}{method}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_http_request_a491a78b57c274f0a052d10c27b1261ab}\label{class_http_request_a491a78b57c274f0a052d10c27b1261ab} 
+\index{HttpRequest@{HttpRequest}!HttpRequest@{HttpRequest}}
+\index{HttpRequest@{HttpRequest}!HttpRequest@{HttpRequest}}
+\doxysubsubsection{\texorpdfstring{HttpRequest()}{HttpRequest()}}
+{\footnotesize\ttfamily Http\+Request\+::\+Http\+Request (\begin{DoxyParamCaption}\item[{int}]{server\+Socket }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_http_request_ab71053bfdeac7cab93f438361f0a800d}\label{class_http_request_ab71053bfdeac7cab93f438361f0a800d} 
+\index{HttpRequest@{HttpRequest}!getMethod@{getMethod}}
+\index{getMethod@{getMethod}!HttpRequest@{HttpRequest}}
+\doxysubsubsection{\texorpdfstring{getMethod()}{getMethod()}}
+{\footnotesize\ttfamily std\+::string Http\+Request\+::get\+Method (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+\Hypertarget{class_http_request_ac4e6af18a8395ae5de5b2088ffe44f30}\label{class_http_request_ac4e6af18a8395ae5de5b2088ffe44f30} 
+\index{HttpRequest@{HttpRequest}!parseMethod@{parseMethod}}
+\index{parseMethod@{parseMethod}!HttpRequest@{HttpRequest}}
+\doxysubsubsection{\texorpdfstring{parseMethod()}{parseMethod()}}
+{\footnotesize\ttfamily static \mbox{\hyperlink{dllama-api_8cpp_a4353a75834bb35c4acd80b51434eef59}{Http\+Method}} Http\+Request\+::parse\+Method (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{method }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [static]}}
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=346pt]{class_http_request_ac4e6af18a8395ae5de5b2088ffe44f30_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{class_http_request_a273e4a86e8312c010a854cdef2a8b102}\label{class_http_request_a273e4a86e8312c010a854cdef2a8b102} 
+\index{HttpRequest@{HttpRequest}!read@{read}}
+\index{read@{read}!HttpRequest@{HttpRequest}}
+\doxysubsubsection{\texorpdfstring{read()}{read()}}
+{\footnotesize\ttfamily static \mbox{\hyperlink{class_http_request}{Http\+Request}} Http\+Request\+::read (\begin{DoxyParamCaption}\item[{int}]{server\+Socket }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [static]}}
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{class_http_request_a273e4a86e8312c010a854cdef2a8b102_cgraph}
+\end{center}
+\end{figure}
+\Hypertarget{class_http_request_a5f57b40993cfb5887e48c0ce294250c2}\label{class_http_request_a5f57b40993cfb5887e48c0ce294250c2} 
+\index{HttpRequest@{HttpRequest}!readHttpRequest@{readHttpRequest}}
+\index{readHttpRequest@{readHttpRequest}!HttpRequest@{HttpRequest}}
+\doxysubsubsection{\texorpdfstring{readHttpRequest()}{readHttpRequest()}}
+{\footnotesize\ttfamily std\+::vector$<$ char $>$ Http\+Request\+::read\+Http\+Request (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{class_http_request_a5f57b40993cfb5887e48c0ce294250c2_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{class_http_request_a8b3f1c0715922005b07d804209e6e601}\label{class_http_request_a8b3f1c0715922005b07d804209e6e601} 
+\index{HttpRequest@{HttpRequest}!writeCors@{writeCors}}
+\index{writeCors@{writeCors}!HttpRequest@{HttpRequest}}
+\doxysubsubsection{\texorpdfstring{writeCors()}{writeCors()}}
+{\footnotesize\ttfamily void Http\+Request\+::write\+Cors (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=318pt]{class_http_request_a8b3f1c0715922005b07d804209e6e601_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{class_http_request_ae1859d85b462386d268ae36886a01a44}\label{class_http_request_ae1859d85b462386d268ae36886a01a44} 
+\index{HttpRequest@{HttpRequest}!writeJson@{writeJson}}
+\index{writeJson@{writeJson}!HttpRequest@{HttpRequest}}
+\doxysubsubsection{\texorpdfstring{writeJson()}{writeJson()}}
+{\footnotesize\ttfamily void Http\+Request\+::write\+Json (\begin{DoxyParamCaption}\item[{std\+::string}]{json }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{class_http_request_ae1859d85b462386d268ae36886a01a44_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{class_http_request_a65933c565b24a5bf19b80b1d3bd212b9}\label{class_http_request_a65933c565b24a5bf19b80b1d3bd212b9} 
+\index{HttpRequest@{HttpRequest}!writeNotFound@{writeNotFound}}
+\index{writeNotFound@{writeNotFound}!HttpRequest@{HttpRequest}}
+\doxysubsubsection{\texorpdfstring{writeNotFound()}{writeNotFound()}}
+{\footnotesize\ttfamily void Http\+Request\+::write\+Not\+Found (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=340pt]{class_http_request_a65933c565b24a5bf19b80b1d3bd212b9_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{class_http_request_a09b4e8dc6d620d0611c775fbeb4cb33a}\label{class_http_request_a09b4e8dc6d620d0611c775fbeb4cb33a} 
+\index{HttpRequest@{HttpRequest}!writeStreamChunk@{writeStreamChunk}}
+\index{writeStreamChunk@{writeStreamChunk}!HttpRequest@{HttpRequest}}
+\doxysubsubsection{\texorpdfstring{writeStreamChunk()}{writeStreamChunk()}}
+{\footnotesize\ttfamily void Http\+Request\+::write\+Stream\+Chunk (\begin{DoxyParamCaption}\item[{const std\+::string}]{data }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{class_http_request_a09b4e8dc6d620d0611c775fbeb4cb33a_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{class_http_request_ac09e6a6a692446c9fdcf534241e53089}\label{class_http_request_ac09e6a6a692446c9fdcf534241e53089} 
+\index{HttpRequest@{HttpRequest}!writeStreamEndChunk@{writeStreamEndChunk}}
+\index{writeStreamEndChunk@{writeStreamEndChunk}!HttpRequest@{HttpRequest}}
+\doxysubsubsection{\texorpdfstring{writeStreamEndChunk()}{writeStreamEndChunk()}}
+{\footnotesize\ttfamily void Http\+Request\+::write\+Stream\+End\+Chunk (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{class_http_request_ac09e6a6a692446c9fdcf534241e53089_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{class_http_request_a2df551be649d8666bd170f0d049550c5}\label{class_http_request_a2df551be649d8666bd170f0d049550c5} 
+\index{HttpRequest@{HttpRequest}!writeStreamStartChunk@{writeStreamStartChunk}}
+\index{writeStreamStartChunk@{writeStreamStartChunk}!HttpRequest@{HttpRequest}}
+\doxysubsubsection{\texorpdfstring{writeStreamStartChunk()}{writeStreamStartChunk()}}
+{\footnotesize\ttfamily void Http\+Request\+::write\+Stream\+Start\+Chunk (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{class_http_request_a2df551be649d8666bd170f0d049550c5_icgraph}
+\end{center}
+\end{figure}
+
+
+\doxysubsection{Member Data Documentation}
+\Hypertarget{class_http_request_a61d8ed5d589f27f751832a9e08940e02}\label{class_http_request_a61d8ed5d589f27f751832a9e08940e02} 
+\index{HttpRequest@{HttpRequest}!body@{body}}
+\index{body@{body}!HttpRequest@{HttpRequest}}
+\doxysubsubsection{\texorpdfstring{body}{body}}
+{\footnotesize\ttfamily std\+::string Http\+Request\+::body}
+
+\Hypertarget{class_http_request_a5e7330fc459e3937960cf9ca86fcb128}\label{class_http_request_a5e7330fc459e3937960cf9ca86fcb128} 
+\index{HttpRequest@{HttpRequest}!headers@{headers}}
+\index{headers@{headers}!HttpRequest@{HttpRequest}}
+\doxysubsubsection{\texorpdfstring{headers}{headers}}
+{\footnotesize\ttfamily std\+::unordered\+\_\+map$<$std\+::string, std\+::string$>$ Http\+Request\+::headers}
+
+\Hypertarget{class_http_request_acdd7e20e19bd37d971fde83a14eac8f5}\label{class_http_request_acdd7e20e19bd37d971fde83a14eac8f5} 
+\index{HttpRequest@{HttpRequest}!method@{method}}
+\index{method@{method}!HttpRequest@{HttpRequest}}
+\doxysubsubsection{\texorpdfstring{method}{method}}
+{\footnotesize\ttfamily \mbox{\hyperlink{dllama-api_8cpp_a4353a75834bb35c4acd80b51434eef59}{Http\+Method}} Http\+Request\+::method}
+
+\Hypertarget{class_http_request_a527605c2860298e7a8d0a594251f5a94}\label{class_http_request_a527605c2860298e7a8d0a594251f5a94} 
+\index{HttpRequest@{HttpRequest}!parsedJson@{parsedJson}}
+\index{parsedJson@{parsedJson}!HttpRequest@{HttpRequest}}
+\doxysubsubsection{\texorpdfstring{parsedJson}{parsedJson}}
+{\footnotesize\ttfamily \mbox{\hyperlink{dllama-api_8cpp_ab701e3ac61a85b337ec5c1abaad6742d}{json}} Http\+Request\+::parsed\+Json}
+
+\Hypertarget{class_http_request_a7ae4a6b64b8b890a4fe81c53a76e8a51}\label{class_http_request_a7ae4a6b64b8b890a4fe81c53a76e8a51} 
+\index{HttpRequest@{HttpRequest}!path@{path}}
+\index{path@{path}!HttpRequest@{HttpRequest}}
+\doxysubsubsection{\texorpdfstring{path}{path}}
+{\footnotesize\ttfamily std\+::string Http\+Request\+::path}
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{dllama-api_8cpp}{dllama-\/api.\+cpp}}\end{DoxyCompactItemize}

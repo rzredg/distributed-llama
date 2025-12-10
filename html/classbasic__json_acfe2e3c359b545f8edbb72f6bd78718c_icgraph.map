@@ -1,0 +1,5 @@
+<map id="basic_json::is_boolean" name="basic_json::is_boolean">
+<area shape="rect" id="Node000001" title="return whether value is a boolean" alt="" coords="211,5,364,32"/>
+<area shape="rect" id="Node000002" href="$classbasic__json.html#ad650dd5a7e019b970abce3d8864b5654" title="return whether type is primitive" alt="" coords="5,5,163,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="192,19,163,21,163,16,198,19"/>
+</map>

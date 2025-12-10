@@ -1,0 +1,58 @@
+<map id="detail::invalid_iterator::create" name="detail::invalid_iterator::create">
+<area shape="rect" id="Node000001" title=" " alt="" coords="597,403,742,445"/>
+<area shape="rect" id="Node000002" href="$classbasic__json.html#af97b4fcd01509076c8a7b32ec1a10aec" title="construct a JSON container given an iterator range" alt="" coords="396,5,549,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="665,386,658,315,640,224,625,176,605,129,579,85,547,46,534,35,533,30,551,42,584,82,610,127,630,174,645,223,663,315,670,388"/>
+<area shape="rect" id="Node000003" href="$classbasic__json.html#a437b81c6e968a4192a22bc0de6c4df80" title="remove elements given an iterator range" alt="" coords="411,56,534,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="663,386,653,325,633,247,618,206,599,166,576,129,548,97,533,86,533,81,551,93,580,126,604,164,623,204,638,245,658,324,668,388"/>
+<area shape="rect" id="Node000004" href="$classbasic__json.html#a7d0fef086b1b72372113db6ce7446189" title="remove element given an iterator" alt="" coords="411,107,534,133"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="660,387,648,335,626,270,593,204,572,174,548,147,533,137,532,131,551,143,576,171,598,201,631,268,653,333,665,388"/>
+<area shape="rect" id="Node000008" href="$classbasic__json.html#aaf55c485c75ddd7bd5f9791e59d3aec7" title="inserts range of elements into object" alt="" coords="411,157,534,184"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="656,387,641,345,619,294,588,242,548,198,532,187,531,182,551,194,592,239,623,291,646,343,661,388"/>
+<area shape="rect" id="Node000009" href="$classbasic__json.html#a7f3817060c2bec896a99cb2c236b9c27" title="inserts element into array" alt="" coords="411,208,534,235"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="650,388,610,318,582,281,548,249,530,238,529,233,551,245,586,277,615,315,656,389"/>
+<area shape="rect" id="Node000012" href="$classbasic__json.html#a68e1707248a00a2608a304da5ae5c911" title="inserts range of elements into array" alt="" coords="411,259,534,285"/>
+<area shape="poly" id="edge14_Node000001_Node000012" title=" " alt="" coords="641,390,601,344,575,320,548,300,527,289,526,283,551,295,579,316,605,340,647,390"/>
+<area shape="rect" id="Node000013" href="$classbasic__json.html#abdfee6a3db80431a24c68bfaf038c47d" title="inserts elements from initializer list into array" alt="" coords="411,309,534,336"/>
+<area shape="poly" id="edge15_Node000001_Node000013" title=" " alt="" coords="624,394,548,350,522,339,521,334,551,346,629,393"/>
+<area shape="rect" id="Node000014" href="$classbasic__json.html#a47b623200562da188886a385c716d101" title="inserts copies of element into array" alt="" coords="411,360,534,387"/>
+<area shape="poly" id="edge16_Node000001_Node000014" title=" " alt="" coords="580,402,528,390,527,385,585,401"/>
+<area shape="rect" id="Node000015" href="$classdetail_1_1iter__impl.html#a4064b295014b32f3cabd86f94264fc74" title="return the key of an object iterator" alt="" coords="404,411,542,437"/>
+<area shape="poly" id="edge17_Node000001_Node000015" title=" " alt="" coords="580,425,543,427,541,421,584,423"/>
+<area shape="rect" id="Node000016" href="$classdetail_1_1iter__impl.html#abbef7d5bdb2c45980a34e907610c32b2" title="return a reference to the value pointed to by the iterator" alt="" coords="414,461,531,504"/>
+<area shape="poly" id="edge18_Node000001_Node000016" title=" " alt="" coords="580,451,533,468,531,463,585,448"/>
+<area shape="rect" id="Node000018" href="$classdetail_1_1iter__impl.html#a5e2dd333526ae85044fe78f65aac9b52" title="add to iterator" alt="" coords="414,528,531,571"/>
+<area shape="poly" id="edge20_Node000001_Node000018" title=" " alt="" coords="630,457,595,488,551,518,529,530,526,525,548,514,592,484,634,454"/>
+<area shape="rect" id="Node000020" href="$classdetail_1_1iter__impl.html#a848837b8db99998c90d7bd71492d0dee" title="return difference" alt="" coords="414,595,531,637"/>
+<area shape="poly" id="edge22_Node000001_Node000020" title=" " alt="" coords="651,457,610,523,582,555,551,585,533,596,530,592,548,581,578,552,606,519,647,461"/>
+<area shape="rect" id="Node000021" href="$classdetail_1_1iter__impl.html#a72314a87e67ba523f1be2f014f4eab56" title="dereference the iterator" alt="" coords="414,661,531,704"/>
+<area shape="poly" id="edge23_Node000001_Node000021" title=" " alt="" coords="659,458,644,504,621,554,590,606,551,651,533,664,530,660,548,647,586,603,616,552,639,502,656,462"/>
+<area shape="rect" id="Node000022" href="$classdetail_1_1iter__impl.html#a339df296df7f5d014d5c7cedf40497da" title="comparison: smaller" alt="" coords="414,728,531,771"/>
+<area shape="poly" id="edge24_Node000001_Node000022" title=" " alt="" coords="664,459,652,517,631,585,598,655,576,688,551,718,533,732,530,727,547,714,572,685,593,652,626,583,647,515,661,463"/>
+<area shape="rect" id="Node000024" href="$classdetail_1_1iter__impl.html#a57b4e1eee4a3cdb3c0683cf64979da8d" title="comparison: equal" alt="" coords="414,795,531,837"/>
+<area shape="poly" id="edge26_Node000001_Node000024" title=" " alt="" coords="667,458,659,528,640,614,624,659,605,704,581,746,551,785,533,799,530,794,547,781,576,743,600,701,619,657,634,612,654,527,664,463"/>
+<area shape="rect" id="Node000026" href="$classdetail_1_1iter__impl.html#a5e557e30103e2af36cd8173c88eb586c" title="access to successor" alt="" coords="414,861,531,904"/>
+<area shape="poly" id="edge28_Node000001_Node000026" title=" " alt="" coords="669,459,665,540,648,643,633,698,612,752,585,804,551,851,533,866,530,861,547,848,581,801,607,750,628,696,643,641,660,539,666,463"/>
+<area shape="rect" id="Node000027" href="$classbasic__json.html#a4ea2b8cef5e4aba5b92d14e6ebe25936" title="updates a JSON object from another object, overwriting existing keys" alt="" coords="408,928,538,955"/>
+<area shape="poly" id="edge29_Node000001_Node000027" title=" " alt="" coords="666,458,652,565,628,702,612,770,594,831,574,882,551,918,536,930,534,925,547,914,569,880,589,830,607,768,623,700,647,565,662,463"/>
+<area shape="rect" id="Node000005" href="$classbasic__json.html#a8676ac2433fe299b8d420f00a0741395" title="applies a JSON Merge Patch" alt="" coords="179,83,346,109"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="393,113,347,108,345,103,398,110"/>
+<area shape="rect" id="Node000006" href="$classbasic__json.html#a693812b31e106dec9166e93d8f6dd7d7" title="applies a JSON patch in&#45;place without copying the object" alt="" coords="177,133,348,160"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="394,131,350,138,347,134,398,128"/>
+<area shape="poly" id="edge5_Node000005_Node000005" title=" " alt="" coords="294,68,284,64,262,61,242,63,231,68,228,73,234,82,229,83,223,74,227,64,241,58,262,56,286,59,299,66"/>
+<area shape="rect" id="Node000007" href="$classbasic__json.html#a145a004c0a2fa5be84b260ecc98ab5d9" title="applies a JSON patch to a copy of the current object" alt="" coords="5,133,129,160"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="159,148,131,149,127,145,163,145"/>
+<area shape="poly" id="edge13_Node000009_Node000006" title=" " alt="" coords="409,203,395,198,347,174,316,163,314,158,349,170,397,194,414,201"/>
+<area shape="rect" id="Node000010" href="$classbasic__json.html#a699ef418df577e75f28dfce6b04d6c2f" title="creates a diff as a JSON patch" alt="" coords="208,208,316,235"/>
+<area shape="poly" id="edge10_Node000009_Node000010" title=" " alt="" coords="394,223,318,224,316,219,398,220"/>
+<area shape="rect" id="Node000011" href="$classbasic__json.html#ae5da62116a40a0f86e87f11fdd54e9f0" title="inserts element into array" alt="" coords="201,259,324,285"/>
+<area shape="poly" id="edge12_Node000009_Node000011" title=" " alt="" coords="397,241,322,260,319,256,401,237"/>
+<area shape="poly" id="edge11_Node000010_Node000010" title=" " alt="" coords="294,194,284,189,262,187,242,189,231,193,228,199,234,207,229,208,223,199,227,190,241,183,262,181,286,184,299,192"/>
+<area shape="rect" id="Node000017" href="$classdetail_1_1iter__impl.html#a96557c87bc9b3adf6aa0b1a6b6209525" title="return the value of an iterator" alt="" coords="204,461,321,504"/>
+<area shape="poly" id="edge19_Node000016_Node000017" title=" " alt="" coords="396,484,323,485,321,480,401,481"/>
+<area shape="rect" id="Node000019" href="$classdetail_1_1iter__impl.html#a3b48ed5856ca2011e8463d868fda3d0b" title="subtract from iterator" alt="" coords="204,528,321,571"/>
+<area shape="poly" id="edge21_Node000018_Node000019" title=" " alt="" coords="396,551,322,552,321,547,401,548"/>
+<area shape="rect" id="Node000023" href="$classdetail_1_1iter__impl.html#a25a3a8e85eb37727487f210f5304a48e" title="comparison: greater than or equal" alt="" coords="204,728,321,771"/>
+<area shape="poly" id="edge25_Node000022_Node000023" title=" " alt="" coords="396,750,322,752,321,747,401,748"/>
+<area shape="rect" id="Node000025" href="$classdetail_1_1iter__impl.html#ae52db5f16f00edc13c848fe99e4c521b" title="comparison: not equal" alt="" coords="204,795,321,837"/>
+<area shape="poly" id="edge27_Node000024_Node000025" title=" " alt="" coords="396,817,322,819,321,813,401,815"/>
+</map>

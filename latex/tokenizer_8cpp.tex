@@ -1,0 +1,197 @@
+\doxysection{tokenizer.\+cpp File Reference}
+\hypertarget{tokenizer_8cpp}{}\label{tokenizer_8cpp}\index{tokenizer.cpp@{tokenizer.cpp}}
+{\ttfamily \#include $<$cstdio$>$}\newline
+{\ttfamily \#include $<$cmath$>$}\newline
+{\ttfamily \#include $<$cstdlib$>$}\newline
+{\ttfamily \#include $<$cstring$>$}\newline
+{\ttfamily \#include $<$cstdint$>$}\newline
+{\ttfamily \#include $<$fcntl.\+h$>$}\newline
+{\ttfamily \#include $<$ctype.\+h$>$}\newline
+{\ttfamily \#include $<$ctime$>$}\newline
+{\ttfamily \#include $<$cassert$>$}\newline
+{\ttfamily \#include $<$stdexcept$>$}\newline
+{\ttfamily \#include $<$sstream$>$}\newline
+{\ttfamily \#include $<$vector$>$}\newline
+{\ttfamily \#include "{}nn/nn-\/core.\+hpp"{}}\newline
+{\ttfamily \#include "{}nn/nn-\/cpu-\/ops.\+hpp"{}}\newline
+{\ttfamily \#include "{}tokenizer.\+hpp"{}}\newline
+Include dependency graph for tokenizer.\+cpp\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{tokenizer_8cpp__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\#define \mbox{\hyperlink{tokenizer_8cpp_ac7ecf36dbeac53b3df9e7860b08952da}{DEBUG\+\_\+\+TOKENIZER\+\_\+\+ENCODER}}~false
+\item 
+\#define \mbox{\hyperlink{tokenizer_8cpp_a076e1e5b9108edcc52016c5fc994c193}{DEBUG\+\_\+\+TOKENIZER\+\_\+\+BENCHMARK}}~false
+\item 
+\#define \mbox{\hyperlink{tokenizer_8cpp_ae990d8481e2a831a725b746581c1b6c6}{DEBUG\+\_\+\+TEMPLATE\+\_\+\+GENERATOR}}~false
+\item 
+\#define \mbox{\hyperlink{tokenizer_8cpp_ac33a92eddc1e9468f6a4b33afda75d38}{DEBUG\+\_\+\+SAMPLER\+\_\+\+BENCHMARK}}~false
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+unsigned int \mbox{\hyperlink{tokenizer_8cpp_abbaab3ea4e87d5d36466817d2689a1b8}{random\+U32}} (unsigned long long \texorpdfstring{$\ast$}{*}state)
+\item 
+float \mbox{\hyperlink{tokenizer_8cpp_ab7a9af1481c418121e97fce70caa2226}{random\+F32}} (unsigned long long \texorpdfstring{$\ast$}{*}state)
+\item 
+int \mbox{\hyperlink{tokenizer_8cpp_a2dd7eb8d3a7e070f24b219bfbec5a225}{compare\+Tokens}} (const void \texorpdfstring{$\ast$}{*}a, const void \texorpdfstring{$\ast$}{*}b)
+\item 
+int \mbox{\hyperlink{tokenizer_8cpp_ad8d2b8e851a9e692fbe4d31f9835a04e}{sample\+\_\+argmax}} (float \texorpdfstring{$\ast$}{*}probabilities, int n)
+\item 
+int \mbox{\hyperlink{tokenizer_8cpp_a0efc0a0b7c869d7ab4335c09a7bc723a}{sample\+\_\+mult}} (float \texorpdfstring{$\ast$}{*}probabilities, int n, float coin)
+\item 
+int \mbox{\hyperlink{tokenizer_8cpp_ac70138609ef6aa6fabca57aca8681e83}{compare}} (const void \texorpdfstring{$\ast$}{*}a, const void \texorpdfstring{$\ast$}{*}b)
+\item 
+int \mbox{\hyperlink{tokenizer_8cpp_ad0c8b46e1668419a511a395b14f4c5d5}{sample\+\_\+topp}} (float \texorpdfstring{$\ast$}{*}probabilities, int n, float topp, \mbox{\hyperlink{struct_prob_index}{Prob\+Index}} \texorpdfstring{$\ast$}{*}probindex, float coin)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Macro Definition Documentation}
+\Hypertarget{tokenizer_8cpp_ac33a92eddc1e9468f6a4b33afda75d38}\label{tokenizer_8cpp_ac33a92eddc1e9468f6a4b33afda75d38} 
+\index{tokenizer.cpp@{tokenizer.cpp}!DEBUG\_SAMPLER\_BENCHMARK@{DEBUG\_SAMPLER\_BENCHMARK}}
+\index{DEBUG\_SAMPLER\_BENCHMARK@{DEBUG\_SAMPLER\_BENCHMARK}!tokenizer.cpp@{tokenizer.cpp}}
+\doxysubsubsection{\texorpdfstring{DEBUG\_SAMPLER\_BENCHMARK}{DEBUG\_SAMPLER\_BENCHMARK}}
+{\footnotesize\ttfamily \#define DEBUG\+\_\+\+SAMPLER\+\_\+\+BENCHMARK~false}
+
+\Hypertarget{tokenizer_8cpp_ae990d8481e2a831a725b746581c1b6c6}\label{tokenizer_8cpp_ae990d8481e2a831a725b746581c1b6c6} 
+\index{tokenizer.cpp@{tokenizer.cpp}!DEBUG\_TEMPLATE\_GENERATOR@{DEBUG\_TEMPLATE\_GENERATOR}}
+\index{DEBUG\_TEMPLATE\_GENERATOR@{DEBUG\_TEMPLATE\_GENERATOR}!tokenizer.cpp@{tokenizer.cpp}}
+\doxysubsubsection{\texorpdfstring{DEBUG\_TEMPLATE\_GENERATOR}{DEBUG\_TEMPLATE\_GENERATOR}}
+{\footnotesize\ttfamily \#define DEBUG\+\_\+\+TEMPLATE\+\_\+\+GENERATOR~false}
+
+\Hypertarget{tokenizer_8cpp_a076e1e5b9108edcc52016c5fc994c193}\label{tokenizer_8cpp_a076e1e5b9108edcc52016c5fc994c193} 
+\index{tokenizer.cpp@{tokenizer.cpp}!DEBUG\_TOKENIZER\_BENCHMARK@{DEBUG\_TOKENIZER\_BENCHMARK}}
+\index{DEBUG\_TOKENIZER\_BENCHMARK@{DEBUG\_TOKENIZER\_BENCHMARK}!tokenizer.cpp@{tokenizer.cpp}}
+\doxysubsubsection{\texorpdfstring{DEBUG\_TOKENIZER\_BENCHMARK}{DEBUG\_TOKENIZER\_BENCHMARK}}
+{\footnotesize\ttfamily \#define DEBUG\+\_\+\+TOKENIZER\+\_\+\+BENCHMARK~false}
+
+\Hypertarget{tokenizer_8cpp_ac7ecf36dbeac53b3df9e7860b08952da}\label{tokenizer_8cpp_ac7ecf36dbeac53b3df9e7860b08952da} 
+\index{tokenizer.cpp@{tokenizer.cpp}!DEBUG\_TOKENIZER\_ENCODER@{DEBUG\_TOKENIZER\_ENCODER}}
+\index{DEBUG\_TOKENIZER\_ENCODER@{DEBUG\_TOKENIZER\_ENCODER}!tokenizer.cpp@{tokenizer.cpp}}
+\doxysubsubsection{\texorpdfstring{DEBUG\_TOKENIZER\_ENCODER}{DEBUG\_TOKENIZER\_ENCODER}}
+{\footnotesize\ttfamily \#define DEBUG\+\_\+\+TOKENIZER\+\_\+\+ENCODER~false}
+
+
+
+\doxysubsection{Function Documentation}
+\Hypertarget{tokenizer_8cpp_ac70138609ef6aa6fabca57aca8681e83}\label{tokenizer_8cpp_ac70138609ef6aa6fabca57aca8681e83} 
+\index{tokenizer.cpp@{tokenizer.cpp}!compare@{compare}}
+\index{compare@{compare}!tokenizer.cpp@{tokenizer.cpp}}
+\doxysubsubsection{\texorpdfstring{compare()}{compare()}}
+{\footnotesize\ttfamily int compare (\begin{DoxyParamCaption}\item[{const void \texorpdfstring{$\ast$}{*}}]{a,  }\item[{const void \texorpdfstring{$\ast$}{*}}]{b }\end{DoxyParamCaption})}
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{tokenizer_8cpp_ac70138609ef6aa6fabca57aca8681e83_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{tokenizer_8cpp_a2dd7eb8d3a7e070f24b219bfbec5a225}\label{tokenizer_8cpp_a2dd7eb8d3a7e070f24b219bfbec5a225} 
+\index{tokenizer.cpp@{tokenizer.cpp}!compareTokens@{compareTokens}}
+\index{compareTokens@{compareTokens}!tokenizer.cpp@{tokenizer.cpp}}
+\doxysubsubsection{\texorpdfstring{compareTokens()}{compareTokens()}}
+{\footnotesize\ttfamily int compare\+Tokens (\begin{DoxyParamCaption}\item[{const void \texorpdfstring{$\ast$}{*}}]{a,  }\item[{const void \texorpdfstring{$\ast$}{*}}]{b }\end{DoxyParamCaption})}
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{tokenizer_8cpp_a2dd7eb8d3a7e070f24b219bfbec5a225_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{tokenizer_8cpp_ab7a9af1481c418121e97fce70caa2226}\label{tokenizer_8cpp_ab7a9af1481c418121e97fce70caa2226} 
+\index{tokenizer.cpp@{tokenizer.cpp}!randomF32@{randomF32}}
+\index{randomF32@{randomF32}!tokenizer.cpp@{tokenizer.cpp}}
+\doxysubsubsection{\texorpdfstring{randomF32()}{randomF32()}}
+{\footnotesize\ttfamily float random\+F32 (\begin{DoxyParamCaption}\item[{unsigned long long \texorpdfstring{$\ast$}{*}}]{state }\end{DoxyParamCaption})}
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=247pt]{tokenizer_8cpp_ab7a9af1481c418121e97fce70caa2226_cgraph}
+\end{center}
+\end{figure}
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{tokenizer_8cpp_ab7a9af1481c418121e97fce70caa2226_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{tokenizer_8cpp_abbaab3ea4e87d5d36466817d2689a1b8}\label{tokenizer_8cpp_abbaab3ea4e87d5d36466817d2689a1b8} 
+\index{tokenizer.cpp@{tokenizer.cpp}!randomU32@{randomU32}}
+\index{randomU32@{randomU32}!tokenizer.cpp@{tokenizer.cpp}}
+\doxysubsubsection{\texorpdfstring{randomU32()}{randomU32()}}
+{\footnotesize\ttfamily unsigned int random\+U32 (\begin{DoxyParamCaption}\item[{unsigned long long \texorpdfstring{$\ast$}{*}}]{state }\end{DoxyParamCaption})}
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{tokenizer_8cpp_abbaab3ea4e87d5d36466817d2689a1b8_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{tokenizer_8cpp_ad8d2b8e851a9e692fbe4d31f9835a04e}\label{tokenizer_8cpp_ad8d2b8e851a9e692fbe4d31f9835a04e} 
+\index{tokenizer.cpp@{tokenizer.cpp}!sample\_argmax@{sample\_argmax}}
+\index{sample\_argmax@{sample\_argmax}!tokenizer.cpp@{tokenizer.cpp}}
+\doxysubsubsection{\texorpdfstring{sample\_argmax()}{sample\_argmax()}}
+{\footnotesize\ttfamily int sample\+\_\+argmax (\begin{DoxyParamCaption}\item[{float \texorpdfstring{$\ast$}{*}}]{probabilities,  }\item[{int}]{n }\end{DoxyParamCaption})}
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{tokenizer_8cpp_ad8d2b8e851a9e692fbe4d31f9835a04e_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{tokenizer_8cpp_a0efc0a0b7c869d7ab4335c09a7bc723a}\label{tokenizer_8cpp_a0efc0a0b7c869d7ab4335c09a7bc723a} 
+\index{tokenizer.cpp@{tokenizer.cpp}!sample\_mult@{sample\_mult}}
+\index{sample\_mult@{sample\_mult}!tokenizer.cpp@{tokenizer.cpp}}
+\doxysubsubsection{\texorpdfstring{sample\_mult()}{sample\_mult()}}
+{\footnotesize\ttfamily int sample\+\_\+mult (\begin{DoxyParamCaption}\item[{float \texorpdfstring{$\ast$}{*}}]{probabilities,  }\item[{int}]{n,  }\item[{float}]{coin }\end{DoxyParamCaption})}
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{tokenizer_8cpp_a0efc0a0b7c869d7ab4335c09a7bc723a_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{tokenizer_8cpp_ad0c8b46e1668419a511a395b14f4c5d5}\label{tokenizer_8cpp_ad0c8b46e1668419a511a395b14f4c5d5} 
+\index{tokenizer.cpp@{tokenizer.cpp}!sample\_topp@{sample\_topp}}
+\index{sample\_topp@{sample\_topp}!tokenizer.cpp@{tokenizer.cpp}}
+\doxysubsubsection{\texorpdfstring{sample\_topp()}{sample\_topp()}}
+{\footnotesize\ttfamily int sample\+\_\+topp (\begin{DoxyParamCaption}\item[{float \texorpdfstring{$\ast$}{*}}]{probabilities,  }\item[{int}]{n,  }\item[{float}]{topp,  }\item[{\mbox{\hyperlink{struct_prob_index}{Prob\+Index}} \texorpdfstring{$\ast$}{*}}]{probindex,  }\item[{float}]{coin }\end{DoxyParamCaption})}
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=241pt]{tokenizer_8cpp_ad0c8b46e1668419a511a395b14f4c5d5_cgraph}
+\end{center}
+\end{figure}
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{tokenizer_8cpp_ad0c8b46e1668419a511a395b14f4c5d5_icgraph}
+\end{center}
+\end{figure}

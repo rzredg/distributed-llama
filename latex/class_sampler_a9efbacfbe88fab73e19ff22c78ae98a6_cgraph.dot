@@ -1,0 +1,21 @@
+digraph "Sampler::sample"
+{
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  rankdir="LR";
+  Node1 [id="Node000001",label="Sampler::sample",height=0.2,width=0.4,color="gray40", fillcolor="grey60", style="filled", fontcolor="black",tooltip=" "];
+  Node1 -> Node2 [id="edge7_Node000001_Node000002",color="steelblue1",style="solid",tooltip=" "];
+  Node2 [id="Node000002",label="randomF32",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$tokenizer_8cpp.html#ab7a9af1481c418121e97fce70caa2226",tooltip=" "];
+  Node2 -> Node3 [id="edge8_Node000002_Node000003",color="steelblue1",style="solid",tooltip=" "];
+  Node3 [id="Node000003",label="randomU32",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$tokenizer_8cpp.html#abbaab3ea4e87d5d36466817d2689a1b8",tooltip=" "];
+  Node1 -> Node4 [id="edge9_Node000001_Node000004",color="steelblue1",style="solid",tooltip=" "];
+  Node4 [id="Node000004",label="sample_argmax",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$tokenizer_8cpp.html#ad8d2b8e851a9e692fbe4d31f9835a04e",tooltip=" "];
+  Node1 -> Node5 [id="edge10_Node000001_Node000005",color="steelblue1",style="solid",tooltip=" "];
+  Node5 [id="Node000005",label="sample_mult",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$tokenizer_8cpp.html#a0efc0a0b7c869d7ab4335c09a7bc723a",tooltip=" "];
+  Node1 -> Node6 [id="edge11_Node000001_Node000006",color="steelblue1",style="solid",tooltip=" "];
+  Node6 [id="Node000006",label="sample_topp",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$tokenizer_8cpp.html#ad0c8b46e1668419a511a395b14f4c5d5",tooltip=" "];
+  Node6 -> Node7 [id="edge12_Node000006_Node000007",color="steelblue1",style="solid",tooltip=" "];
+  Node7 [id="Node000007",label="compare",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$tokenizer_8cpp.html#ac70138609ef6aa6fabca57aca8681e83",tooltip=" "];
+}

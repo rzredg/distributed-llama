@@ -1,0 +1,123 @@
+\doxysection{Eos\+Detector Class Reference}
+\hypertarget{class_eos_detector}{}\label{class_eos_detector}\index{EosDetector@{EosDetector}}
+
+
+{\ttfamily \#include $<$tokenizer.\+hpp$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_eos_detector_a812bcffb485803eb40f4f8628eae0f47}{Eos\+Detector}} (size\+\_\+t n\+Tokens, const int \texorpdfstring{$\ast$}{*}tokens, const char \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*}pieces, int padding\+Left, int padding\+Right)
+\item 
+\mbox{\hyperlink{class_eos_detector_a2efd9636c71f71908ee20910b672554f}{\texorpdfstring{$\sim$}{\string~}\+Eos\+Detector}} ()
+\item 
+\mbox{\hyperlink{tokenizer_8hpp_ab494a9eefd5e4c70a6b4aaf405fa94a9}{Eos\+Detector\+Type}} \mbox{\hyperlink{class_eos_detector_a54566a444bf6bbedabfec1dda21fb800}{append}} (int token\+Id, const char \texorpdfstring{$\ast$}{*}piece)
+\item 
+bool \mbox{\hyperlink{class_eos_detector_a7d2f3b64646ed84142dfec0750d1a353}{is\+Eos}} (int token\+Id)
+\item 
+char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_eos_detector_a05824c1e47dc94760a79c924362ca882}{get\+Delta}} ()
+\item 
+void \mbox{\hyperlink{class_eos_detector_a6ffc75357c86ed6d4f13611fd98a3f56}{reset}} ()
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_eos_detector_a8d8305739920acf3842c5e4e14bed485}{buffer}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_eos_detector_a812bcffb485803eb40f4f8628eae0f47}\label{class_eos_detector_a812bcffb485803eb40f4f8628eae0f47} 
+\index{EosDetector@{EosDetector}!EosDetector@{EosDetector}}
+\index{EosDetector@{EosDetector}!EosDetector@{EosDetector}}
+\doxysubsubsection{\texorpdfstring{EosDetector()}{EosDetector()}}
+{\footnotesize\ttfamily Eos\+Detector\+::\+Eos\+Detector (\begin{DoxyParamCaption}\item[{size\+\_\+t}]{n\+Tokens,  }\item[{const int \texorpdfstring{$\ast$}{*}}]{tokens,  }\item[{const char \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*}}]{pieces,  }\item[{int}]{padding\+Left,  }\item[{int}]{padding\+Right }\end{DoxyParamCaption})}
+
+\Hypertarget{class_eos_detector_a2efd9636c71f71908ee20910b672554f}\label{class_eos_detector_a2efd9636c71f71908ee20910b672554f} 
+\index{EosDetector@{EosDetector}!````~EosDetector@{\texorpdfstring{$\sim$}{\string~}EosDetector}}
+\index{````~EosDetector@{\texorpdfstring{$\sim$}{\string~}EosDetector}!EosDetector@{EosDetector}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}EosDetector()}{\string~EosDetector()}}
+{\footnotesize\ttfamily Eos\+Detector\+::\texorpdfstring{$\sim$}{\string~}\+Eos\+Detector (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_eos_detector_a54566a444bf6bbedabfec1dda21fb800}\label{class_eos_detector_a54566a444bf6bbedabfec1dda21fb800} 
+\index{EosDetector@{EosDetector}!append@{append}}
+\index{append@{append}!EosDetector@{EosDetector}}
+\doxysubsubsection{\texorpdfstring{append()}{append()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{tokenizer_8hpp_ab494a9eefd5e4c70a6b4aaf405fa94a9}{Eos\+Detector\+Type}} Eos\+Detector\+::append (\begin{DoxyParamCaption}\item[{int}]{token\+Id,  }\item[{const char \texorpdfstring{$\ast$}{*}}]{piece }\end{DoxyParamCaption})}
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=326pt]{class_eos_detector_a54566a444bf6bbedabfec1dda21fb800_cgraph}
+\end{center}
+\end{figure}
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{class_eos_detector_a54566a444bf6bbedabfec1dda21fb800_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{class_eos_detector_a05824c1e47dc94760a79c924362ca882}\label{class_eos_detector_a05824c1e47dc94760a79c924362ca882} 
+\index{EosDetector@{EosDetector}!getDelta@{getDelta}}
+\index{getDelta@{getDelta}!EosDetector@{EosDetector}}
+\doxysubsubsection{\texorpdfstring{getDelta()}{getDelta()}}
+{\footnotesize\ttfamily char \texorpdfstring{$\ast$}{*} Eos\+Detector\+::get\+Delta (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{class_eos_detector_a05824c1e47dc94760a79c924362ca882_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{class_eos_detector_a7d2f3b64646ed84142dfec0750d1a353}\label{class_eos_detector_a7d2f3b64646ed84142dfec0750d1a353} 
+\index{EosDetector@{EosDetector}!isEos@{isEos}}
+\index{isEos@{isEos}!EosDetector@{EosDetector}}
+\doxysubsubsection{\texorpdfstring{isEos()}{isEos()}}
+{\footnotesize\ttfamily bool Eos\+Detector\+::is\+Eos (\begin{DoxyParamCaption}\item[{int}]{token\+Id }\end{DoxyParamCaption})}
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{class_eos_detector_a7d2f3b64646ed84142dfec0750d1a353_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{class_eos_detector_a6ffc75357c86ed6d4f13611fd98a3f56}\label{class_eos_detector_a6ffc75357c86ed6d4f13611fd98a3f56} 
+\index{EosDetector@{EosDetector}!reset@{reset}}
+\index{reset@{reset}!EosDetector@{EosDetector}}
+\doxysubsubsection{\texorpdfstring{reset()}{reset()}}
+{\footnotesize\ttfamily void Eos\+Detector\+::reset (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{class_eos_detector_a6ffc75357c86ed6d4f13611fd98a3f56_icgraph}
+\end{center}
+\end{figure}
+
+
+\doxysubsection{Member Data Documentation}
+\Hypertarget{class_eos_detector_a8d8305739920acf3842c5e4e14bed485}\label{class_eos_detector_a8d8305739920acf3842c5e4e14bed485} 
+\index{EosDetector@{EosDetector}!buffer@{buffer}}
+\index{buffer@{buffer}!EosDetector@{EosDetector}}
+\doxysubsubsection{\texorpdfstring{buffer}{buffer}}
+{\footnotesize\ttfamily char\texorpdfstring{$\ast$}{*} Eos\+Detector\+::buffer}
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{tokenizer_8hpp}{tokenizer.\+hpp}}\item 
+\mbox{\hyperlink{tokenizer_8cpp}{tokenizer.\+cpp}}\end{DoxyCompactItemize}

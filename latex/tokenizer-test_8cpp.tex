@@ -1,0 +1,305 @@
+\doxysection{tokenizer-\/test.cpp File Reference}
+\hypertarget{tokenizer-test_8cpp}{}\label{tokenizer-test_8cpp}\index{tokenizer-\/test.cpp@{tokenizer-\/test.cpp}}
+{\ttfamily \#include $<$cassert$>$}\newline
+{\ttfamily \#include $<$cstring$>$}\newline
+{\ttfamily \#include "{}tokenizer.\+hpp"{}}\newline
+Include dependency graph for tokenizer-\/test.cpp\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=329pt]{tokenizer-test_8cpp__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\#define \mbox{\hyperlink{tokenizer-test_8cpp_a32958132e7918efebb78701529ba9af9}{DEV\+\_\+\+TESTS}}~false
+\item 
+\#define \mbox{\hyperlink{tokenizer-test_8cpp_a9cc34fd87cb865c77439a5d39b3b111b}{ASSERT\+\_\+\+EQ}}(a,  b)
+\item 
+\#define \mbox{\hyperlink{tokenizer-test_8cpp_a3f5f684682ef1493ac38d6456abd4e04}{TEST\+\_\+\+EOS\+\_\+\+ID}}~10000
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{tokenizer-test_8cpp_ab9c25b35c7b4205fb34d60250e79e7ed}{print\+Ok}} (const char \texorpdfstring{$\ast$}{*}name)
+\item 
+void \mbox{\hyperlink{tokenizer-test_8cpp_a16db001ac6e0b1bafb3684babb83d62a}{compare}} (const char \texorpdfstring{$\ast$}{*}name, const int \texorpdfstring{$\ast$}{*}a, const int \texorpdfstring{$\ast$}{*}b, const unsigned int aN, const int bN)
+\item 
+void \mbox{\hyperlink{tokenizer-test_8cpp_aabab4aa343e80b43d930cabd46803c72}{dev\+\_\+test\+Encode}} (\mbox{\hyperlink{class_tokenizer}{Tokenizer}} \texorpdfstring{$\ast$}{*}tokenizer)
+\item 
+void \mbox{\hyperlink{tokenizer-test_8cpp_a1a41fee65e1a94feaf238dc185e43caa}{dev\+\_\+test\+Decoder\+Emoji\+Stream\+Recover}} (\mbox{\hyperlink{class_tokenizer}{Tokenizer}} \texorpdfstring{$\ast$}{*}tokenizer)
+\item 
+void \mbox{\hyperlink{tokenizer-test_8cpp_aac1c415491e653c4e715da7d6455da4e}{dev\+\_\+test\+Decoder\+Emoji}} (\mbox{\hyperlink{class_tokenizer}{Tokenizer}} \texorpdfstring{$\ast$}{*}tokenizer)
+\item 
+void \mbox{\hyperlink{tokenizer-test_8cpp_a0312914eb6b1be7476056bdf933172b3}{dev\+\_\+test\+Decoder\+Emoji\+With\+Eos}} (\mbox{\hyperlink{class_tokenizer}{Tokenizer}} \texorpdfstring{$\ast$}{*}tokenizer)
+\item 
+void \mbox{\hyperlink{tokenizer-test_8cpp_ac63da18b57540e7213ac287efe0ef7b6}{test\+Chat\+Template\+Detection}} ()
+\item 
+void \mbox{\hyperlink{tokenizer-test_8cpp_af3233cc769ae43063f281a75acce01dd}{test\+Eos\+Detector\+With\+Padding}} ()
+\item 
+void \mbox{\hyperlink{tokenizer-test_8cpp_a081073f5ea6ab2c604fcbb990dbdbe60}{test\+Eos\+Detector\+With\+Long\+Padding}} ()
+\item 
+void \mbox{\hyperlink{tokenizer-test_8cpp_a3c0bb97ea7e9fa5a0efa316706752869}{test\+Eos\+Detector\+Without\+Padding}} ()
+\item 
+int \mbox{\hyperlink{tokenizer-test_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4}{main}} ()
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Macro Definition Documentation}
+\Hypertarget{tokenizer-test_8cpp_a9cc34fd87cb865c77439a5d39b3b111b}\label{tokenizer-test_8cpp_a9cc34fd87cb865c77439a5d39b3b111b} 
+\index{tokenizer-\/test.cpp@{tokenizer-\/test.cpp}!ASSERT\_EQ@{ASSERT\_EQ}}
+\index{ASSERT\_EQ@{ASSERT\_EQ}!tokenizer-\/test.cpp@{tokenizer-\/test.cpp}}
+\doxysubsubsection{\texorpdfstring{ASSERT\_EQ}{ASSERT\_EQ}}
+{\footnotesize\ttfamily \#define ASSERT\+\_\+\+EQ(\begin{DoxyParamCaption}\item[{}]{a,  }\item[{}]{b }\end{DoxyParamCaption})}
+
+{\bfseries Value\+:}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{if}\ (a\ !=\ b)\ \{\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ printf(\textcolor{stringliteral}{"{}Assertion\ failed:\ \%d\ !=\ \%d\ (\%s:\%d)\(\backslash\)n"{}},\ a,\ b,\ \_\_FILE\_\_,\ \_\_LINE\_\_);\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ exit(-\/1);\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \}}
+
+\end{DoxyCode}
+\Hypertarget{tokenizer-test_8cpp_a32958132e7918efebb78701529ba9af9}\label{tokenizer-test_8cpp_a32958132e7918efebb78701529ba9af9} 
+\index{tokenizer-\/test.cpp@{tokenizer-\/test.cpp}!DEV\_TESTS@{DEV\_TESTS}}
+\index{DEV\_TESTS@{DEV\_TESTS}!tokenizer-\/test.cpp@{tokenizer-\/test.cpp}}
+\doxysubsubsection{\texorpdfstring{DEV\_TESTS}{DEV\_TESTS}}
+{\footnotesize\ttfamily \#define DEV\+\_\+\+TESTS~false}
+
+\Hypertarget{tokenizer-test_8cpp_a3f5f684682ef1493ac38d6456abd4e04}\label{tokenizer-test_8cpp_a3f5f684682ef1493ac38d6456abd4e04} 
+\index{tokenizer-\/test.cpp@{tokenizer-\/test.cpp}!TEST\_EOS\_ID@{TEST\_EOS\_ID}}
+\index{TEST\_EOS\_ID@{TEST\_EOS\_ID}!tokenizer-\/test.cpp@{tokenizer-\/test.cpp}}
+\doxysubsubsection{\texorpdfstring{TEST\_EOS\_ID}{TEST\_EOS\_ID}}
+{\footnotesize\ttfamily \#define TEST\+\_\+\+EOS\+\_\+\+ID~10000}
+
+
+
+\doxysubsection{Function Documentation}
+\Hypertarget{tokenizer-test_8cpp_a16db001ac6e0b1bafb3684babb83d62a}\label{tokenizer-test_8cpp_a16db001ac6e0b1bafb3684babb83d62a} 
+\index{tokenizer-\/test.cpp@{tokenizer-\/test.cpp}!compare@{compare}}
+\index{compare@{compare}!tokenizer-\/test.cpp@{tokenizer-\/test.cpp}}
+\doxysubsubsection{\texorpdfstring{compare()}{compare()}}
+{\footnotesize\ttfamily void compare (\begin{DoxyParamCaption}\item[{const char \texorpdfstring{$\ast$}{*}}]{name,  }\item[{const int \texorpdfstring{$\ast$}{*}}]{a,  }\item[{const int \texorpdfstring{$\ast$}{*}}]{b,  }\item[{const unsigned int}]{aN,  }\item[{const int}]{bN }\end{DoxyParamCaption})}
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=217pt]{tokenizer-test_8cpp_a16db001ac6e0b1bafb3684babb83d62a_cgraph}
+\end{center}
+\end{figure}
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=329pt]{tokenizer-test_8cpp_a16db001ac6e0b1bafb3684babb83d62a_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{tokenizer-test_8cpp_aac1c415491e653c4e715da7d6455da4e}\label{tokenizer-test_8cpp_aac1c415491e653c4e715da7d6455da4e} 
+\index{tokenizer-\/test.cpp@{tokenizer-\/test.cpp}!dev\_testDecoderEmoji@{dev\_testDecoderEmoji}}
+\index{dev\_testDecoderEmoji@{dev\_testDecoderEmoji}!tokenizer-\/test.cpp@{tokenizer-\/test.cpp}}
+\doxysubsubsection{\texorpdfstring{dev\_testDecoderEmoji()}{dev\_testDecoderEmoji()}}
+{\footnotesize\ttfamily void dev\+\_\+test\+Decoder\+Emoji (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_tokenizer}{Tokenizer}} \texorpdfstring{$\ast$}{*}}]{tokenizer }\end{DoxyParamCaption})}
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{tokenizer-test_8cpp_aac1c415491e653c4e715da7d6455da4e_cgraph}
+\end{center}
+\end{figure}
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=268pt]{tokenizer-test_8cpp_aac1c415491e653c4e715da7d6455da4e_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{tokenizer-test_8cpp_a1a41fee65e1a94feaf238dc185e43caa}\label{tokenizer-test_8cpp_a1a41fee65e1a94feaf238dc185e43caa} 
+\index{tokenizer-\/test.cpp@{tokenizer-\/test.cpp}!dev\_testDecoderEmojiStreamRecover@{dev\_testDecoderEmojiStreamRecover}}
+\index{dev\_testDecoderEmojiStreamRecover@{dev\_testDecoderEmojiStreamRecover}!tokenizer-\/test.cpp@{tokenizer-\/test.cpp}}
+\doxysubsubsection{\texorpdfstring{dev\_testDecoderEmojiStreamRecover()}{dev\_testDecoderEmojiStreamRecover()}}
+{\footnotesize\ttfamily void dev\+\_\+test\+Decoder\+Emoji\+Stream\+Recover (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_tokenizer}{Tokenizer}} \texorpdfstring{$\ast$}{*}}]{tokenizer }\end{DoxyParamCaption})}
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{tokenizer-test_8cpp_a1a41fee65e1a94feaf238dc185e43caa_cgraph}
+\end{center}
+\end{figure}
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=300pt]{tokenizer-test_8cpp_a1a41fee65e1a94feaf238dc185e43caa_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{tokenizer-test_8cpp_a0312914eb6b1be7476056bdf933172b3}\label{tokenizer-test_8cpp_a0312914eb6b1be7476056bdf933172b3} 
+\index{tokenizer-\/test.cpp@{tokenizer-\/test.cpp}!dev\_testDecoderEmojiWithEos@{dev\_testDecoderEmojiWithEos}}
+\index{dev\_testDecoderEmojiWithEos@{dev\_testDecoderEmojiWithEos}!tokenizer-\/test.cpp@{tokenizer-\/test.cpp}}
+\doxysubsubsection{\texorpdfstring{dev\_testDecoderEmojiWithEos()}{dev\_testDecoderEmojiWithEos()}}
+{\footnotesize\ttfamily void dev\+\_\+test\+Decoder\+Emoji\+With\+Eos (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_tokenizer}{Tokenizer}} \texorpdfstring{$\ast$}{*}}]{tokenizer }\end{DoxyParamCaption})}
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{tokenizer-test_8cpp_a0312914eb6b1be7476056bdf933172b3_cgraph}
+\end{center}
+\end{figure}
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=306pt]{tokenizer-test_8cpp_a0312914eb6b1be7476056bdf933172b3_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{tokenizer-test_8cpp_aabab4aa343e80b43d930cabd46803c72}\label{tokenizer-test_8cpp_aabab4aa343e80b43d930cabd46803c72} 
+\index{tokenizer-\/test.cpp@{tokenizer-\/test.cpp}!dev\_testEncode@{dev\_testEncode}}
+\index{dev\_testEncode@{dev\_testEncode}!tokenizer-\/test.cpp@{tokenizer-\/test.cpp}}
+\doxysubsubsection{\texorpdfstring{dev\_testEncode()}{dev\_testEncode()}}
+{\footnotesize\ttfamily void dev\+\_\+test\+Encode (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_tokenizer}{Tokenizer}} \texorpdfstring{$\ast$}{*}}]{tokenizer }\end{DoxyParamCaption})}
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{tokenizer-test_8cpp_aabab4aa343e80b43d930cabd46803c72_cgraph}
+\end{center}
+\end{figure}
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=240pt]{tokenizer-test_8cpp_aabab4aa343e80b43d930cabd46803c72_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{tokenizer-test_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4}\label{tokenizer-test_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4} 
+\index{tokenizer-\/test.cpp@{tokenizer-\/test.cpp}!main@{main}}
+\index{main@{main}!tokenizer-\/test.cpp@{tokenizer-\/test.cpp}}
+\doxysubsubsection{\texorpdfstring{main()}{main()}}
+{\footnotesize\ttfamily int main (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{tokenizer-test_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4_cgraph}
+\end{center}
+\end{figure}
+\Hypertarget{tokenizer-test_8cpp_ab9c25b35c7b4205fb34d60250e79e7ed}\label{tokenizer-test_8cpp_ab9c25b35c7b4205fb34d60250e79e7ed} 
+\index{tokenizer-\/test.cpp@{tokenizer-\/test.cpp}!printOk@{printOk}}
+\index{printOk@{printOk}!tokenizer-\/test.cpp@{tokenizer-\/test.cpp}}
+\doxysubsubsection{\texorpdfstring{printOk()}{printOk()}}
+{\footnotesize\ttfamily void print\+Ok (\begin{DoxyParamCaption}\item[{const char \texorpdfstring{$\ast$}{*}}]{name }\end{DoxyParamCaption})}
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{tokenizer-test_8cpp_ab9c25b35c7b4205fb34d60250e79e7ed_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{tokenizer-test_8cpp_ac63da18b57540e7213ac287efe0ef7b6}\label{tokenizer-test_8cpp_ac63da18b57540e7213ac287efe0ef7b6} 
+\index{tokenizer-\/test.cpp@{tokenizer-\/test.cpp}!testChatTemplateDetection@{testChatTemplateDetection}}
+\index{testChatTemplateDetection@{testChatTemplateDetection}!tokenizer-\/test.cpp@{tokenizer-\/test.cpp}}
+\doxysubsubsection{\texorpdfstring{testChatTemplateDetection()}{testChatTemplateDetection()}}
+{\footnotesize\ttfamily void test\+Chat\+Template\+Detection (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=299pt]{tokenizer-test_8cpp_ac63da18b57540e7213ac287efe0ef7b6_cgraph}
+\end{center}
+\end{figure}
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=288pt]{tokenizer-test_8cpp_ac63da18b57540e7213ac287efe0ef7b6_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{tokenizer-test_8cpp_a081073f5ea6ab2c604fcbb990dbdbe60}\label{tokenizer-test_8cpp_a081073f5ea6ab2c604fcbb990dbdbe60} 
+\index{tokenizer-\/test.cpp@{tokenizer-\/test.cpp}!testEosDetectorWithLongPadding@{testEosDetectorWithLongPadding}}
+\index{testEosDetectorWithLongPadding@{testEosDetectorWithLongPadding}!tokenizer-\/test.cpp@{tokenizer-\/test.cpp}}
+\doxysubsubsection{\texorpdfstring{testEosDetectorWithLongPadding()}{testEosDetectorWithLongPadding()}}
+{\footnotesize\ttfamily void test\+Eos\+Detector\+With\+Long\+Padding (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{tokenizer-test_8cpp_a081073f5ea6ab2c604fcbb990dbdbe60_cgraph}
+\end{center}
+\end{figure}
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=317pt]{tokenizer-test_8cpp_a081073f5ea6ab2c604fcbb990dbdbe60_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{tokenizer-test_8cpp_a3c0bb97ea7e9fa5a0efa316706752869}\label{tokenizer-test_8cpp_a3c0bb97ea7e9fa5a0efa316706752869} 
+\index{tokenizer-\/test.cpp@{tokenizer-\/test.cpp}!testEosDetectorWithoutPadding@{testEosDetectorWithoutPadding}}
+\index{testEosDetectorWithoutPadding@{testEosDetectorWithoutPadding}!tokenizer-\/test.cpp@{tokenizer-\/test.cpp}}
+\doxysubsubsection{\texorpdfstring{testEosDetectorWithoutPadding()}{testEosDetectorWithoutPadding()}}
+{\footnotesize\ttfamily void test\+Eos\+Detector\+Without\+Padding (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{tokenizer-test_8cpp_a3c0bb97ea7e9fa5a0efa316706752869_cgraph}
+\end{center}
+\end{figure}
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=309pt]{tokenizer-test_8cpp_a3c0bb97ea7e9fa5a0efa316706752869_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{tokenizer-test_8cpp_af3233cc769ae43063f281a75acce01dd}\label{tokenizer-test_8cpp_af3233cc769ae43063f281a75acce01dd} 
+\index{tokenizer-\/test.cpp@{tokenizer-\/test.cpp}!testEosDetectorWithPadding@{testEosDetectorWithPadding}}
+\index{testEosDetectorWithPadding@{testEosDetectorWithPadding}!tokenizer-\/test.cpp@{tokenizer-\/test.cpp}}
+\doxysubsubsection{\texorpdfstring{testEosDetectorWithPadding()}{testEosDetectorWithPadding()}}
+{\footnotesize\ttfamily void test\+Eos\+Detector\+With\+Padding (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{tokenizer-test_8cpp_af3233cc769ae43063f281a75acce01dd_cgraph}
+\end{center}
+\end{figure}
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=296pt]{tokenizer-test_8cpp_af3233cc769ae43063f281a75acce01dd_icgraph}
+\end{center}
+\end{figure}

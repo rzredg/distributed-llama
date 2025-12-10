@@ -1,0 +1,120 @@
+\doxysection{llm.\+cpp File Reference}
+\hypertarget{llm_8cpp}{}\label{llm_8cpp}\index{llm.cpp@{llm.cpp}}
+{\ttfamily \#include "{}nn/nn-\/core.\+hpp"{}}\newline
+{\ttfamily \#include "{}nn/nn-\/config-\/builder.\+hpp"{}}\newline
+{\ttfamily \#include "{}nn/nn-\/cpu.\+hpp"{}}\newline
+{\ttfamily \#include "{}nn/nn-\/network.\+hpp"{}}\newline
+{\ttfamily \#include "{}mmap.\+hpp"{}}\newline
+{\ttfamily \#include "{}llm.\+hpp"{}}\newline
+{\ttfamily \#include $<$cerrno$>$}\newline
+{\ttfamily \#include $<$stdexcept$>$}\newline
+Include dependency graph for llm.\+cpp\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{llm_8cpp__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{struct_llm_header}{Llm\+Header}} \mbox{\hyperlink{llm_8cpp_a88e1a6183112f50007cff664725868e6}{load\+Llm\+Header}} (const char \texorpdfstring{$\ast$}{*}path, const Nn\+Uint max\+Seq\+Len, Nn\+Float\+Type sync\+Type)
+\item 
+void \mbox{\hyperlink{llm_8cpp_abc054ff0854f0faa4373bbae8c05d483}{print\+Llm\+Header}} (\mbox{\hyperlink{struct_llm_header}{Llm\+Header}} \texorpdfstring{$\ast$}{*}header)
+\item 
+\mbox{\hyperlink{struct_llm_net}{Llm\+Net}} \mbox{\hyperlink{llm_8cpp_aa43b49858d297f7ca8b791db3cde3efa}{build\+Llm\+Net}} (\mbox{\hyperlink{struct_llm_header}{Llm\+Header}} \texorpdfstring{$\ast$}{*}h, Nn\+Uint n\+Nodes, Nn\+Uint n\+Batches)
+\item 
+void \mbox{\hyperlink{llm_8cpp_a229cbb2bde76138cc5e4c23d3463cf5c}{release\+Llm\+Net}} (\mbox{\hyperlink{struct_llm_net}{Llm\+Net}} \texorpdfstring{$\ast$}{*}net)
+\item 
+void \mbox{\hyperlink{llm_8cpp_ad6ef25afc0da640970753efa99fe4af1}{load\+Llm\+Net\+Weight}} (const char \texorpdfstring{$\ast$}{*}path, \mbox{\hyperlink{struct_llm_net}{Llm\+Net}} \texorpdfstring{$\ast$}{*}net, Nn\+Root\+Weight\+Loader \texorpdfstring{$\ast$}{*}loader)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Function Documentation}
+\Hypertarget{llm_8cpp_aa43b49858d297f7ca8b791db3cde3efa}\label{llm_8cpp_aa43b49858d297f7ca8b791db3cde3efa} 
+\index{llm.cpp@{llm.cpp}!buildLlmNet@{buildLlmNet}}
+\index{buildLlmNet@{buildLlmNet}!llm.cpp@{llm.cpp}}
+\doxysubsubsection{\texorpdfstring{buildLlmNet()}{buildLlmNet()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{struct_llm_net}{Llm\+Net}} build\+Llm\+Net (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{struct_llm_header}{Llm\+Header}} \texorpdfstring{$\ast$}{*}}]{h,  }\item[{Nn\+Uint}]{n\+Nodes,  }\item[{Nn\+Uint}]{n\+Batches }\end{DoxyParamCaption})}
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=344pt]{llm_8cpp_aa43b49858d297f7ca8b791db3cde3efa_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{llm_8cpp_a88e1a6183112f50007cff664725868e6}\label{llm_8cpp_a88e1a6183112f50007cff664725868e6} 
+\index{llm.cpp@{llm.cpp}!loadLlmHeader@{loadLlmHeader}}
+\index{loadLlmHeader@{loadLlmHeader}!llm.cpp@{llm.cpp}}
+\doxysubsubsection{\texorpdfstring{loadLlmHeader()}{loadLlmHeader()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{struct_llm_header}{Llm\+Header}} load\+Llm\+Header (\begin{DoxyParamCaption}\item[{const char \texorpdfstring{$\ast$}{*}}]{path,  }\item[{const Nn\+Uint}]{max\+Seq\+Len,  }\item[{Nn\+Float\+Type}]{sync\+Type }\end{DoxyParamCaption})}
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=262pt]{llm_8cpp_a88e1a6183112f50007cff664725868e6_cgraph}
+\end{center}
+\end{figure}
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{llm_8cpp_a88e1a6183112f50007cff664725868e6_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{llm_8cpp_ad6ef25afc0da640970753efa99fe4af1}\label{llm_8cpp_ad6ef25afc0da640970753efa99fe4af1} 
+\index{llm.cpp@{llm.cpp}!loadLlmNetWeight@{loadLlmNetWeight}}
+\index{loadLlmNetWeight@{loadLlmNetWeight}!llm.cpp@{llm.cpp}}
+\doxysubsubsection{\texorpdfstring{loadLlmNetWeight()}{loadLlmNetWeight()}}
+{\footnotesize\ttfamily void load\+Llm\+Net\+Weight (\begin{DoxyParamCaption}\item[{const char \texorpdfstring{$\ast$}{*}}]{path,  }\item[{\mbox{\hyperlink{struct_llm_net}{Llm\+Net}} \texorpdfstring{$\ast$}{*}}]{net,  }\item[{Nn\+Root\+Weight\+Loader \texorpdfstring{$\ast$}{*}}]{loader }\end{DoxyParamCaption})}
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=294pt]{llm_8cpp_ad6ef25afc0da640970753efa99fe4af1_cgraph}
+\end{center}
+\end{figure}
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{llm_8cpp_ad6ef25afc0da640970753efa99fe4af1_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{llm_8cpp_abc054ff0854f0faa4373bbae8c05d483}\label{llm_8cpp_abc054ff0854f0faa4373bbae8c05d483} 
+\index{llm.cpp@{llm.cpp}!printLlmHeader@{printLlmHeader}}
+\index{printLlmHeader@{printLlmHeader}!llm.cpp@{llm.cpp}}
+\doxysubsubsection{\texorpdfstring{printLlmHeader()}{printLlmHeader()}}
+{\footnotesize\ttfamily void print\+Llm\+Header (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{struct_llm_header}{Llm\+Header}} \texorpdfstring{$\ast$}{*}}]{header }\end{DoxyParamCaption})}
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{llm_8cpp_abc054ff0854f0faa4373bbae8c05d483_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{llm_8cpp_a229cbb2bde76138cc5e4c23d3463cf5c}\label{llm_8cpp_a229cbb2bde76138cc5e4c23d3463cf5c} 
+\index{llm.cpp@{llm.cpp}!releaseLlmNet@{releaseLlmNet}}
+\index{releaseLlmNet@{releaseLlmNet}!llm.cpp@{llm.cpp}}
+\doxysubsubsection{\texorpdfstring{releaseLlmNet()}{releaseLlmNet()}}
+{\footnotesize\ttfamily void release\+Llm\+Net (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{struct_llm_net}{Llm\+Net}} \texorpdfstring{$\ast$}{*}}]{net }\end{DoxyParamCaption})}
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{llm_8cpp_a229cbb2bde76138cc5e4c23d3463cf5c_icgraph}
+\end{center}
+\end{figure}

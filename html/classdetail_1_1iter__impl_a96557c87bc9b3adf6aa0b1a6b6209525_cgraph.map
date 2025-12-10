@@ -1,0 +1,24 @@
+<map id="detail::iter_impl::value" name="detail::iter_impl::value">
+<area shape="rect" id="Node000001" title="return the value of an iterator" alt="" coords="5,201,123,244"/>
+<area shape="rect" id="Node000002" href="$classdetail_1_1iter__impl.html#abbef7d5bdb2c45980a34e907610c32b2" title="return a reference to the value pointed to by the iterator" alt="" coords="171,201,288,244"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="123,220,158,222,153,223,123,225"/>
+<area shape="rect" id="Node000003" href="$classdetail_1_1invalid__iterator.html#a35d0b713b151188622791891314949f9" title=" " alt="" coords="336,143,480,185"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="288,201,324,191,329,190,289,206"/>
+<area shape="rect" id="Node000007" href="$namespacedetail.html#a7116703ea757fe9821bf2e903b91c160" title=" " alt="" coords="912,137,990,164"/>
+<area shape="poly" id="edge13_Node000002_Node000007" title=" " alt="" coords="289,234,368,249,467,261,576,264,631,261,684,253,748,237,810,215,908,172,914,171,812,220,749,242,685,259,631,266,576,270,466,266,367,254,288,239"/>
+<area shape="rect" id="Node000004" href="$namespacedetail.html#a266fb3d4bf633ad6c506434cc91164da" title=" " alt="" coords="733,49,832,76"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="434,140,476,111,527,86,576,72,626,64,720,60,714,62,627,69,577,77,529,90,479,115,437,145"/>
+<area shape="poly" id="edge9_Node000003_Node000007" title=" " alt="" coords="480,160,898,151,893,153,481,165"/>
+<area shape="rect" id="Node000008" href="$classdetail_1_1exception.html#a6b4a786b5c1c25dd3edaceb1bf2d5120" title=" " alt="" coords="544,201,669,244"/>
+<area shape="poly" id="edge8_Node000003_Node000008" title=" " alt="" coords="481,183,532,200,527,200,480,188"/>
+<area shape="rect" id="Node000009" href="$classdetail_1_1exception.html#a8f1eb56b9964c8dd84d89d0da98d883b" title=" " alt="" coords="528,100,685,127"/>
+<area shape="poly" id="edge10_Node000003_Node000009" title=" " alt="" coords="480,143,534,132,539,130,481,148"/>
+<area shape="rect" id="Node000005" href="$namespacedetail.html#a89f967b745cf8df11ba9d59f93d97753" title=" " alt="" coords="887,56,1014,83"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="832,62,874,66,869,66,833,67"/>
+<area shape="rect" id="Node000006" href="$namespacedetail.html#ac185140ed8c8fcc07a302a890b714b0d" title=" " alt="" coords="880,5,1021,32"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="832,47,880,37,885,36,833,52"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="810,74,913,130,907,130,809,79"/>
+<area shape="poly" id="edge7_Node000007_Node000007" title=" " alt="" coords="922,136,917,129,920,119,932,113,951,111,971,113,983,123,978,122,969,118,951,116,933,118,924,123,922,128,926,138"/>
+<area shape="poly" id="edge11_Node000009_Node000004" title=" " alt="" coords="655,97,716,82,721,80,656,102"/>
+<area shape="poly" id="edge12_Node000009_Node000007" title=" " alt="" coords="685,119,899,145,894,145,685,124"/>
+</map>

@@ -1,0 +1,13 @@
+<map id="testEosDetectorWithLongPadding" name="testEosDetectorWithLongPadding">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,81,224,108"/>
+<area shape="rect" id="Node000002" href="$class_eos_detector.html#a54566a444bf6bbedabfec1dda21fb800" title=" " alt="" coords="275,5,420,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="157,78,291,36,287,39,159,83"/>
+<area shape="rect" id="Node000004" href="$class_eos_detector.html#a05824c1e47dc94760a79c924362ca882" title=" " alt="" coords="272,56,423,83"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="224,80,259,78,253,80,225,85"/>
+<area shape="rect" id="Node000005" href="$tokenizer-test_8cpp.html#ab9c25b35c7b4205fb34d60250e79e7ed" title=" " alt="" coords="316,107,379,133"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="224,104,303,114,298,116,224,109"/>
+<area shape="rect" id="Node000006" href="$class_eos_detector.html#a6ffc75357c86ed6d4f13611fd98a3f56" title=" " alt="" coords="282,157,413,184"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="159,106,292,151,287,153,158,111"/>
+<area shape="rect" id="Node000003" href="$class_eos_detector.html#a7d2f3b64646ed84142dfec0750d1a353" title=" " alt="" coords="471,5,606,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="420,16,458,18,453,19,420,21"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="writeChatCompletionChunk" name="writeChatCompletionChunk">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,47,187,73"/>
+<area shape="rect" id="Node000002" href="$class_http_request.html#a09b4e8dc6d620d0611c775fbeb4cb33a" title=" " alt="" coords="235,5,408,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="187,44,222,41,217,42,188,49"/>
+<area shape="rect" id="Node000003" href="$class_http_request.html#ac09e6a6a692446c9fdcf534241e53089" title=" " alt="" coords="235,72,408,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="187,71,222,78,217,78,187,76"/>
+</map>

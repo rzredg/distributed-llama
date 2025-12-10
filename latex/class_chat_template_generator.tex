@@ -1,0 +1,75 @@
+\doxysection{Chat\+Template\+Generator Class Reference}
+\hypertarget{class_chat_template_generator}{}\label{class_chat_template_generator}\index{ChatTemplateGenerator@{ChatTemplateGenerator}}
+
+
+{\ttfamily \#include $<$tokenizer.\+hpp$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_chat_template_generator_a2a9f33192a9eb91eeee2c66149db7058}{Chat\+Template\+Generator}} (const \mbox{\hyperlink{tokenizer_8hpp_a34a49339011ec90768afdb73eee227ab}{Chat\+Template\+Type}} \mbox{\hyperlink{class_chat_template_generator_ad5db5dcf3d8cf2aafd29f57df61f7549}{type}}, const char \texorpdfstring{$\ast$}{*}chat\+Template, const char \texorpdfstring{$\ast$}{*}\mbox{\hyperlink{class_chat_template_generator_a220f698e106c1013402ec7b02fe61a0f}{eos}})
+\item 
+\mbox{\hyperlink{struct_generated_chat}{Generated\+Chat}} \mbox{\hyperlink{class_chat_template_generator_adfa54cc84a62a24fcc0f52ca3148034a}{generate}} (unsigned int n\+Items, \mbox{\hyperlink{struct_chat_item}{Chat\+Item}} \texorpdfstring{$\ast$}{*}items, bool append\+Generation\+Prompt)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+const char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_chat_template_generator_a220f698e106c1013402ec7b02fe61a0f}{eos}}
+\item 
+\mbox{\hyperlink{tokenizer_8hpp_a34a49339011ec90768afdb73eee227ab}{Chat\+Template\+Type}} \mbox{\hyperlink{class_chat_template_generator_ad5db5dcf3d8cf2aafd29f57df61f7549}{type}}
+\item 
+std\+::string \mbox{\hyperlink{class_chat_template_generator_a109edf0eaa46c8a237cb5d4359ba4f88}{buffer}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_chat_template_generator_a2a9f33192a9eb91eeee2c66149db7058}\label{class_chat_template_generator_a2a9f33192a9eb91eeee2c66149db7058} 
+\index{ChatTemplateGenerator@{ChatTemplateGenerator}!ChatTemplateGenerator@{ChatTemplateGenerator}}
+\index{ChatTemplateGenerator@{ChatTemplateGenerator}!ChatTemplateGenerator@{ChatTemplateGenerator}}
+\doxysubsubsection{\texorpdfstring{ChatTemplateGenerator()}{ChatTemplateGenerator()}}
+{\footnotesize\ttfamily Chat\+Template\+Generator\+::\+Chat\+Template\+Generator (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{tokenizer_8hpp_a34a49339011ec90768afdb73eee227ab}{Chat\+Template\+Type}}}]{type,  }\item[{const char \texorpdfstring{$\ast$}{*}}]{chat\+Template,  }\item[{const char \texorpdfstring{$\ast$}{*}}]{eos }\end{DoxyParamCaption})}
+
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_chat_template_generator_adfa54cc84a62a24fcc0f52ca3148034a}\label{class_chat_template_generator_adfa54cc84a62a24fcc0f52ca3148034a} 
+\index{ChatTemplateGenerator@{ChatTemplateGenerator}!generate@{generate}}
+\index{generate@{generate}!ChatTemplateGenerator@{ChatTemplateGenerator}}
+\doxysubsubsection{\texorpdfstring{generate()}{generate()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{struct_generated_chat}{Generated\+Chat}} Chat\+Template\+Generator\+::generate (\begin{DoxyParamCaption}\item[{unsigned int}]{n\+Items,  }\item[{\mbox{\hyperlink{struct_chat_item}{Chat\+Item}} \texorpdfstring{$\ast$}{*}}]{items,  }\item[{bool}]{append\+Generation\+Prompt }\end{DoxyParamCaption})}
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{class_chat_template_generator_adfa54cc84a62a24fcc0f52ca3148034a_icgraph}
+\end{center}
+\end{figure}
+
+
+\doxysubsection{Member Data Documentation}
+\Hypertarget{class_chat_template_generator_a109edf0eaa46c8a237cb5d4359ba4f88}\label{class_chat_template_generator_a109edf0eaa46c8a237cb5d4359ba4f88} 
+\index{ChatTemplateGenerator@{ChatTemplateGenerator}!buffer@{buffer}}
+\index{buffer@{buffer}!ChatTemplateGenerator@{ChatTemplateGenerator}}
+\doxysubsubsection{\texorpdfstring{buffer}{buffer}}
+{\footnotesize\ttfamily std\+::string Chat\+Template\+Generator\+::buffer}
+
+\Hypertarget{class_chat_template_generator_a220f698e106c1013402ec7b02fe61a0f}\label{class_chat_template_generator_a220f698e106c1013402ec7b02fe61a0f} 
+\index{ChatTemplateGenerator@{ChatTemplateGenerator}!eos@{eos}}
+\index{eos@{eos}!ChatTemplateGenerator@{ChatTemplateGenerator}}
+\doxysubsubsection{\texorpdfstring{eos}{eos}}
+{\footnotesize\ttfamily const char\texorpdfstring{$\ast$}{*} Chat\+Template\+Generator\+::eos}
+
+\Hypertarget{class_chat_template_generator_ad5db5dcf3d8cf2aafd29f57df61f7549}\label{class_chat_template_generator_ad5db5dcf3d8cf2aafd29f57df61f7549} 
+\index{ChatTemplateGenerator@{ChatTemplateGenerator}!type@{type}}
+\index{type@{type}!ChatTemplateGenerator@{ChatTemplateGenerator}}
+\doxysubsubsection{\texorpdfstring{type}{type}}
+{\footnotesize\ttfamily \mbox{\hyperlink{tokenizer_8hpp_a34a49339011ec90768afdb73eee227ab}{Chat\+Template\+Type}} Chat\+Template\+Generator\+::type}
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{tokenizer_8hpp}{tokenizer.\+hpp}}\item 
+\mbox{\hyperlink{tokenizer_8cpp}{tokenizer.\+cpp}}\end{DoxyCompactItemize}

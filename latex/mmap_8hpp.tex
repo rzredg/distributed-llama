@@ -1,0 +1,82 @@
+\doxysection{mmap.\+hpp File Reference}
+\hypertarget{mmap_8hpp}{}\label{mmap_8hpp}\index{mmap.hpp@{mmap.hpp}}
+{\ttfamily \#include $<$cstdio$>$}\newline
+{\ttfamily \#include $<$stdexcept$>$}\newline
+{\ttfamily \#include $<$sys/mman.\+h$>$}\newline
+{\ttfamily \#include $<$fcntl.\+h$>$}\newline
+{\ttfamily \#include $<$unistd.\+h$>$}\newline
+Include dependency graph for mmap.\+hpp\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{mmap_8hpp__incl}
+\end{center}
+\end{figure}
+This graph shows which files directly or indirectly include this file\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=142pt]{mmap_8hpp__dep__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+struct \mbox{\hyperlink{struct_mmap_file}{Mmap\+File}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+long \mbox{\hyperlink{mmap_8hpp_a317d1506d242f9bc28895149a56e8e74}{seek\+To\+End}} (FILE \texorpdfstring{$\ast$}{*}file)
+\item 
+void \mbox{\hyperlink{mmap_8hpp_a961fc0c7f312a49e1f29e8d95fa6e8ff}{open\+Mmap\+File}} (\mbox{\hyperlink{struct_mmap_file}{Mmap\+File}} \texorpdfstring{$\ast$}{*}file, const char \texorpdfstring{$\ast$}{*}path, size\+\_\+t size)
+\item 
+void \mbox{\hyperlink{mmap_8hpp_ae0c4cf1ac1215cbd852a3317134afb32}{close\+Mmap\+File}} (\mbox{\hyperlink{struct_mmap_file}{Mmap\+File}} \texorpdfstring{$\ast$}{*}file)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Function Documentation}
+\Hypertarget{mmap_8hpp_ae0c4cf1ac1215cbd852a3317134afb32}\label{mmap_8hpp_ae0c4cf1ac1215cbd852a3317134afb32} 
+\index{mmap.hpp@{mmap.hpp}!closeMmapFile@{closeMmapFile}}
+\index{closeMmapFile@{closeMmapFile}!mmap.hpp@{mmap.hpp}}
+\doxysubsubsection{\texorpdfstring{closeMmapFile()}{closeMmapFile()}}
+{\footnotesize\ttfamily void close\+Mmap\+File (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{struct_mmap_file}{Mmap\+File}} \texorpdfstring{$\ast$}{*}}]{file }\end{DoxyParamCaption})}
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{mmap_8hpp_ae0c4cf1ac1215cbd852a3317134afb32_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{mmap_8hpp_a961fc0c7f312a49e1f29e8d95fa6e8ff}\label{mmap_8hpp_a961fc0c7f312a49e1f29e8d95fa6e8ff} 
+\index{mmap.hpp@{mmap.hpp}!openMmapFile@{openMmapFile}}
+\index{openMmapFile@{openMmapFile}!mmap.hpp@{mmap.hpp}}
+\doxysubsubsection{\texorpdfstring{openMmapFile()}{openMmapFile()}}
+{\footnotesize\ttfamily void open\+Mmap\+File (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{struct_mmap_file}{Mmap\+File}} \texorpdfstring{$\ast$}{*}}]{file,  }\item[{const char \texorpdfstring{$\ast$}{*}}]{path,  }\item[{size\+\_\+t}]{size }\end{DoxyParamCaption})}
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{mmap_8hpp_a961fc0c7f312a49e1f29e8d95fa6e8ff_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{mmap_8hpp_a317d1506d242f9bc28895149a56e8e74}\label{mmap_8hpp_a317d1506d242f9bc28895149a56e8e74} 
+\index{mmap.hpp@{mmap.hpp}!seekToEnd@{seekToEnd}}
+\index{seekToEnd@{seekToEnd}!mmap.hpp@{mmap.hpp}}
+\doxysubsubsection{\texorpdfstring{seekToEnd()}{seekToEnd()}}
+{\footnotesize\ttfamily long seek\+To\+End (\begin{DoxyParamCaption}\item[{FILE \texorpdfstring{$\ast$}{*}}]{file }\end{DoxyParamCaption})}
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{mmap_8hpp_a317d1506d242f9bc28895149a56e8e74_icgraph}
+\end{center}
+\end{figure}

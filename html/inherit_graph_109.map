@@ -1,0 +1,49 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,683,113,709"/>
+<area shape="rect" id="Node000001" href="$structdetail_1_1has__from__json.html" title=" " alt="" coords="177,5,390,48"/>
+<area shape="poly" id="edge20_Node000000_Node000001" title=" " alt="" coords="58,667,63,538,78,356,91,262,108,177,130,107,144,79,159,58,177,45,175,49,163,62,148,82,135,109,113,178,96,263,84,356,69,538,64,667"/>
+<area shape="rect" id="Node000002" href="$structdetail_1_1has__non__default__from__json.html" title=" " alt="" coords="188,72,378,131"/>
+<area shape="poly" id="edge21_Node000000_Node000002" title=" " alt="" coords="59,667,67,553,85,396,98,316,114,243,134,183,159,141,189,119,187,124,163,144,139,185,119,245,103,317,90,397,73,553,64,667"/>
+<area shape="rect" id="Node000003" href="$structdetail_1_1has__to__json.html" title=" " alt="" coords="213,155,354,213"/>
+<area shape="poly" id="edge22_Node000000_Node000003" title=" " alt="" coords="60,667,71,568,90,436,103,370,119,309,137,259,159,224,183,204,214,192,211,197,186,209,163,227,142,261,124,310,108,371,95,437,76,569,65,667"/>
+<area shape="rect" id="Node000004" href="$structdetail_1_1is__basic__json.html" title=" " alt="" coords="214,237,353,280"/>
+<area shape="poly" id="edge23_Node000000_Node000004" title=" " alt="" coords="61,667,73,581,94,468,122,361,139,319,159,290,184,272,215,263,211,267,186,277,163,294,144,322,127,363,99,470,78,582,66,668"/>
+<area shape="rect" id="Node000005" href="$structdetail_1_1is__comparable.html" title=" " alt="" coords="185,304,382,347"/>
+<area shape="poly" id="edge24_Node000000_Node000005" title=" " alt="" coords="57,667,61,603,75,520,88,476,106,433,129,392,159,357,186,340,184,344,162,361,133,395,111,435,93,478,81,521,67,604,63,667"/>
+<area shape="rect" id="Node000006" href="$structdetail_1_1is__compatible__array__type__impl.html" title=" " alt="" coords="187,371,380,445"/>
+<area shape="poly" id="edge25_Node000000_Node000006" title=" " alt="" coords="62,667,73,622,91,565,119,507,138,480,159,455,187,436,185,441,162,459,142,483,124,510,96,567,78,623,68,668"/>
+<area shape="rect" id="Node000008" href="$structdetail_1_1is__compatible__integer__type__impl.html" title=" " alt="" coords="163,469,404,544"/>
+<area shape="poly" id="edge27_Node000000_Node000008" title=" " alt="" coords="71,668,107,611,131,580,159,554,179,542,176,547,162,558,135,584,111,614,76,669"/>
+<area shape="rect" id="Node000010" href="$structdetail_1_1is__compatible__object__type__impl.html" title=" " alt="" coords="184,568,383,643"/>
+<area shape="poly" id="edge29_Node000000_Node000010" title=" " alt="" coords="106,675,160,652,190,641,187,645,162,657,110,678"/>
+<area shape="rect" id="Node000012" href="$structdetail_1_1is__compatible__type__impl.html" title=" " alt="" coords="185,667,382,725"/>
+<area shape="poly" id="edge31_Node000000_Node000012" title=" " alt="" coords="127,694,187,694,183,698,130,698"/>
+<area shape="rect" id="Node000014" href="$structdetail_1_1is__complete__type.html" title=" " alt="" coords="209,749,358,792"/>
+<area shape="poly" id="edge33_Node000000_Node000014" title=" " alt="" coords="104,713,162,735,211,751,207,754,160,740,106,718"/>
+<area shape="rect" id="Node000015" href="$structdetail_1_1is__constructible__array__type__impl.html" title=" " alt="" coords="164,816,402,875"/>
+<area shape="poly" id="edge34_Node000000_Node000015" title=" " alt="" coords="78,720,116,762,162,802,184,815,179,817,159,806,112,766,79,725"/>
+<area shape="rect" id="Node000017" href="$structdetail_1_1is__constructible__object__type__impl.html" title=" " alt="" coords="161,899,406,957"/>
+<area shape="poly" id="edge36_Node000000_Node000017" title=" " alt="" coords="68,722,83,760,102,803,128,847,162,885,179,897,174,899,159,889,124,850,97,806,78,762,68,727"/>
+<area shape="rect" id="Node000019" href="$structdetail_1_1is__constructible__tuple.html" title=" " alt="" coords="208,981,359,1024"/>
+<area shape="poly" id="edge38_Node000000_Node000019" title=" " alt="" coords="62,722,73,777,89,842,118,910,138,940,162,967,184,982,210,993,205,995,181,987,159,971,134,944,113,912,84,844,67,778,62,727"/>
+<area shape="rect" id="Node000020" href="$structdetail_1_1is__iterator__traits.html" title=" " alt="" coords="207,1048,360,1091"/>
+<area shape="poly" id="edge39_Node000000_Node000020" title=" " alt="" coords="60,722,66,788,80,872,93,916,110,959,133,999,162,1034,184,1049,210,1060,205,1062,181,1054,159,1038,129,1002,106,961,88,918,75,873,61,789,60,727"/>
+<area shape="rect" id="Node000021" href="$structdetail_1_1is__json__iterator__of.html" title=" " alt="" coords="200,1115,367,1157"/>
+<area shape="poly" id="edge40_Node000000_Node000021" title=" " alt="" coords="64,722,78,811,99,924,127,1031,144,1073,163,1101,180,1114,202,1125,197,1127,177,1119,159,1104,139,1075,122,1033,93,925,73,812,64,727"/>
+<area shape="rect" id="Node000022" href="$structdetail_1_1is__json__ref.html" title=" " alt="" coords="222,1181,345,1224"/>
+<area shape="poly" id="edge41_Node000000_Node000022" title=" " alt="" coords="63,722,75,823,94,956,107,1024,123,1084,141,1134,163,1167,190,1186,224,1199,219,1199,188,1191,159,1171,137,1136,118,1086,102,1025,89,957,70,824,62,727"/>
+<area shape="rect" id="Node000023" href="$structdetail_1_1is__specialization__of.html" title=" " alt="" coords="205,1248,362,1291"/>
+<area shape="poly" id="edge42_Node000000_Node000023" title=" " alt="" coords="62,722,72,836,90,989,103,1067,119,1137,139,1195,163,1234,182,1249,208,1262,202,1262,180,1254,159,1238,134,1197,114,1139,97,1068,84,990,67,836,62,727"/>
+<area shape="rect" id="Node000007" href="$structdetail_1_1is__compatible__array__type.html" title=" " alt="" coords="466,379,660,437"/>
+<area shape="poly" id="edge26_Node000006_Node000007" title=" " alt="" coords="394,406,467,406,463,410,397,410"/>
+<area shape="rect" id="Node000009" href="$structdetail_1_1is__compatible__integer__type.html" title=" " alt="" coords="454,477,671,536"/>
+<area shape="poly" id="edge28_Node000008_Node000009" title=" " alt="" coords="418,504,456,505,451,508,421,509"/>
+<area shape="rect" id="Node000011" href="$structdetail_1_1is__compatible__object__type.html" title=" " alt="" coords="462,576,663,635"/>
+<area shape="poly" id="edge30_Node000010_Node000011" title=" " alt="" coords="397,603,464,604,460,607,400,608"/>
+<area shape="rect" id="Node000013" href="$structdetail_1_1is__compatible__type.html" title=" " alt="" coords="484,667,642,725"/>
+<area shape="poly" id="edge32_Node000012_Node000013" title=" " alt="" coords="396,694,485,695,481,697,398,698"/>
+<area shape="rect" id="Node000016" href="$structdetail_1_1is__constructible__array__type.html" title=" " alt="" coords="466,816,660,875"/>
+<area shape="poly" id="edge35_Node000015_Node000016" title=" " alt="" coords="417,843,467,844,462,846,419,848"/>
+<area shape="rect" id="Node000018" href="$structdetail_1_1is__constructible__object__type.html" title=" " alt="" coords="462,899,663,957"/>
+<area shape="poly" id="edge37_Node000017_Node000018" title=" " alt="" coords="421,925,464,927,459,929,423,931"/>
+</map>

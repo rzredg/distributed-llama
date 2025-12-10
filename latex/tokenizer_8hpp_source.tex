@@ -1,0 +1,163 @@
+\doxysection{tokenizer.\+hpp}
+\hypertarget{tokenizer_8hpp_source}{}\label{tokenizer_8hpp_source}\mbox{\hyperlink{tokenizer_8hpp}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ TOKENIZER\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ TOKENIZER\_HPP}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <cstdio>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00008\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{struct\ }\{}
+\DoxyCodeLine{00009\ \ \ \ \ \textcolor{keywordtype}{char}\ *\mbox{\hyperlink{struct_token_index_ae857fa7b0c3126b4b9b801ae695ca81e}{str}};}
+\DoxyCodeLine{00010\ \ \ \ \ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{struct_token_index_ae97c7750817b7811cac8144599b1fbc3}{id}};}
+\DoxyCodeLine{00011\ \}\ \mbox{\hyperlink{struct_token_index}{TokenIndex}};}
+\DoxyCodeLine{00012\ }
+\DoxyCodeLine{00013\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{struct_tokenizer_old_header}{TokenizerOldHeader}}\ \{}
+\DoxyCodeLine{00014\ \ \ \ \ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{struct_tokenizer_old_header_a1127831754f65bc2e4881b5f63103dce}{vocabSize}};}
+\DoxyCodeLine{00015\ \ \ \ \ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{struct_tokenizer_old_header_af06bf07e710f431e41f88adf2648781a}{maxTokenLength}};}
+\DoxyCodeLine{00016\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{struct_tokenizer_old_header_ab1fd0c3a4715df44ad136e3c5d935047}{bosId}};}
+\DoxyCodeLine{00017\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{struct_tokenizer_old_header_a42ac56cd068664e47c99c130cd8edc46}{eosId}};}
+\DoxyCodeLine{00018\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{struct_tokenizer_old_header_ac26547edbd6abea2ce2c98045f7e87ab}{padId}};}
+\DoxyCodeLine{00019\ \};}
+\DoxyCodeLine{00020\ }
+\DoxyCodeLine{00021\ \textcolor{keyword}{enum}\ \mbox{\hyperlink{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7b}{TokenizerHeaderKey}}\ \{}
+\DoxyCodeLine{00022\ \ \ \ \ \mbox{\hyperlink{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7bab0c7bca3d418e80056f8940187db746f}{TOK\_VERSION}}\ =\ 0,}
+\DoxyCodeLine{00023\ \ \ \ \ \mbox{\hyperlink{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7bae303d5cbe391c80667a507034cf01d4c}{TOK\_VOCAB\_SIZE}}\ =\ 1,}
+\DoxyCodeLine{00024\ \ \ \ \ \mbox{\hyperlink{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7baf8efd3aef12f4a98f2e9eb15afb3a0d0}{MAX\_TOKEN\_LENGTH}}\ =\ 2,}
+\DoxyCodeLine{00025\ \ \ \ \ \mbox{\hyperlink{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7ba71f83504273e0b75f0cc1d51c0f2ad10}{BOS\_ID}}\ =\ 3,}
+\DoxyCodeLine{00026\ \ \ \ \ \mbox{\hyperlink{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7ba23a07ab213e4ad1d6e0da7db8536b95c}{EOS\_ID}}\ =\ 4,\ \textcolor{comment}{//\ Backward\ compatibility}}
+\DoxyCodeLine{00027\ \ \ \ \ \mbox{\hyperlink{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7ba6ff97420748b031156d16a95939f5d5a}{PAD\_ID}}\ =\ 5,\ \textcolor{comment}{//\ Ignored}}
+\DoxyCodeLine{00028\ \ \ \ \ \mbox{\hyperlink{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7ba3158e966a7f92fbbff02d3c8e49bc14d}{CHAT\_EOS\_ID}}\ =\ 6,\ \textcolor{comment}{//\ Backward\ compatibility}}
+\DoxyCodeLine{00029\ \ \ \ \ \mbox{\hyperlink{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7ba5f13617778679a813817400396d75792}{CHAT\_TEMPLATE}}\ =\ 7,}
+\DoxyCodeLine{00030\ \ \ \ \ \mbox{\hyperlink{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7ba173fd98eaeb5ae055cdeae0e032c045f}{CHAT\_STOP}}\ =\ 8,\ \textcolor{comment}{//\ Ignored}}
+\DoxyCodeLine{00031\ \ \ \ \ \mbox{\hyperlink{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7ba68e0d068cf33a13983197129933627d9}{N\_EOS\_TOKENS}}\ =\ 9,}
+\DoxyCodeLine{00032\ \ \ \ \ \mbox{\hyperlink{tokenizer_8hpp_a4012938231582ee1abb5af0d3a0e8e7bad1e35fc3080b0455caf662069626de21}{ADD\_BOS}}\ =\ 10,}
+\DoxyCodeLine{00033\ \};}
+\DoxyCodeLine{00034\ }
+\DoxyCodeLine{00035\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_tokenizer}{Tokenizer}}\ \{}
+\DoxyCodeLine{00036\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00037\ \ \ \ \ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ maxTokenLength;}
+\DoxyCodeLine{00038\ \ \ \ \ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ regularVocabSize;}
+\DoxyCodeLine{00039\ \ \ \ \ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ specialVocabSize;}
+\DoxyCodeLine{00040\ \ \ \ \ \textcolor{keywordtype}{float}\ *vocabScores;}
+\DoxyCodeLine{00041\ \ \ \ \ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ *vocabLength;}
+\DoxyCodeLine{00042\ \ \ \ \ \mbox{\hyperlink{struct_token_index}{TokenIndex}}\ *regularVocab;}
+\DoxyCodeLine{00043\ \ \ \ \ \mbox{\hyperlink{struct_token_index}{TokenIndex}}\ *specialVocab;}
+\DoxyCodeLine{00044\ \ \ \ \ \textcolor{keywordtype}{size\_t}\ strBufferSize;}
+\DoxyCodeLine{00045\ \ \ \ \ \textcolor{keywordtype}{char}\ *strBuffer;}
+\DoxyCodeLine{00046\ \ \ \ \ \textcolor{keywordtype}{char}\ *utf8Buffer;}
+\DoxyCodeLine{00047\ \ \ \ \ \textcolor{keywordtype}{size\_t}\ strBufferPos;}
+\DoxyCodeLine{00048\ }
+\DoxyCodeLine{00049\ }
+\DoxyCodeLine{00050\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00051\ \ \ \ \ std::vector<int>\ \mbox{\hyperlink{class_tokenizer_aa5e912ce1a8ad17b0dc59ab922061bd2}{eosTokenIds}};}
+\DoxyCodeLine{00052\ \ \ \ \ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_tokenizer_a78c770e5ddeb7acdc0efa5df1b0829fd}{vocabSize}};}
+\DoxyCodeLine{00053\ \ \ \ \ \textcolor{keywordtype}{char}\ **\mbox{\hyperlink{class_tokenizer_a5f0bb7d339c328b06b7f8f0d7220e185}{vocab}};}
+\DoxyCodeLine{00054\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_tokenizer_a234ea6f3e83c0227806e7f389e15ad4f}{bosId}};}
+\DoxyCodeLine{00055\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{class_tokenizer_a0b95fb1ad9d9fb7005099a0ca40b71db}{addBos}};}
+\DoxyCodeLine{00056\ \ \ \ \ \textcolor{keywordtype}{char}\ *\mbox{\hyperlink{class_tokenizer_add6435b2bf2815c6ba43c60092d62fa3}{chatTemplate}};}
+\DoxyCodeLine{00057\ }
+\DoxyCodeLine{00058\ \ \ \ \ \mbox{\hyperlink{class_tokenizer}{Tokenizer}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{char}\ *tokenizer\_path);}
+\DoxyCodeLine{00059\ \ \ \ \ \mbox{\hyperlink{class_tokenizer_a3f60f887953edf0f95ba5f36102f7017}{\string~Tokenizer}}();}
+\DoxyCodeLine{00060\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_tokenizer_a7371749bb074c6a279902dc2efdbb9da}{printHeader}}();}
+\DoxyCodeLine{00061\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_tokenizer_ad6ae9281ac74fa85ec9a9d743b9731d0}{findSpecialTokenStartWith}}(\textcolor{keywordtype}{char}\ *piece);}
+\DoxyCodeLine{00062\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_tokenizer_a0fd690b9cd385079222cd8099ac97216}{findRegularToken}}(\textcolor{keywordtype}{char}\ *piece);}
+\DoxyCodeLine{00063\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_tokenizer_a08fed04b0b0bfd96e99d07c78e6dc9f7}{encode}}(\textcolor{keywordtype}{char}\ *text,\ \textcolor{keywordtype}{int}\ *tokens,\ \textcolor{keywordtype}{int}\ *nTokens,\ \textcolor{keywordtype}{bool}\ isStart,\ \textcolor{keywordtype}{bool}\ addSpecialTokens);}
+\DoxyCodeLine{00064\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{class_tokenizer_a1e5caf6410aac2862d3a41d1e39dbd5d}{isEos}}(\textcolor{keywordtype}{int}\ token);}
+\DoxyCodeLine{00065\ \ \ \ \ \textcolor{keywordtype}{char}\ *\mbox{\hyperlink{class_tokenizer_a7e035919b60d5a165efa96ab9d5306e0}{decode}}(\textcolor{keywordtype}{int}\ token);}
+\DoxyCodeLine{00066\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_tokenizer_aa0eff762efbc526cd2d3d362ddfe5d73}{resetDecoder}}();}
+\DoxyCodeLine{00067\ }
+\DoxyCodeLine{00068\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00069\ \ \ \ \ \textcolor{keywordtype}{char}\ *detokUtf8();}
+\DoxyCodeLine{00070\ \};}
+\DoxyCodeLine{00071\ }
+\DoxyCodeLine{00072\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{struct\ }\{}
+\DoxyCodeLine{00073\ \ \ \ \ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{struct_prob_index_af4dd5d04b5032dced4cc6c8fd289909f}{prob}};}
+\DoxyCodeLine{00074\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{struct_prob_index_a86ca13f8c8212893e37e990565ff4b41}{index}};}
+\DoxyCodeLine{00075\ \}\ \mbox{\hyperlink{struct_prob_index}{ProbIndex}};}
+\DoxyCodeLine{00076\ }
+\DoxyCodeLine{00077\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_sampler}{Sampler}}\ \{}
+\DoxyCodeLine{00078\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00079\ \ \ \ \ \textcolor{keywordtype}{int}\ vocab\_size;}
+\DoxyCodeLine{00080\ \ \ \ \ \mbox{\hyperlink{struct_prob_index}{ProbIndex}}\ *probindex;}
+\DoxyCodeLine{00081\ \ \ \ \ \textcolor{keywordtype}{float}\ temperature;}
+\DoxyCodeLine{00082\ \ \ \ \ \textcolor{keywordtype}{float}\ topp;}
+\DoxyCodeLine{00083\ \ \ \ \ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{long}\ \textcolor{keywordtype}{long}\ rngState;}
+\DoxyCodeLine{00084\ }
+\DoxyCodeLine{00085\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00086\ \ \ \ \ \mbox{\hyperlink{class_sampler}{Sampler}}(\textcolor{keywordtype}{int}\ vocab\_size,\ \textcolor{keywordtype}{float}\ temperature,\ \textcolor{keywordtype}{float}\ topp,\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{long}\ \textcolor{keywordtype}{long}\ rngSeed);}
+\DoxyCodeLine{00087\ \ \ \ \ \mbox{\hyperlink{class_sampler_afbbbd238b78dd3024686c852b69fa64e}{\string~Sampler}}();}
+\DoxyCodeLine{00088\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_sampler_a9efbacfbe88fab73e19ff22c78ae98a6}{sample}}(\textcolor{keywordtype}{float}\ *logits);}
+\DoxyCodeLine{00089\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_sampler_aa3efce1e1e1ea08cc1b983352ba5ce77}{setTemp}}(\textcolor{keywordtype}{float}\ temp);}
+\DoxyCodeLine{00090\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_sampler_a8026ba2e92c8e0dd43be1afe10eb4a96}{setSeed}}(\textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{long}\ \textcolor{keywordtype}{long}\ rngSeed);}
+\DoxyCodeLine{00091\ \};}
+\DoxyCodeLine{00092\ }
+\DoxyCodeLine{00093\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_tokenizer_chat_stops}{TokenizerChatStops}}\ \{}
+\DoxyCodeLine{00094\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00095\ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}\ **\mbox{\hyperlink{class_tokenizer_chat_stops_a2736f70a1c53d0fb5617185e17252341}{stops}};}
+\DoxyCodeLine{00096\ \ \ \ \ \textcolor{keywordtype}{size\_t}\ \mbox{\hyperlink{class_tokenizer_chat_stops_a1a8412b8720a304e08bb6f9ed6bde69f}{nStops}};}
+\DoxyCodeLine{00097\ \ \ \ \ \textcolor{keywordtype}{size\_t}\ \mbox{\hyperlink{class_tokenizer_chat_stops_a85117e9077fd5dc628c6a2801599450c}{maxStopLength}};}
+\DoxyCodeLine{00098\ \ \ \ \ \mbox{\hyperlink{class_tokenizer_chat_stops}{TokenizerChatStops}}(\mbox{\hyperlink{class_tokenizer}{Tokenizer}}\ *tokenizer);}
+\DoxyCodeLine{00099\ \ \ \ \ \mbox{\hyperlink{class_tokenizer_chat_stops_a718a45e1222d952bfea6c36c5842184d}{\string~TokenizerChatStops}}();}
+\DoxyCodeLine{00100\ \};}
+\DoxyCodeLine{00101\ }
+\DoxyCodeLine{00102\ \textcolor{keyword}{enum}\ \mbox{\hyperlink{tokenizer_8hpp_a34a49339011ec90768afdb73eee227ab}{ChatTemplateType}}\ \{}
+\DoxyCodeLine{00103\ \ \ \ \ \mbox{\hyperlink{tokenizer_8hpp_a34a49339011ec90768afdb73eee227aba5b0dbdbc51a3a8a60c666fe725e790bf}{TEMPLATE\_UNKNOWN}}\ =\ 0,}
+\DoxyCodeLine{00104\ \ \ \ \ \mbox{\hyperlink{tokenizer_8hpp_a34a49339011ec90768afdb73eee227ababae462369202e8d5d3527d89905e2a86}{TEMPLATE\_LLAMA2}}\ =\ 1,}
+\DoxyCodeLine{00105\ \ \ \ \ \mbox{\hyperlink{tokenizer_8hpp_a34a49339011ec90768afdb73eee227aba340f60200ffef0b7300d952f3eda287c}{TEMPLATE\_LLAMA3}}\ =\ 2,}
+\DoxyCodeLine{00106\ \ \ \ \ \mbox{\hyperlink{tokenizer_8hpp_a34a49339011ec90768afdb73eee227aba4d310705d782a6b0a47f071dd2cdbe7f}{TEMPLATE\_DEEP\_SEEK3}}\ =\ 3,}
+\DoxyCodeLine{00107\ \ \ \ \ \mbox{\hyperlink{tokenizer_8hpp_a34a49339011ec90768afdb73eee227aba62a3b00a042c7ca68b55df0ad071bd34}{TEMPLATE\_CHATML}}\ =\ 4,}
+\DoxyCodeLine{00108\ \};}
+\DoxyCodeLine{00109\ }
+\DoxyCodeLine{00110\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{struct_chat_item}{ChatItem}}\ \{}
+\DoxyCodeLine{00111\ \ \ \ \ std::string\ \mbox{\hyperlink{struct_chat_item_ad92a008b2e0a568d77f611ca626afd9b}{role}};}
+\DoxyCodeLine{00112\ \ \ \ \ std::string\ \mbox{\hyperlink{struct_chat_item_a8e2c810f520168b63f77013176979362}{message}};}
+\DoxyCodeLine{00113\ \};}
+\DoxyCodeLine{00114\ }
+\DoxyCodeLine{00115\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{struct_generated_chat}{GeneratedChat}}\ \{}
+\DoxyCodeLine{00116\ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}\ *\mbox{\hyperlink{struct_generated_chat_a887bb4ff9899a6129c6c9572bd1c6f83}{content}};}
+\DoxyCodeLine{00117\ \ \ \ \ \textcolor{keywordtype}{size\_t}\ \mbox{\hyperlink{struct_generated_chat_a407282a9b3b7a5f76eab760f0ae5b8f4}{length}};}
+\DoxyCodeLine{00118\ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}\ *\mbox{\hyperlink{struct_generated_chat_a736bdc5613c75276da81971b6c0e1fbe}{publicPrompt}};}
+\DoxyCodeLine{00119\ \};}
+\DoxyCodeLine{00120\ }
+\DoxyCodeLine{00121\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_chat_template_generator}{ChatTemplateGenerator}}\ \{}
+\DoxyCodeLine{00122\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00123\ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}\ *\mbox{\hyperlink{class_chat_template_generator_a220f698e106c1013402ec7b02fe61a0f}{eos}};}
+\DoxyCodeLine{00124\ \ \ \ \ \mbox{\hyperlink{tokenizer_8hpp_a34a49339011ec90768afdb73eee227ab}{ChatTemplateType}}\ \mbox{\hyperlink{class_chat_template_generator_ad5db5dcf3d8cf2aafd29f57df61f7549}{type}};}
+\DoxyCodeLine{00125\ \ \ \ \ std::string\ \mbox{\hyperlink{class_chat_template_generator_a109edf0eaa46c8a237cb5d4359ba4f88}{buffer}};}
+\DoxyCodeLine{00126\ \ \ \ \ \mbox{\hyperlink{class_chat_template_generator}{ChatTemplateGenerator}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{tokenizer_8hpp_a34a49339011ec90768afdb73eee227ab}{ChatTemplateType}}\ \mbox{\hyperlink{class_chat_template_generator_ad5db5dcf3d8cf2aafd29f57df61f7549}{type}},\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}\ *chatTemplate,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}\ *\mbox{\hyperlink{class_chat_template_generator_a220f698e106c1013402ec7b02fe61a0f}{eos}});}
+\DoxyCodeLine{00127\ \ \ \ \ \mbox{\hyperlink{struct_generated_chat}{GeneratedChat}}\ \mbox{\hyperlink{class_chat_template_generator_adfa54cc84a62a24fcc0f52ca3148034a}{generate}}(\textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ nItems,\ \mbox{\hyperlink{struct_chat_item}{ChatItem}}\ *items,\ \textcolor{keywordtype}{bool}\ appendGenerationPrompt);}
+\DoxyCodeLine{00128\ \};}
+\DoxyCodeLine{00129\ }
+\DoxyCodeLine{00130\ \textcolor{keyword}{enum}\ \mbox{\hyperlink{tokenizer_8hpp_ab494a9eefd5e4c70a6b4aaf405fa94a9}{EosDetectorType}}\ \{}
+\DoxyCodeLine{00131\ \ \ \ \ \mbox{\hyperlink{tokenizer_8hpp_ab494a9eefd5e4c70a6b4aaf405fa94a9a9cffd7e173b0f499bcc439f0488a3628}{MAYBE\_EOS}}\ =\ 0,}
+\DoxyCodeLine{00132\ \ \ \ \ \mbox{\hyperlink{tokenizer_8hpp_ab494a9eefd5e4c70a6b4aaf405fa94a9ae4953b2aea10c683c1f4990a11e01d4d}{EOS}}\ =\ 1,}
+\DoxyCodeLine{00133\ \ \ \ \ \mbox{\hyperlink{tokenizer_8hpp_ab494a9eefd5e4c70a6b4aaf405fa94a9a24865212d0701d30e46becc8dc5a5a79}{NOT\_EOS}}\ =\ 2,}
+\DoxyCodeLine{00134\ \};}
+\DoxyCodeLine{00135\ }
+\DoxyCodeLine{00136\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_eos_detector}{EosDetector}}\ \{}
+\DoxyCodeLine{00137\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00138\ \ \ \ \ \textcolor{keywordtype}{size\_t}\ nTokens;}
+\DoxyCodeLine{00139\ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{int}\ *tokens;}
+\DoxyCodeLine{00140\ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}\ **pieces;}
+\DoxyCodeLine{00141\ \ \ \ \ \textcolor{keywordtype}{size\_t}\ *pieceSizes;}
+\DoxyCodeLine{00142\ \ \ \ \ \textcolor{keywordtype}{size\_t}\ bufferPos;}
+\DoxyCodeLine{00143\ \ \ \ \ \textcolor{keywordtype}{size\_t}\ bufferSize;}
+\DoxyCodeLine{00144\ \ \ \ \ \textcolor{keywordtype}{int}\ eosPos;}
+\DoxyCodeLine{00145\ \ \ \ \ \textcolor{keywordtype}{int}\ paddingLeft;}
+\DoxyCodeLine{00146\ \ \ \ \ \textcolor{keywordtype}{int}\ paddingRight;}
+\DoxyCodeLine{00147\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00148\ \ \ \ \ \textcolor{keywordtype}{char}\ *\mbox{\hyperlink{class_eos_detector_a8d8305739920acf3842c5e4e14bed485}{buffer}};}
+\DoxyCodeLine{00149\ \ \ \ \ \mbox{\hyperlink{class_eos_detector}{EosDetector}}(\textcolor{keywordtype}{size\_t}\ nTokens,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{int}\ *tokens,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ *pieces,\ \textcolor{keywordtype}{int}\ paddingLeft,\ \textcolor{keywordtype}{int}\ paddingRight);}
+\DoxyCodeLine{00150\ \ \ \ \ \mbox{\hyperlink{class_eos_detector_a2efd9636c71f71908ee20910b672554f}{\string~EosDetector}}();}
+\DoxyCodeLine{00151\ }
+\DoxyCodeLine{00152\ \ \ \ \ \mbox{\hyperlink{tokenizer_8hpp_ab494a9eefd5e4c70a6b4aaf405fa94a9}{EosDetectorType}}\ \mbox{\hyperlink{class_eos_detector_a54566a444bf6bbedabfec1dda21fb800}{append}}(\textcolor{keywordtype}{int}\ tokenId,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}\ *piece);}
+\DoxyCodeLine{00153\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{class_eos_detector_a7d2f3b64646ed84142dfec0750d1a353}{isEos}}(\textcolor{keywordtype}{int}\ tokenId);}
+\DoxyCodeLine{00154\ \ \ \ \ \textcolor{keywordtype}{char}\ *\mbox{\hyperlink{class_eos_detector_a05824c1e47dc94760a79c924362ca882}{getDelta}}();}
+\DoxyCodeLine{00155\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_eos_detector_a6ffc75357c86ed6d4f13611fd98a3f56}{reset}}();}
+\DoxyCodeLine{00156\ \};}
+\DoxyCodeLine{00157\ }
+\DoxyCodeLine{00158\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}
